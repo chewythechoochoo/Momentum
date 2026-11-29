@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-29T09:23:16+00:00",
+  "generated_at_utc": "2026-11-29T18:15:14+00:00",
   "mode": "PAPER",
   "endpoint": "alpaca-paper",
-  "cycle_count": 1249,
-  "last_success_utc": "2026-11-29T01:28:44+00:00",
+  "cycle_count": 1250,
+  "last_success_utc": "2026-11-29T09:23:16+00:00",
   "market_open": false,
   "config": {
     "weights": {
@@ -549,32 +549,16 @@
   ],
   "themes": [
     {
-      "key": "defense",
-      "name": "Defense & Aerospace",
-      "score": 70.92,
-      "raw_score": 71.34,
-      "band": "strong_buy",
-      "weight": 0.1515,
-      "confidence": 1.0,
-      "components": {
-        "momentum": 70.36,
-        "sentiment": 100.0,
-        "volume": 41.0,
-        "policy": 50.0,
-        "volatility_penalty": 0.42
-      }
-    },
-    {
       "key": "consumer_discretionary",
       "name": "Consumer Discretionary",
-      "score": 62.08,
-      "raw_score": 63.56,
-      "band": "buy",
-      "weight": 0.102,
-      "confidence": 0.65,
+      "score": 71.08,
+      "raw_score": 72.56,
+      "band": "strong_buy",
+      "weight": 0.1518,
+      "confidence": 1.0,
       "components": {
         "momentum": 76.82,
-        "sentiment": 60.0,
+        "sentiment": 90.0,
         "volume": 49.17,
         "policy": 50.0,
         "volatility_penalty": 1.48
@@ -594,6 +578,38 @@
         "volume": 40.05,
         "policy": 50.0,
         "volatility_penalty": 5.88
+      }
+    },
+    {
+      "key": "defense",
+      "name": "Defense & Aerospace",
+      "score": 58.92,
+      "raw_score": 59.34,
+      "band": "buy",
+      "weight": 0.0933,
+      "confidence": 0.65,
+      "components": {
+        "momentum": 70.36,
+        "sentiment": 60.0,
+        "volume": 41.0,
+        "policy": 50.0,
+        "volatility_penalty": 0.42
+      }
+    },
+    {
+      "key": "cybersecurity",
+      "name": "Cybersecurity",
+      "score": 49.83,
+      "raw_score": 64.26,
+      "band": "starter",
+      "weight": 0.0828,
+      "confidence": 1.0,
+      "components": {
+        "momentum": 58.66,
+        "sentiment": 76.19,
+        "volume": 62.18,
+        "policy": 55.0,
+        "volatility_penalty": 14.43
       }
     },
     {
@@ -629,22 +645,6 @@
       }
     },
     {
-      "key": "cybersecurity",
-      "name": "Cybersecurity",
-      "score": 47.91,
-      "raw_score": 62.33,
-      "band": "starter",
-      "weight": 0.0764,
-      "confidence": 1.0,
-      "components": {
-        "momentum": 58.66,
-        "sentiment": 71.43,
-        "volume": 62.18,
-        "policy": 50.0,
-        "volatility_penalty": 14.43
-      }
-    },
-    {
       "key": "ev_clean_transport",
       "name": "EV & Clean Transport",
       "score": 44.29,
@@ -661,35 +661,35 @@
       }
     },
     {
-      "key": "ai_compute",
-      "name": "AI & Compute",
-      "score": 34.95,
-      "raw_score": 48.19,
-      "band": "exit_or_avoid",
-      "weight": 0.0,
-      "confidence": 0.7,
-      "components": {
-        "momentum": 44.1,
-        "sentiment": 50.0,
-        "volume": 52.73,
-        "policy": 50.0,
-        "volatility_penalty": 13.24
-      }
-    },
-    {
       "key": "semiconductors_ex_ai",
       "name": "Semiconductors (Broad)",
-      "score": 33.2,
-      "raw_score": 51.18,
-      "band": "exit_or_avoid",
-      "weight": 0.0,
+      "score": 35.01,
+      "raw_score": 52.99,
+      "band": "hold_small",
+      "weight": 0.0201,
       "confidence": 1.0,
       "components": {
         "momentum": 27.06,
-        "sentiment": 76.92,
+        "sentiment": 84.62,
         "volume": 58.88,
-        "policy": 55.0,
+        "policy": 50.0,
         "volatility_penalty": 17.98
+      }
+    },
+    {
+      "key": "ai_compute",
+      "name": "AI & Compute",
+      "score": 31.95,
+      "raw_score": 45.19,
+      "band": "exit_or_avoid",
+      "weight": 0.0,
+      "confidence": 0.65,
+      "components": {
+        "momentum": 44.1,
+        "sentiment": 40.0,
+        "volume": 52.73,
+        "policy": 50.0,
+        "volatility_penalty": 13.24
       }
     },
     {
@@ -712,16 +712,16 @@
   "decisions": [
     {
       "symbol": "AMAT",
-      "action": "REDUCE",
-      "target_weight": 0.0021,
+      "action": "SELL",
+      "target_weight": 0.0,
       "current_weight": 0.0041,
-      "notional_delta": -204.72,
-      "reason": "trimming on negative news flow \u2014 \"Micron Stock Has Fallen About 47% Since June. Here's My Price Target for the End of 2030.\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
+      "notional_delta": -409.43,
+      "reason": "exiting on positive news flow \u2014 \"Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028. That\u2019s Good News for Micron\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-7.02%",
         "theme=Semiconductors (Broad)",
         "news_source=yahoo_rss",
-        "news_sentiment=-0.20"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "semiconductors_ex_ai"
     },
@@ -731,27 +731,28 @@
       "target_weight": 0.0,
       "current_weight": 0.0096,
       "notional_delta": -956.81,
-      "reason": "exiting on positive news flow \u2014 \"Amazon Workers Launch Global 'Make Amazon Pay' Strikes\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Coupang vs. Target: Which Retail Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-4.76%",
         "theme=Consumer Discretionary",
-        "news_source=fiscal.ai",
+        "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
       "theme_key": "consumer_discretionary"
     },
     {
       "symbol": "ASML",
-      "action": "REDUCE",
-      "target_weight": 0.0027,
+      "action": "HOLD",
+      "target_weight": 0.0073,
       "current_weight": 0.0053,
-      "notional_delta": -264.61,
-      "reason": "trimming on negative news flow \u2014 \"Micron Stock Has Fallen About 47% Since June. Here's My Price Target for the End of 2030.\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028. That\u2019s Good News for Micron\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=-4.31%",
         "theme=Semiconductors (Broad)",
+        "theme 'Semiconductors (Broad)' score 35.0 (hold_small), contribution 42.2",
         "news_source=yahoo_rss",
-        "news_sentiment=-0.20"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "semiconductors_ex_ai"
     },
@@ -761,7 +762,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.32,
-      "reason": "theme score 35.0 < reduce threshold 35 \u2014 halve position",
+      "reason": "theme score 31.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-11.68%",
         "theme=AI & Compute"
@@ -770,17 +771,15 @@
     },
     {
       "symbol": "BA",
-      "action": "BUY",
-      "target_weight": 0.0493,
+      "action": "REDUCE",
+      "target_weight": 0.0302,
       "current_weight": 0.0391,
-      "notional_delta": 1013.45,
-      "reason": "buying on positive news flow \u2014 \"What Lockheed Martin Buyers Were Betting On\" \u00b7 underweight by 1.02% vs target \u2014 add",
+      "notional_delta": -888.79,
+      "reason": "overweight by 0.89% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=2.94%",
         "theme=Defense & Aerospace",
-        "theme 'Defense & Aerospace' score 70.9 (strong_buy), contribution 78.0",
-        "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "theme 'Defense & Aerospace' score 58.9 (buy), contribution 66.0"
       ],
       "theme_key": "defense"
     },
@@ -819,7 +818,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.13,
-      "reason": "exiting on positive news flow \u2014 \"Investing.com\u2019s stocks of the week\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Should You Buy SentinelOne Stock Before Dec. 3? Palo Alto Networks Just Gave You a Big Hint.\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-9.05%",
         "theme=Cybersecurity",
@@ -891,14 +890,14 @@
     {
       "symbol": "FTNT",
       "action": "BUY",
-      "target_weight": 0.0248,
+      "target_weight": 0.0269,
       "current_weight": 0.0059,
-      "notional_delta": 1877.47,
-      "reason": "buying on positive news flow \u2014 \"Investing.com\u2019s stocks of the week\" \u00b7 underweight by 1.89% vs target \u2014 add",
+      "notional_delta": 2086.62,
+      "reason": "buying on positive news flow \u2014 \"Should You Buy SentinelOne Stock Before Dec. 3? Palo Alto Networks Just Gave You a Big Hint.\" \u00b7 underweight by 2.10% vs target \u2014 add",
       "factors": [
         "unrealized_pl=6.69%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 47.9 (starter), contribution 58.0",
+        "theme 'Cybersecurity' score 49.8 (starter), contribution 59.9",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -906,17 +905,15 @@
     },
     {
       "symbol": "GD",
-      "action": "BUY",
-      "target_weight": 0.0511,
+      "action": "REDUCE",
+      "target_weight": 0.0315,
       "current_weight": 0.0455,
-      "notional_delta": 562.24,
-      "reason": "buying on positive news flow \u2014 \"What Lockheed Martin Buyers Were Betting On\" \u00b7 underweight by 0.56% vs target \u2014 add",
+      "notional_delta": -1389.8,
+      "reason": "overweight by 1.40% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=2.60%",
         "theme=Defense & Aerospace",
-        "theme 'Defense & Aerospace' score 70.9 (strong_buy), contribution 80.8",
-        "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "theme 'Defense & Aerospace' score 58.9 (buy), contribution 68.8"
       ],
       "theme_key": "defense"
     },
@@ -940,7 +937,7 @@
       "target_weight": 0.005,
       "current_weight": 0.0099,
       "notional_delta": -493.85,
-      "reason": "theme score 35.0 < reduce threshold 35 \u2014 halve position",
+      "reason": "theme score 31.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-1.10%",
         "theme=AI & Compute"
@@ -962,15 +959,17 @@
     },
     {
       "symbol": "HD",
-      "action": "REDUCE",
-      "target_weight": 0.0353,
+      "action": "HOLD",
+      "target_weight": 0.0523,
       "current_weight": 0.055,
-      "notional_delta": -1966.04,
-      "reason": "overweight by 1.97% vs target \u2014 trim",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"Coupang vs. Target: Which Retail Stock Is a Better Buy for 2027?\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=2.90%",
         "theme=Consumer Discretionary",
-        "theme 'Consumer Discretionary' score 62.1 (buy), contribution 73.4"
+        "theme 'Consumer Discretionary' score 71.1 (strong_buy), contribution 82.4",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "consumer_discretionary"
     },
@@ -1019,32 +1018,32 @@
     },
     {
       "symbol": "LMT",
-      "action": "BUY",
-      "target_weight": 0.0511,
+      "action": "REDUCE",
+      "target_weight": 0.0315,
       "current_weight": 0.0454,
-      "notional_delta": 565.72,
-      "reason": "buying on positive news flow \u2014 \"What Lockheed Martin Buyers Were Betting On\" \u00b7 underweight by 0.57% vs target \u2014 add",
+      "notional_delta": -1386.32,
+      "reason": "trimming on positive news flow \u2014 \"Lockheed Martin to Expand ExLS Launcher Production in Ottawa\" \u00b7 overweight by 1.39% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=4.67%",
         "theme=Defense & Aerospace",
-        "theme 'Defense & Aerospace' score 70.9 (strong_buy), contribution 80.9",
-        "news_source=yahoo_rss",
+        "theme 'Defense & Aerospace' score 58.9 (buy), contribution 68.9",
+        "news_source=fiscal.ai",
         "news_sentiment=+0.20"
       ],
       "theme_key": "defense"
     },
     {
       "symbol": "LRCX",
-      "action": "REDUCE",
+      "action": "SELL",
       "target_weight": 0.0,
       "current_weight": 0.0,
-      "notional_delta": -0.13,
-      "reason": "trimming on negative news flow \u2014 \"Micron Stock Has Fallen About 47% Since June. Here's My Price Target for the End of 2030.\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
+      "notional_delta": -0.26,
+      "reason": "exiting on positive news flow \u2014 \"Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028. That\u2019s Good News for Micron\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-40.42%",
         "theme=Semiconductors (Broad)",
         "news_source=yahoo_rss",
-        "news_sentiment=-0.20"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "semiconductors_ex_ai"
     },
@@ -1054,10 +1053,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0508,
       "notional_delta": -5058.56,
-      "reason": "no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Coupang vs. Target: Which Retail Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=0.80%",
-        "theme=Consumer Discretionary"
+        "theme=Consumer Discretionary",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "consumer_discretionary"
     },
@@ -1067,7 +1068,7 @@
       "target_weight": 0.0086,
       "current_weight": 0.0171,
       "notional_delta": -852.44,
-      "reason": "trimming on legal risk (negative) \u2014 \"Protests and Legal Action Against Meta in India\" \u00b7 theme score 35.0 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on legal risk (negative) \u2014 \"Protests and Legal Action Against Meta in India\" \u00b7 theme score 31.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=1.98%",
         "theme=AI & Compute",
@@ -1111,7 +1112,7 @@
       "target_weight": 0.0082,
       "current_weight": 0.0165,
       "notional_delta": -820.59,
-      "reason": "theme score 35.0 < reduce threshold 35 \u2014 halve position",
+      "reason": "theme score 31.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-1.25%",
         "theme=AI & Compute"
@@ -1120,16 +1121,16 @@
     },
     {
       "symbol": "MU",
-      "action": "REDUCE",
+      "action": "SELL",
       "target_weight": 0.0,
       "current_weight": 0.0,
-      "notional_delta": -0.04,
-      "reason": "trimming on negative news flow \u2014 \"Micron Stock Has Fallen About 47% Since June. Here's My Price Target for the End of 2030.\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
+      "notional_delta": -0.08,
+      "reason": "exiting on positive news flow \u2014 \"Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028. That\u2019s Good News for Micron\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-33.34%",
         "theme=Semiconductors (Broad)",
         "news_source=yahoo_rss",
-        "news_sentiment=-0.20"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "semiconductors_ex_ai"
     },
@@ -1148,15 +1149,17 @@
     },
     {
       "symbol": "NKE",
-      "action": "REDUCE",
-      "target_weight": 0.0334,
+      "action": "BUY",
+      "target_weight": 0.0498,
       "current_weight": 0.0432,
-      "notional_delta": -979.92,
-      "reason": "overweight by 0.98% vs target \u2014 trim",
+      "notional_delta": 653.41,
+      "reason": "buying on positive news flow \u2014 \"Coupang vs. Target: Which Retail Stock Is a Better Buy for 2027?\" \u00b7 underweight by 0.66% vs target \u2014 add",
       "factors": [
         "unrealized_pl=1.85%",
         "theme=Consumer Discretionary",
-        "theme 'Consumer Discretionary' score 62.1 (buy), contribution 69.3"
+        "theme 'Consumer Discretionary' score 71.1 (strong_buy), contribution 78.3",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "consumer_discretionary"
     },
@@ -1166,12 +1169,10 @@
       "target_weight": 0.0,
       "current_weight": 0.0429,
       "notional_delta": -4269.09,
-      "reason": "exiting on positive news flow \u2014 \"Northrop Grumman (NOC) Stock May Trade At A Discount Despite $1.6B Missile Contract\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=4.82%",
-        "theme=Defense & Aerospace",
-        "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "theme=Defense & Aerospace"
       ],
       "theme_key": "defense"
     },
@@ -1181,7 +1182,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.06,
-      "reason": "theme score 35.0 < reduce threshold 35 \u2014 halve position",
+      "reason": "theme score 31.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-0.63%",
         "theme=AI & Compute"
@@ -1194,7 +1195,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0113,
       "notional_delta": -1124.37,
-      "reason": "exiting on positive news flow \u2014 \"Investing.com\u2019s stocks of the week\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Should You Buy SentinelOne Stock Before Dec. 3? Palo Alto Networks Just Gave You a Big Hint.\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=7.07%",
         "theme=Cybersecurity",
@@ -1219,14 +1220,14 @@
     {
       "symbol": "PANW",
       "action": "BUY",
-      "target_weight": 0.0215,
+      "target_weight": 0.0235,
       "current_weight": 0.0085,
-      "notional_delta": 1292.11,
-      "reason": "buying on positive news flow \u2014 \"Investing.com\u2019s stocks of the week\" \u00b7 underweight by 1.30% vs target \u2014 add",
+      "notional_delta": 1491.3,
+      "reason": "buying on positive news flow \u2014 \"Should You Buy SentinelOne Stock Before Dec. 3? Palo Alto Networks Just Gave You a Big Hint.\" \u00b7 underweight by 1.50% vs target \u2014 add",
       "factors": [
         "unrealized_pl=3.27%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 47.9 (starter), contribution 50.4",
+        "theme 'Cybersecurity' score 49.8 (starter), contribution 52.3",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -1283,13 +1284,10 @@
       "target_weight": 0.0,
       "current_weight": 0.0393,
       "notional_delta": -3916.92,
-      "reason": "exiting on contract win (positive) \u2014 \"RTX Unit Pratt & Whitney Wins $2.5 Billion Navy Contract\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=0.15%",
-        "theme=Defense & Aerospace",
-        "news_source=yahoo_rss",
-        "event=contract win",
-        "news_sentiment=+0.20"
+        "theme=Defense & Aerospace"
       ],
       "theme_key": "defense"
     },
@@ -1309,14 +1307,16 @@
     {
       "symbol": "SBUX",
       "action": "BUY",
-      "target_weight": 0.0333,
+      "target_weight": 0.0497,
       "current_weight": 0.0,
-      "notional_delta": 3315.93,
-      "reason": "underweight by 3.33% vs target \u2014 add",
+      "notional_delta": 4949.27,
+      "reason": "buying on positive news flow \u2014 \"Coupang vs. Target: Which Retail Stock Is a Better Buy for 2027?\" \u00b7 underweight by 4.97% vs target \u2014 add",
       "factors": [
         "unrealized_pl=3.77%",
         "theme=Consumer Discretionary",
-        "theme 'Consumer Discretionary' score 62.1 (buy), contribution 69.3"
+        "theme 'Consumer Discretionary' score 71.1 (strong_buy), contribution 78.3",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "consumer_discretionary"
     },
@@ -1353,7 +1353,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.58,
-      "reason": "theme score 35.0 < reduce threshold 35 \u2014 halve position",
+      "reason": "theme score 31.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-32.06%",
         "theme=AI & Compute"
@@ -1376,16 +1376,17 @@
     },
     {
       "symbol": "TSM",
-      "action": "REDUCE",
-      "target_weight": 0.0024,
+      "action": "HOLD",
+      "target_weight": 0.0088,
       "current_weight": 0.0049,
-      "notional_delta": -243.98,
-      "reason": "trimming on negative news flow \u2014 \"Micron Stock Has Fallen About 47% Since June. Here's My Price Target for the End of 2030.\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028. That\u2019s Good News for Micron\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=-3.18%",
         "theme=Semiconductors (Broad)",
+        "theme 'Semiconductors (Broad)' score 35.0 (hold_small), contribution 51.1",
         "news_source=yahoo_rss",
-        "news_sentiment=-0.20"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "semiconductors_ex_ai"
     },
@@ -1437,14 +1438,14 @@
     {
       "symbol": "ZS",
       "action": "BUY",
-      "target_weight": 0.0301,
+      "target_weight": 0.0324,
       "current_weight": 0.0095,
-      "notional_delta": 2046.91,
-      "reason": "buying on positive news flow \u2014 \"Investing.com\u2019s stocks of the week\" \u00b7 underweight by 2.06% vs target \u2014 add",
+      "notional_delta": 2275.98,
+      "reason": "buying on positive news flow \u2014 \"Should You Buy SentinelOne Stock Before Dec. 3? Palo Alto Networks Just Gave You a Big Hint.\" \u00b7 underweight by 2.29% vs target \u2014 add",
       "factors": [
         "unrealized_pl=5.71%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 47.9 (starter), contribution 70.3",
+        "theme 'Cybersecurity' score 49.8 (starter), contribution 72.3",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -1454,16 +1455,16 @@
   "executions": [
     {
       "symbol": "AMAT",
-      "action": "REDUCE",
-      "target_weight": 0.0021,
+      "action": "SELL",
+      "target_weight": 0.0,
       "current_weight": 0.0041,
-      "notional_delta": -204.72,
-      "reason": "trimming on negative news flow \u2014 \"Micron Stock Has Fallen About 47% Since June. Here's My Price Target for the End of 2030.\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
+      "notional_delta": -409.43,
+      "reason": "exiting on positive news flow \u2014 \"Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028. That\u2019s Good News for Micron\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-7.02%",
         "theme=Semiconductors (Broad)",
         "news_source=yahoo_rss",
-        "news_sentiment=-0.20"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "semiconductors_ex_ai",
       "executed": false,
@@ -1476,11 +1477,11 @@
       "target_weight": 0.0,
       "current_weight": 0.0096,
       "notional_delta": -956.81,
-      "reason": "exiting on positive news flow \u2014 \"Amazon Workers Launch Global 'Make Amazon Pay' Strikes\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Coupang vs. Target: Which Retail Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-4.76%",
         "theme=Consumer Discretionary",
-        "news_source=fiscal.ai",
+        "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
       "theme_key": "consumer_discretionary",
@@ -1490,16 +1491,17 @@
     },
     {
       "symbol": "ASML",
-      "action": "REDUCE",
-      "target_weight": 0.0027,
+      "action": "HOLD",
+      "target_weight": 0.0073,
       "current_weight": 0.0053,
-      "notional_delta": -264.61,
-      "reason": "trimming on negative news flow \u2014 \"Micron Stock Has Fallen About 47% Since June. Here's My Price Target for the End of 2030.\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028. That\u2019s Good News for Micron\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=-4.31%",
         "theme=Semiconductors (Broad)",
+        "theme 'Semiconductors (Broad)' score 35.0 (hold_small), contribution 42.2",
         "news_source=yahoo_rss",
-        "news_sentiment=-0.20"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "semiconductors_ex_ai",
       "executed": false,
@@ -1512,7 +1514,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.32,
-      "reason": "theme score 35.0 < reduce threshold 35 \u2014 halve position",
+      "reason": "theme score 31.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-11.68%",
         "theme=AI & Compute"
@@ -1524,17 +1526,15 @@
     },
     {
       "symbol": "BA",
-      "action": "BUY",
-      "target_weight": 0.0493,
+      "action": "REDUCE",
+      "target_weight": 0.0302,
       "current_weight": 0.0391,
-      "notional_delta": 1013.45,
-      "reason": "buying on positive news flow \u2014 \"What Lockheed Martin Buyers Were Betting On\" \u00b7 underweight by 1.02% vs target \u2014 add",
+      "notional_delta": -888.79,
+      "reason": "overweight by 0.89% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=2.94%",
         "theme=Defense & Aerospace",
-        "theme 'Defense & Aerospace' score 70.9 (strong_buy), contribution 78.0",
-        "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "theme 'Defense & Aerospace' score 58.9 (buy), contribution 66.0"
       ],
       "theme_key": "defense",
       "executed": false,
@@ -1582,7 +1582,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.13,
-      "reason": "exiting on positive news flow \u2014 \"Investing.com\u2019s stocks of the week\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Should You Buy SentinelOne Stock Before Dec. 3? Palo Alto Networks Just Gave You a Big Hint.\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-9.05%",
         "theme=Cybersecurity",
@@ -1669,14 +1669,14 @@
     {
       "symbol": "FTNT",
       "action": "BUY",
-      "target_weight": 0.0248,
+      "target_weight": 0.0269,
       "current_weight": 0.0059,
-      "notional_delta": 1877.47,
-      "reason": "buying on positive news flow \u2014 \"Investing.com\u2019s stocks of the week\" \u00b7 underweight by 1.89% vs target \u2014 add",
+      "notional_delta": 2086.62,
+      "reason": "buying on positive news flow \u2014 \"Should You Buy SentinelOne Stock Before Dec. 3? Palo Alto Networks Just Gave You a Big Hint.\" \u00b7 underweight by 2.10% vs target \u2014 add",
       "factors": [
         "unrealized_pl=6.69%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 47.9 (starter), contribution 58.0",
+        "theme 'Cybersecurity' score 49.8 (starter), contribution 59.9",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -1687,17 +1687,15 @@
     },
     {
       "symbol": "GD",
-      "action": "BUY",
-      "target_weight": 0.0511,
+      "action": "REDUCE",
+      "target_weight": 0.0315,
       "current_weight": 0.0455,
-      "notional_delta": 562.24,
-      "reason": "buying on positive news flow \u2014 \"What Lockheed Martin Buyers Were Betting On\" \u00b7 underweight by 0.56% vs target \u2014 add",
+      "notional_delta": -1389.8,
+      "reason": "overweight by 1.40% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=2.60%",
         "theme=Defense & Aerospace",
-        "theme 'Defense & Aerospace' score 70.9 (strong_buy), contribution 80.8",
-        "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "theme 'Defense & Aerospace' score 58.9 (buy), contribution 68.8"
       ],
       "theme_key": "defense",
       "executed": false,
@@ -1727,7 +1725,7 @@
       "target_weight": 0.005,
       "current_weight": 0.0099,
       "notional_delta": -493.85,
-      "reason": "theme score 35.0 < reduce threshold 35 \u2014 halve position",
+      "reason": "theme score 31.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-1.10%",
         "theme=AI & Compute"
@@ -1755,15 +1753,17 @@
     },
     {
       "symbol": "HD",
-      "action": "REDUCE",
-      "target_weight": 0.0353,
+      "action": "HOLD",
+      "target_weight": 0.0523,
       "current_weight": 0.055,
-      "notional_delta": -1966.04,
-      "reason": "overweight by 1.97% vs target \u2014 trim",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"Coupang vs. Target: Which Retail Stock Is a Better Buy for 2027?\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=2.90%",
         "theme=Consumer Discretionary",
-        "theme 'Consumer Discretionary' score 62.1 (buy), contribution 73.4"
+        "theme 'Consumer Discretionary' score 71.1 (strong_buy), contribution 82.4",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "consumer_discretionary",
       "executed": false,
@@ -1824,16 +1824,16 @@
     },
     {
       "symbol": "LMT",
-      "action": "BUY",
-      "target_weight": 0.0511,
+      "action": "REDUCE",
+      "target_weight": 0.0315,
       "current_weight": 0.0454,
-      "notional_delta": 565.72,
-      "reason": "buying on positive news flow \u2014 \"What Lockheed Martin Buyers Were Betting On\" \u00b7 underweight by 0.57% vs target \u2014 add",
+      "notional_delta": -1386.32,
+      "reason": "trimming on positive news flow \u2014 \"Lockheed Martin to Expand ExLS Launcher Production in Ottawa\" \u00b7 overweight by 1.39% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=4.67%",
         "theme=Defense & Aerospace",
-        "theme 'Defense & Aerospace' score 70.9 (strong_buy), contribution 80.9",
-        "news_source=yahoo_rss",
+        "theme 'Defense & Aerospace' score 58.9 (buy), contribution 68.9",
+        "news_source=fiscal.ai",
         "news_sentiment=+0.20"
       ],
       "theme_key": "defense",
@@ -1843,16 +1843,16 @@
     },
     {
       "symbol": "LRCX",
-      "action": "REDUCE",
+      "action": "SELL",
       "target_weight": 0.0,
       "current_weight": 0.0,
-      "notional_delta": -0.13,
-      "reason": "trimming on negative news flow \u2014 \"Micron Stock Has Fallen About 47% Since June. Here's My Price Target for the End of 2030.\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
+      "notional_delta": -0.26,
+      "reason": "exiting on positive news flow \u2014 \"Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028. That\u2019s Good News for Micron\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-40.42%",
         "theme=Semiconductors (Broad)",
         "news_source=yahoo_rss",
-        "news_sentiment=-0.20"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "semiconductors_ex_ai",
       "executed": false,
@@ -1865,10 +1865,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0508,
       "notional_delta": -5058.56,
-      "reason": "no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Coupang vs. Target: Which Retail Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=0.80%",
-        "theme=Consumer Discretionary"
+        "theme=Consumer Discretionary",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "consumer_discretionary",
       "executed": false,
@@ -1881,7 +1883,7 @@
       "target_weight": 0.0086,
       "current_weight": 0.0171,
       "notional_delta": -852.44,
-      "reason": "trimming on legal risk (negative) \u2014 \"Protests and Legal Action Against Meta in India\" \u00b7 theme score 35.0 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on legal risk (negative) \u2014 \"Protests and Legal Action Against Meta in India\" \u00b7 theme score 31.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=1.98%",
         "theme=AI & Compute",
@@ -1934,7 +1936,7 @@
       "target_weight": 0.0082,
       "current_weight": 0.0165,
       "notional_delta": -820.59,
-      "reason": "theme score 35.0 < reduce threshold 35 \u2014 halve position",
+      "reason": "theme score 31.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-1.25%",
         "theme=AI & Compute"
@@ -1946,16 +1948,16 @@
     },
     {
       "symbol": "MU",
-      "action": "REDUCE",
+      "action": "SELL",
       "target_weight": 0.0,
       "current_weight": 0.0,
-      "notional_delta": -0.04,
-      "reason": "trimming on negative news flow \u2014 \"Micron Stock Has Fallen About 47% Since June. Here's My Price Target for the End of 2030.\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
+      "notional_delta": -0.08,
+      "reason": "exiting on positive news flow \u2014 \"Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028. That\u2019s Good News for Micron\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-33.34%",
         "theme=Semiconductors (Broad)",
         "news_source=yahoo_rss",
-        "news_sentiment=-0.20"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "semiconductors_ex_ai",
       "executed": false,
@@ -1980,15 +1982,17 @@
     },
     {
       "symbol": "NKE",
-      "action": "REDUCE",
-      "target_weight": 0.0334,
+      "action": "BUY",
+      "target_weight": 0.0498,
       "current_weight": 0.0432,
-      "notional_delta": -979.92,
-      "reason": "overweight by 0.98% vs target \u2014 trim",
+      "notional_delta": 653.41,
+      "reason": "buying on positive news flow \u2014 \"Coupang vs. Target: Which Retail Stock Is a Better Buy for 2027?\" \u00b7 underweight by 0.66% vs target \u2014 add",
       "factors": [
         "unrealized_pl=1.85%",
         "theme=Consumer Discretionary",
-        "theme 'Consumer Discretionary' score 62.1 (buy), contribution 69.3"
+        "theme 'Consumer Discretionary' score 71.1 (strong_buy), contribution 78.3",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "consumer_discretionary",
       "executed": false,
@@ -2001,12 +2005,10 @@
       "target_weight": 0.0,
       "current_weight": 0.0429,
       "notional_delta": -4269.09,
-      "reason": "exiting on positive news flow \u2014 \"Northrop Grumman (NOC) Stock May Trade At A Discount Despite $1.6B Missile Contract\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=4.82%",
-        "theme=Defense & Aerospace",
-        "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "theme=Defense & Aerospace"
       ],
       "theme_key": "defense",
       "executed": false,
@@ -2019,7 +2021,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.06,
-      "reason": "theme score 35.0 < reduce threshold 35 \u2014 halve position",
+      "reason": "theme score 31.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-0.63%",
         "theme=AI & Compute"
@@ -2035,7 +2037,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0113,
       "notional_delta": -1124.37,
-      "reason": "exiting on positive news flow \u2014 \"Investing.com\u2019s stocks of the week\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Should You Buy SentinelOne Stock Before Dec. 3? Palo Alto Networks Just Gave You a Big Hint.\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=7.07%",
         "theme=Cybersecurity",
@@ -2066,14 +2068,14 @@
     {
       "symbol": "PANW",
       "action": "BUY",
-      "target_weight": 0.0215,
+      "target_weight": 0.0235,
       "current_weight": 0.0085,
-      "notional_delta": 1292.11,
-      "reason": "buying on positive news flow \u2014 \"Investing.com\u2019s stocks of the week\" \u00b7 underweight by 1.30% vs target \u2014 add",
+      "notional_delta": 1491.3,
+      "reason": "buying on positive news flow \u2014 \"Should You Buy SentinelOne Stock Before Dec. 3? Palo Alto Networks Just Gave You a Big Hint.\" \u00b7 underweight by 1.50% vs target \u2014 add",
       "factors": [
         "unrealized_pl=3.27%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 47.9 (starter), contribution 50.4",
+        "theme 'Cybersecurity' score 49.8 (starter), contribution 52.3",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -2142,13 +2144,10 @@
       "target_weight": 0.0,
       "current_weight": 0.0393,
       "notional_delta": -3916.92,
-      "reason": "exiting on contract win (positive) \u2014 \"RTX Unit Pratt & Whitney Wins $2.5 Billion Navy Contract\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=0.15%",
-        "theme=Defense & Aerospace",
-        "news_source=yahoo_rss",
-        "event=contract win",
-        "news_sentiment=+0.20"
+        "theme=Defense & Aerospace"
       ],
       "theme_key": "defense",
       "executed": false,
@@ -2174,14 +2173,16 @@
     {
       "symbol": "SBUX",
       "action": "BUY",
-      "target_weight": 0.0333,
+      "target_weight": 0.0497,
       "current_weight": 0.0,
-      "notional_delta": 3315.93,
-      "reason": "underweight by 3.33% vs target \u2014 add",
+      "notional_delta": 4949.27,
+      "reason": "buying on positive news flow \u2014 \"Coupang vs. Target: Which Retail Stock Is a Better Buy for 2027?\" \u00b7 underweight by 4.97% vs target \u2014 add",
       "factors": [
         "unrealized_pl=3.77%",
         "theme=Consumer Discretionary",
-        "theme 'Consumer Discretionary' score 62.1 (buy), contribution 69.3"
+        "theme 'Consumer Discretionary' score 71.1 (strong_buy), contribution 78.3",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "consumer_discretionary",
       "executed": false,
@@ -2227,7 +2228,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.58,
-      "reason": "theme score 35.0 < reduce threshold 35 \u2014 halve position",
+      "reason": "theme score 31.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-32.06%",
         "theme=AI & Compute"
@@ -2256,16 +2257,17 @@
     },
     {
       "symbol": "TSM",
-      "action": "REDUCE",
-      "target_weight": 0.0024,
+      "action": "HOLD",
+      "target_weight": 0.0088,
       "current_weight": 0.0049,
-      "notional_delta": -243.98,
-      "reason": "trimming on negative news flow \u2014 \"Micron Stock Has Fallen About 47% Since June. Here's My Price Target for the End of 2030.\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028. That\u2019s Good News for Micron\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=-3.18%",
         "theme=Semiconductors (Broad)",
+        "theme 'Semiconductors (Broad)' score 35.0 (hold_small), contribution 51.1",
         "news_source=yahoo_rss",
-        "news_sentiment=-0.20"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "semiconductors_ex_ai",
       "executed": false,
@@ -2329,14 +2331,14 @@
     {
       "symbol": "ZS",
       "action": "BUY",
-      "target_weight": 0.0301,
+      "target_weight": 0.0324,
       "current_weight": 0.0095,
-      "notional_delta": 2046.91,
-      "reason": "buying on positive news flow \u2014 \"Investing.com\u2019s stocks of the week\" \u00b7 underweight by 2.06% vs target \u2014 add",
+      "notional_delta": 2275.98,
+      "reason": "buying on positive news flow \u2014 \"Should You Buy SentinelOne Stock Before Dec. 3? Palo Alto Networks Just Gave You a Big Hint.\" \u00b7 underweight by 2.29% vs target \u2014 add",
       "factors": [
         "unrealized_pl=5.71%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 47.9 (starter), contribution 70.3",
+        "theme 'Cybersecurity' score 49.8 (starter), contribution 72.3",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -2347,10 +2349,6 @@
     }
   ],
   "equity_history": [
-    {
-      "t": "2026-07-31T15:06:24+00:00",
-      "v": 98409.58
-    },
     {
       "t": "2026-07-31T16:56:01+00:00",
       "v": 98947.22
@@ -4346,24 +4344,19 @@
     {
       "t": "2026-11-29T09:23:12+00:00",
       "v": 99593.78
+    },
+    {
+      "t": "2026-11-29T18:15:09+00:00",
+      "v": 99593.78
     }
   ],
   "breaking_news": [
-    {
-      "headline": "Buying new things feels wonderful. But it can also be a trap",
-      "summary": "Constantly buying new things can be problematic, says journalist Eric Athas, author of the new book \"Saying No to New.\" Here's how to break the cycle and find joy in what you already have.",
-      "source": "NPR Business",
-      "url": "https://www.npr.org/2026/11/25/nx-s1-6052361/buying-new-things-feels-wonderful-can-be-trap-break-the-cycle",
-      "published_utc": "2026-11-29T09:23:16+00:00",
-      "sentiment_score": 0.0,
-      "is_policy": false
-    },
     {
       "headline": "What to know before using AI agents for Black Friday shopping",
       "summary": "59% of U.S. shoppers plan to use AI for holiday shopping this weekend, according to the National Retail Federation",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/11/25/nx-s1-6048524/what-to-know-before-using-ai-agents-for-black-friday-shopping",
-      "published_utc": "2026-11-29T09:23:16+00:00",
+      "published_utc": "2026-11-29T18:15:14+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4372,7 +4365,7 @@
       "summary": "Flying during the holidays can be pricey. So, airlines are pitching more and more specialty brand credit cards on your flight.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/11/25/nx-s1-5860846/credit-card-perks-are-fueling-airline-profitability",
-      "published_utc": "2026-11-29T09:23:16+00:00",
+      "published_utc": "2026-11-29T18:15:14+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4381,7 +4374,7 @@
       "summary": "In China, Jensen Huang's return as Nvidia CEO is being met with a mixed reaction \u2013 as Beijing weighs whether it wants the US company's chips at all.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/11/25/nx-s1-6053915/how-jensen-huangs-return-as-nvidias-ceo-is-going-over-in-china",
-      "published_utc": "2026-11-29T09:23:16+00:00",
+      "published_utc": "2026-11-29T18:15:14+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4390,7 +4383,7 @@
       "summary": "A federal judge has blocked the Trump administration from moving to review all local broadcast licenses held by ABC. The stations air in six of the largest U.S. markets.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/11/26/nx-s1-6000576/fcc-disney-abc-first-amendment-trump-brendan-carr",
-      "published_utc": "2026-11-29T09:23:16+00:00",
+      "published_utc": "2026-11-29T18:15:14+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4399,7 +4392,7 @@
       "summary": "We get the inside scoop in how a Black Friday discount deal comes together.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/11/27/nx-s1-6054055/the-strategy-behind-those-black-friday-deals",
-      "published_utc": "2026-11-29T09:23:16+00:00",
+      "published_utc": "2026-11-29T18:15:14+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4408,7 +4401,7 @@
       "summary": "This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point. After years of losing sales, the retailer is reimagining itself \u2014 as a higher-end destination.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
-      "published_utc": "2026-11-29T09:23:16+00:00",
+      "published_utc": "2026-11-29T18:15:14+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4417,44 +4410,62 @@
       "summary": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
-      "published_utc": "2026-11-29T09:23:16+00:00",
+      "published_utc": "2026-11-29T18:15:14+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
     {
-      "headline": "Argentina's bid to stop Falklands oil drilling rejected",
-      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-11-29T09:23:16+00:00",
+      "headline": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+      "summary": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
+      "source": "NPR Business",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+      "published_utc": "2026-11-29T18:15:14+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
     {
-      "headline": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+      "headline": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+      "summary": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-11-29T09:23:16+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-11-29T18:15:14+00:00",
+      "sentiment_score": 0.2,
+      "is_policy": false
+    },
+    {
+      "headline": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+      "summary": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-11-29T18:15:14+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
     {
-      "headline": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+      "headline": "The Beach Boys co-founder Mike Love dies aged 85",
+      "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-11-29T09:23:16+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-11-29T18:15:14+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
     {
-      "headline": "Google halts 'illegal construction' of Belgian AI data centre",
-      "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+      "headline": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-11-29T09:23:16+00:00",
-      "sentiment_score": -0.2,
+      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-11-29T18:15:14+00:00",
+      "sentiment_score": 0.0,
+      "is_policy": false
+    },
+    {
+      "headline": "Switzerland votes to ease strict arms export rules",
+      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-11-29T18:15:14+00:00",
+      "sentiment_score": 0.0,
       "is_policy": false
     },
     {
@@ -4462,16 +4473,7 @@
       "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-11-29T09:23:16+00:00",
-      "sentiment_score": 0.0,
-      "is_policy": false
-    },
-    {
-      "headline": "Spaniards vote in general election with PM Sanchez in tight race",
-      "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-11-29T09:23:16+00:00",
+      "published_utc": "2026-11-29T18:15:14+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4480,25 +4482,16 @@
       "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-11-29T09:23:16+00:00",
+      "published_utc": "2026-11-29T18:15:14+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
     {
-      "headline": "Israeli leadership rivals begin talks to break election deadlock",
-      "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot are meeting after the former proposed a unity government.",
+      "headline": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-11-29T09:23:16+00:00",
-      "sentiment_score": 0.0,
-      "is_policy": false
-    },
-    {
-      "headline": "Millions of people to see average monthly mortgage payments rise by \u00a3100",
-      "summary": "More people face higher mortgage repayments when they roll off a fixed deal than previously estimated.",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-11-29T09:23:16+00:00",
+      "published_utc": "2026-11-29T18:15:14+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4507,7 +4500,16 @@
       "summary": "Poundland's management and MPs blame the retailer's owners, Gordon Brothers, but the US firm says without them the chain would have collapsed last year.",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-11-29T09:23:16+00:00",
+      "published_utc": "2026-11-29T18:15:14+00:00",
+      "sentiment_score": 0.0,
+      "is_policy": false
+    },
+    {
+      "headline": "Why solo dining is a rising self-care trend",
+      "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-11-29T18:15:14+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4516,16 +4518,16 @@
       "summary": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-11-29T09:23:16+00:00",
+      "published_utc": "2026-11-29T18:15:14+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
     {
-      "headline": "My self-care ritual is a meal at a fancy restaurant - on my own",
-      "summary": "Solo-dining is being embraced as a self-care trend and it's reshaping the restaurant industry.",
+      "headline": "Asia made a big AI bet on Nvidia. What happens now?",
+      "summary": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-11-29T09:23:16+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-11-29T18:15:14+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     }
