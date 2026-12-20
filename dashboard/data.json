@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-19T21:49:06+00:00",
+  "generated_at_utc": "2026-12-20T00:15:56+00:00",
   "mode": "PAPER",
   "endpoint": "alpaca-paper",
-  "cycle_count": 1298,
-  "last_success_utc": "2026-12-19T18:50:46+00:00",
+  "cycle_count": 1299,
+  "last_success_utc": "2026-12-19T21:49:06+00:00",
   "market_open": false,
   "config": {
     "weights": {
@@ -549,16 +549,48 @@
   ],
   "themes": [
     {
+      "key": "biotech",
+      "name": "Biotech & Pharma",
+      "score": 63.17,
+      "raw_score": 68.44,
+      "band": "buy",
+      "weight": 0.1272,
+      "confidence": 1.0,
+      "components": {
+        "momentum": 45.7,
+        "sentiment": 100.0,
+        "volume": 65.81,
+        "policy": 70.0,
+        "volatility_penalty": 5.27
+      }
+    },
+    {
+      "key": "oil_gas",
+      "name": "Oil & Gas",
+      "score": 61.14,
+      "raw_score": 62.24,
+      "band": "buy",
+      "weight": 0.1205,
+      "confidence": 1.0,
+      "components": {
+        "momentum": 57.61,
+        "sentiment": 69.23,
+        "volume": 64.61,
+        "policy": 55.0,
+        "volatility_penalty": 1.1
+      }
+    },
+    {
       "key": "ev_clean_transport",
       "name": "EV & Clean Transport",
-      "score": 64.29,
-      "raw_score": 76.07,
+      "score": 58.29,
+      "raw_score": 70.07,
       "band": "buy",
-      "weight": 0.1146,
-      "confidence": 0.75,
+      "weight": 0.0915,
+      "confidence": 0.65,
       "components": {
         "momentum": 86.7,
-        "sentiment": 80.0,
+        "sentiment": 60.0,
         "volume": 61.96,
         "policy": 50.0,
         "volatility_penalty": 11.79
@@ -567,65 +599,17 @@
     {
       "key": "financials",
       "name": "Financials & Rates",
-      "score": 63.66,
-      "raw_score": 64.0,
+      "score": 57.66,
+      "raw_score": 58.0,
       "band": "buy",
-      "weight": 0.1095,
-      "confidence": 0.7,
+      "weight": 0.0898,
+      "confidence": 0.65,
       "components": {
         "momentum": 62.77,
-        "sentiment": 70.0,
+        "sentiment": 50.0,
         "volume": 64.44,
         "policy": 50.0,
         "volatility_penalty": 0.34
-      }
-    },
-    {
-      "key": "defense",
-      "name": "Defense & Aerospace",
-      "score": 61.97,
-      "raw_score": 62.5,
-      "band": "buy",
-      "weight": 0.1047,
-      "confidence": 0.7,
-      "components": {
-        "momentum": 57.02,
-        "sentiment": 70.0,
-        "volume": 68.48,
-        "policy": 50.0,
-        "volatility_penalty": 0.53
-      }
-    },
-    {
-      "key": "cybersecurity",
-      "name": "Cybersecurity",
-      "score": 58.38,
-      "raw_score": 75.69,
-      "band": "buy",
-      "weight": 0.0974,
-      "confidence": 0.75,
-      "components": {
-        "momentum": 96.8,
-        "sentiment": 80.0,
-        "volume": 39.87,
-        "policy": 50.0,
-        "volatility_penalty": 17.31
-      }
-    },
-    {
-      "key": "consumer_discretionary",
-      "name": "Consumer Discretionary",
-      "score": 57.2,
-      "raw_score": 58.8,
-      "band": "buy",
-      "weight": 0.0912,
-      "confidence": 0.7,
-      "components": {
-        "momentum": 50.68,
-        "sentiment": 70.0,
-        "volume": 62.63,
-        "policy": 50.0,
-        "volatility_penalty": 1.6
       }
     },
     {
@@ -645,32 +629,64 @@
       }
     },
     {
-      "key": "oil_gas",
-      "name": "Oil & Gas",
-      "score": 54.87,
-      "raw_score": 55.97,
-      "band": "starter",
-      "weight": 0.0821,
+      "key": "defense",
+      "name": "Defense & Aerospace",
+      "score": 55.97,
+      "raw_score": 56.5,
+      "band": "buy",
+      "weight": 0.0852,
       "confidence": 0.65,
       "components": {
-        "momentum": 57.61,
+        "momentum": 57.02,
         "sentiment": 50.0,
-        "volume": 64.61,
+        "volume": 68.48,
         "policy": 50.0,
-        "volatility_penalty": 1.1
+        "volatility_penalty": 0.53
+      }
+    },
+    {
+      "key": "cybersecurity",
+      "name": "Cybersecurity",
+      "score": 55.38,
+      "raw_score": 72.69,
+      "band": "buy",
+      "weight": 0.0861,
+      "confidence": 0.7,
+      "components": {
+        "momentum": 96.8,
+        "sentiment": 70.0,
+        "volume": 39.87,
+        "policy": 50.0,
+        "volatility_penalty": 17.31
+      }
+    },
+    {
+      "key": "consumer_discretionary",
+      "name": "Consumer Discretionary",
+      "score": 54.2,
+      "raw_score": 55.8,
+      "band": "starter",
+      "weight": 0.0803,
+      "confidence": 0.65,
+      "components": {
+        "momentum": 50.68,
+        "sentiment": 60.0,
+        "volume": 62.63,
+        "policy": 50.0,
+        "volatility_penalty": 1.6
       }
     },
     {
       "key": "ai_compute",
       "name": "AI & Compute",
-      "score": 52.35,
-      "raw_score": 67.8,
+      "score": 51.35,
+      "raw_score": 66.8,
       "band": "starter",
-      "weight": 0.0821,
-      "confidence": 0.8,
+      "weight": 0.0769,
+      "confidence": 0.75,
       "components": {
         "momentum": 83.28,
-        "sentiment": 63.34,
+        "sentiment": 60.0,
         "volume": 52.44,
         "policy": 50.0,
         "volatility_penalty": 15.45
@@ -690,22 +706,6 @@
         "volume": 49.78,
         "policy": 55.0,
         "volatility_penalty": 20.59
-      }
-    },
-    {
-      "key": "biotech",
-      "name": "Biotech & Pharma",
-      "score": 46.17,
-      "raw_score": 51.44,
-      "band": "starter",
-      "weight": 0.06,
-      "confidence": 0.7,
-      "components": {
-        "momentum": 45.7,
-        "sentiment": 50.0,
-        "volume": 65.81,
-        "policy": 50.0,
-        "volatility_penalty": 5.27
       }
     }
   ],
@@ -728,15 +728,15 @@
     },
     {
       "symbol": "AMZN",
-      "action": "BUY",
-      "target_weight": 0.034,
+      "action": "HOLD",
+      "target_weight": 0.0301,
       "current_weight": 0.028,
-      "notional_delta": 580.96,
-      "reason": "underweight by 0.60% vs target \u2014 add",
+      "notional_delta": 0.0,
+      "reason": "within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=3.46%",
         "theme=Consumer Discretionary",
-        "theme 'Consumer Discretionary' score 57.2 (buy), contribution 73.4"
+        "theme 'Consumer Discretionary' score 54.2 (starter), contribution 70.4"
       ],
       "theme_key": "consumer_discretionary"
     },
@@ -775,57 +775,54 @@
       "target_weight": 0.0,
       "current_weight": 0.037,
       "notional_delta": -3574.48,
-      "reason": "exiting on contract win (positive) \u2014 \"Boeing Receives $255 Million U.S. Army Contract Modification for Apache Helicopters\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=0.60%",
-        "theme=Defense & Aerospace",
-        "news_source=fiscal.ai",
-        "event=contract win",
-        "news_sentiment=+0.20"
+        "theme=Defense & Aerospace"
       ],
       "theme_key": "defense"
     },
     {
       "symbol": "BAC",
       "action": "REDUCE",
-      "target_weight": 0.0357,
+      "target_weight": 0.0292,
       "current_weight": 0.041,
-      "notional_delta": -516.93,
-      "reason": "trimming on positive news flow \u2014 \"BofA Global Research Initiates Coverage on Cloudflare\" \u00b7 overweight by 0.53% vs target \u2014 trim",
+      "notional_delta": -1145.02,
+      "reason": "overweight by 1.18% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=0.73%",
         "theme=Financials & Rates",
-        "theme 'Financials & Rates' score 63.7 (buy), contribution 70.4",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.20"
+        "theme 'Financials & Rates' score 57.7 (buy), contribution 64.4"
       ],
       "theme_key": "financials"
     },
     {
       "symbol": "COP",
-      "action": "REDUCE",
-      "target_weight": 0.0272,
+      "action": "HOLD",
+      "target_weight": 0.04,
       "current_weight": 0.0359,
-      "notional_delta": -844.62,
-      "reason": "overweight by 0.87% vs target \u2014 trim",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"Chevron Is Up 28.7% in 2026. Texas Just Cleared Its 2.67-Gigawatt Microsoft Power Plant\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=-0.88%",
         "theme=Oil & Gas",
-        "theme 'Oil & Gas' score 54.9 (starter), contribution 56.9"
+        "theme 'Oil & Gas' score 61.1 (buy), contribution 63.2",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "oil_gas"
     },
     {
       "symbol": "CRWD",
       "action": "REDUCE",
-      "target_weight": 0.0321,
+      "target_weight": 0.0284,
       "current_weight": 0.0381,
-      "notional_delta": -575.75,
-      "reason": "trimming on positive news flow \u2014 \"CrowdStrike Reports 91x Increase in AI-Assisted Cyberattacks\" \u00b7 overweight by 0.60% vs target \u2014 trim",
+      "notional_delta": -933.28,
+      "reason": "trimming on positive news flow \u2014 \"CrowdStrike Reports 91x Increase in AI-Assisted Cyberattacks\" \u00b7 overweight by 0.97% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=-2.10%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 58.4 (buy), contribution 61.4",
+        "theme 'Cybersecurity' score 55.4 (buy), contribution 58.4",
         "news_source=fiscal.ai",
         "news_sentiment=+0.20"
       ],
@@ -833,15 +830,17 @@
     },
     {
       "symbol": "CVX",
-      "action": "REDUCE",
-      "target_weight": 0.0275,
+      "action": "HOLD",
+      "target_weight": 0.0403,
       "current_weight": 0.0421,
-      "notional_delta": -1408.38,
-      "reason": "overweight by 1.46% vs target \u2014 trim",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"Chevron Is Up 28.7% in 2026. Texas Just Cleared Its 2.67-Gigawatt Microsoft Power Plant\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=-0.60%",
         "theme=Oil & Gas",
-        "theme 'Oil & Gas' score 54.9 (starter), contribution 57.4"
+        "theme 'Oil & Gas' score 61.1 (buy), contribution 63.7",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "oil_gas"
     },
@@ -866,13 +865,10 @@
       "target_weight": 0.0,
       "current_weight": 0.0418,
       "notional_delta": -4041.42,
-      "reason": "exiting on recall (mixed) \u2014 \"Ford Issues Recalls for Over 344,000 Mustang Vehicles\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-1.11%",
-        "theme=EV & Clean Transport",
-        "news_source=fiscal.ai",
-        "event=recall",
-        "news_sentiment=+0.00"
+        "theme=EV & Clean Transport"
       ],
       "theme_key": "ev_clean_transport"
     },
@@ -895,56 +891,56 @@
     {
       "symbol": "FTNT",
       "action": "REDUCE",
-      "target_weight": 0.0319,
+      "target_weight": 0.0282,
       "current_weight": 0.0374,
-      "notional_delta": -533.9,
-      "reason": "overweight by 0.55% vs target \u2014 trim",
+      "notional_delta": -891.42,
+      "reason": "overweight by 0.92% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=0.32%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 58.4 (buy), contribution 60.9"
+        "theme 'Cybersecurity' score 55.4 (buy), contribution 57.9"
       ],
       "theme_key": "cybersecurity"
     },
     {
       "symbol": "GD",
-      "action": "HOLD",
-      "target_weight": 0.0374,
+      "action": "REDUCE",
+      "target_weight": 0.0307,
       "current_weight": 0.0384,
-      "notional_delta": 0.0,
-      "reason": "within 50bps of target \u2014 no trade",
+      "notional_delta": -745.51,
+      "reason": "overweight by 0.77% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=4.38%",
         "theme=Defense & Aerospace",
-        "theme 'Defense & Aerospace' score 62.0 (buy), contribution 55.2"
+        "theme 'Defense & Aerospace' score 56.0 (buy), contribution 49.2"
       ],
       "theme_key": "defense"
     },
     {
       "symbol": "GM",
-      "action": "HOLD",
-      "target_weight": 0.0396,
+      "action": "REDUCE",
+      "target_weight": 0.0317,
       "current_weight": 0.0433,
-      "notional_delta": 0.0,
-      "reason": "within 50bps of target \u2014 no trade",
+      "notional_delta": -1117.44,
+      "reason": "overweight by 1.16% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=1.11%",
         "theme=EV & Clean Transport",
-        "theme 'EV & Clean Transport' score 64.3 (buy), contribution 69.9"
+        "theme 'EV & Clean Transport' score 58.3 (buy), contribution 63.9"
       ],
       "theme_key": "ev_clean_transport"
     },
     {
       "symbol": "GOOGL",
       "action": "BUY",
-      "target_weight": 0.0282,
+      "target_weight": 0.0264,
       "current_weight": 0.0184,
-      "notional_delta": 950.45,
-      "reason": "underweight by 0.98% vs target \u2014 add",
+      "notional_delta": 776.52,
+      "reason": "underweight by 0.80% vs target \u2014 add",
       "factors": [
         "unrealized_pl=0.60%",
         "theme=AI & Compute",
-        "theme 'AI & Compute' score 52.4 (starter), contribution 66.6"
+        "theme 'AI & Compute' score 51.4 (starter), contribution 65.6"
       ],
       "theme_key": "ai_compute"
     },
@@ -1008,24 +1004,26 @@
       "target_weight": 0.0,
       "current_weight": 0.0268,
       "notional_delta": -2587.2,
-      "reason": "no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"5 High-Yield Dividend Stocks Retirees Should Buy Before the Year Ends\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-6.98%",
-        "theme=Biotech & Pharma"
+        "theme=Biotech & Pharma",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "biotech"
     },
     {
       "symbol": "LMT",
       "action": "HOLD",
-      "target_weight": 0.0331,
+      "target_weight": 0.0267,
       "current_weight": 0.0304,
       "notional_delta": 0.0,
       "reason": "holding on mixed news flow \u2014 \"Singapore Air Force Rolls Out First F-35B Stealth Fighter at Lockheed Martin Facility\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=2.65%",
         "theme=Defense & Aerospace",
-        "theme 'Defense & Aerospace' score 62.0 (buy), contribution 48.8",
+        "theme 'Defense & Aerospace' score 56.0 (buy), contribution 42.8",
         "news_source=fiscal.ai",
         "news_sentiment=+0.00"
       ],
@@ -1048,15 +1046,15 @@
     },
     {
       "symbol": "MCD",
-      "action": "BUY",
-      "target_weight": 0.0261,
+      "action": "HOLD",
+      "target_weight": 0.0228,
       "current_weight": 0.0205,
-      "notional_delta": 542.84,
-      "reason": "buying on positive news flow \u2014 \"McDonald's Launches Limited-Time 'Home Alone' Themed Adult Meal\" \u00b7 underweight by 0.56% vs target \u2014 add",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"McDonald's Launches Limited-Time 'Home Alone' Themed Adult Meal\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=-0.03%",
         "theme=Consumer Discretionary",
-        "theme 'Consumer Discretionary' score 57.2 (buy), contribution 56.5",
+        "theme 'Consumer Discretionary' score 54.2 (starter), contribution 53.5",
         "news_source=fiscal.ai",
         "news_sentiment=+0.20"
       ],
@@ -1065,14 +1063,14 @@
     {
       "symbol": "META",
       "action": "BUY",
-      "target_weight": 0.0263,
+      "target_weight": 0.0247,
       "current_weight": 0.0145,
-      "notional_delta": 1139.4,
-      "reason": "buying on legal risk (negative) \u2014 \"California Court Denies Meta's Motion to Dismiss Scam Ad Lawsuit\" \u00b7 underweight by 1.18% vs target \u2014 add",
+      "notional_delta": 984.79,
+      "reason": "buying on legal risk (negative) \u2014 \"California Court Denies Meta's Motion to Dismiss Scam Ad Lawsuit\" \u00b7 underweight by 1.02% vs target \u2014 add",
       "factors": [
         "unrealized_pl=1.55%",
         "theme=AI & Compute",
-        "theme 'AI & Compute' score 52.4 (starter), contribution 62.3",
+        "theme 'AI & Compute' score 51.4 (starter), contribution 61.3",
         "news_source=fiscal.ai",
         "event=legal risk",
         "news_sentiment=-0.20"
@@ -1081,43 +1079,45 @@
     },
     {
       "symbol": "MRNA",
-      "action": "REDUCE",
-      "target_weight": 0.0196,
+      "action": "HOLD",
+      "target_weight": 0.0418,
       "current_weight": 0.04,
-      "notional_delta": -1972.58,
-      "reason": "overweight by 2.04% vs target \u2014 trim",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"5 High-Yield Dividend Stocks Retirees Should Buy Before the Year Ends\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=-3.82%",
         "theme=Biotech & Pharma",
-        "theme 'Biotech & Pharma' score 46.2 (starter), contribution 43.4"
+        "theme 'Biotech & Pharma' score 63.2 (buy), contribution 60.4",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "biotech"
     },
     {
       "symbol": "MS",
-      "action": "HOLD",
-      "target_weight": 0.0354,
+      "action": "REDUCE",
+      "target_weight": 0.029,
       "current_weight": 0.0362,
-      "notional_delta": 0.0,
-      "reason": "within 50bps of target \u2014 no trade",
+      "notional_delta": -694.34,
+      "reason": "overweight by 0.72% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=-0.30%",
         "theme=Financials & Rates",
-        "theme 'Financials & Rates' score 63.7 (buy), contribution 70.0"
+        "theme 'Financials & Rates' score 57.7 (buy), contribution 64.0"
       ],
       "theme_key": "financials"
     },
     {
       "symbol": "MSFT",
       "action": "BUY",
-      "target_weight": 0.0275,
+      "target_weight": 0.0258,
       "current_weight": 0.018,
-      "notional_delta": 920.84,
-      "reason": "buying on positive news flow \u2014 \"Microsoft Accelerates Post-Quantum Cryptography Transition to 2027\" \u00b7 underweight by 0.95% vs target \u2014 add",
+      "notional_delta": 756.57,
+      "reason": "buying on positive news flow \u2014 \"Microsoft Accelerates Post-Quantum Cryptography Transition to 2027\" \u00b7 underweight by 0.78% vs target \u2014 add",
       "factors": [
         "unrealized_pl=-0.13%",
         "theme=AI & Compute",
-        "theme 'AI & Compute' score 52.4 (starter), contribution 65.1",
+        "theme 'AI & Compute' score 51.4 (starter), contribution 64.1",
         "news_source=fiscal.ai",
         "news_sentiment=+0.20"
       ],
@@ -1186,12 +1186,10 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.12,
-      "reason": "exiting on mixed news flow \u2014 \"NVIDIA Discloses Details Regarding Jensen Huang's CEO Reinstatement\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-6.75%",
-        "theme=AI & Compute",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "theme=AI & Compute"
       ],
       "theme_key": "ai_compute"
     },
@@ -1201,12 +1199,10 @@
       "target_weight": 0.0,
       "current_weight": 0.0122,
       "notional_delta": -1181.3,
-      "reason": "exiting on mixed news flow \u2014 \"Okta Appoints Padmanabhan Srinivasan to Board of Directors\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-4.95%",
-        "theme=Cybersecurity",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "theme=Cybersecurity"
       ],
       "theme_key": "cybersecurity"
     },
@@ -1216,24 +1212,26 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.2,
-      "reason": "no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Chevron Is Up 28.7% in 2026. Texas Just Cleared Its 2.67-Gigawatt Microsoft Power Plant\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-0.32%",
-        "theme=Oil & Gas"
+        "theme=Oil & Gas",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "oil_gas"
     },
     {
       "symbol": "PANW",
       "action": "REDUCE",
-      "target_weight": 0.0334,
+      "target_weight": 0.0295,
       "current_weight": 0.04,
-      "notional_delta": -635.55,
-      "reason": "trimming on M&A (mixed) \u2014 \"Palo Alto Networks Expands AI Cybersecurity Capabilities with Multiple Acquisitions\" \u00b7 overweight by 0.66% vs target \u2014 trim",
+      "notional_delta": -1012.4,
+      "reason": "trimming on M&A (mixed) \u2014 \"Palo Alto Networks Expands AI Cybersecurity Capabilities with Multiple Acquisitions\" \u00b7 overweight by 1.05% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=0.45%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 58.4 (buy), contribution 63.8",
+        "theme 'Cybersecurity' score 55.4 (buy), contribution 60.8",
         "news_source=fiscal.ai",
         "event=M&A",
         "news_sentiment=+0.00"
@@ -1242,17 +1240,17 @@
     },
     {
       "symbol": "PFE",
-      "action": "REDUCE",
-      "target_weight": 0.0167,
+      "action": "BUY",
+      "target_weight": 0.0373,
       "current_weight": 0.0322,
-      "notional_delta": -1501.65,
-      "reason": "trimming on mixed news flow \u2014 \"Artois Pharma, Backed by Pfizer and Merck, Files for US IPO\" \u00b7 overweight by 1.55% vs target \u2014 trim",
+      "notional_delta": 488.9,
+      "reason": "buying on positive news flow \u2014 \"5 High-Yield Dividend Stocks Retirees Should Buy Before the Year Ends\" \u00b7 underweight by 0.51% vs target \u2014 add",
       "factors": [
         "unrealized_pl=-8.72%",
         "theme=Biotech & Pharma",
-        "theme 'Biotech & Pharma' score 46.2 (starter), contribution 37.0",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "theme 'Biotech & Pharma' score 63.2 (buy), contribution 54.0",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "biotech"
     },
@@ -1262,38 +1260,40 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.0,
-      "reason": "no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"5 High-Yield Dividend Stocks Retirees Should Buy Before the Year Ends\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=5.30%",
-        "theme=Biotech & Pharma"
+        "theme=Biotech & Pharma",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "biotech"
     },
     {
       "symbol": "RIVN",
-      "action": "HOLD",
-      "target_weight": 0.0376,
+      "action": "REDUCE",
+      "target_weight": 0.03,
       "current_weight": 0.0396,
-      "notional_delta": 0.0,
-      "reason": "within 50bps of target \u2014 no trade",
+      "notional_delta": -927.48,
+      "reason": "overweight by 0.96% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=5.04%",
         "theme=EV & Clean Transport",
-        "theme 'EV & Clean Transport' score 64.3 (buy), contribution 66.4"
+        "theme 'EV & Clean Transport' score 58.3 (buy), contribution 60.4"
       ],
       "theme_key": "ev_clean_transport"
     },
     {
       "symbol": "RTX",
-      "action": "HOLD",
-      "target_weight": 0.0342,
+      "action": "REDUCE",
+      "target_weight": 0.0278,
       "current_weight": 0.0353,
-      "notional_delta": 0.0,
-      "reason": "within 50bps of target \u2014 no trade",
+      "notional_delta": -723.75,
+      "reason": "overweight by 0.75% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=2.78%",
         "theme=Defense & Aerospace",
-        "theme 'Defense & Aerospace' score 62.0 (buy), contribution 50.5"
+        "theme 'Defense & Aerospace' score 56.0 (buy), contribution 44.5"
       ],
       "theme_key": "defense"
     },
@@ -1315,17 +1315,15 @@
     },
     {
       "symbol": "SBUX",
-      "action": "BUY",
-      "target_weight": 0.0311,
+      "action": "HOLD",
+      "target_weight": 0.0274,
       "current_weight": 0.0254,
-      "notional_delta": 547.57,
-      "reason": "buying on positive news flow \u2014 \"Analyst Maintains Buy Rating on Starbucks\" \u00b7 underweight by 0.57% vs target \u2014 add",
+      "notional_delta": 0.0,
+      "reason": "within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=-2.94%",
         "theme=Consumer Discretionary",
-        "theme 'Consumer Discretionary' score 57.2 (buy), contribution 67.2",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.20"
+        "theme 'Consumer Discretionary' score 54.2 (starter), contribution 64.2"
       ],
       "theme_key": "consumer_discretionary"
     },
@@ -1350,12 +1348,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0419,
       "notional_delta": -4051.35,
-      "reason": "exiting on mixed news flow \u2014 \"SLB Q4 Margin Expected at Lower End of Guidance Range Due to North American Market Softness\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Chevron Is Up 28.7% in 2026. Texas Just Cleared Its 2.67-Gigawatt Microsoft Power Plant\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=0.34%",
         "theme=Oil & Gas",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "oil_gas"
     },
@@ -1375,14 +1373,14 @@
     {
       "symbol": "TSLA",
       "action": "REDUCE",
-      "target_weight": 0.0375,
+      "target_weight": 0.0299,
       "current_weight": 0.0441,
-      "notional_delta": -641.83,
-      "reason": "trimming on positive news flow \u2014 \"Tesla Receives Approval for Driverless Robotaxi Testing in Arizona\" \u00b7 overweight by 0.66% vs target \u2014 trim",
+      "notional_delta": -1376.21,
+      "reason": "trimming on positive news flow \u2014 \"Tesla Receives Approval for Driverless Robotaxi Testing in Arizona\" \u00b7 overweight by 1.42% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=0.81%",
         "theme=EV & Clean Transport",
-        "theme 'EV & Clean Transport' score 64.3 (buy), contribution 66.2",
+        "theme 'EV & Clean Transport' score 58.3 (buy), contribution 60.2",
         "news_source=fiscal.ai",
         "news_sentiment=+0.20"
       ],
@@ -1406,45 +1404,47 @@
     },
     {
       "symbol": "VRTX",
-      "action": "REDUCE",
-      "target_weight": 0.0237,
+      "action": "HOLD",
+      "target_weight": 0.0481,
       "current_weight": 0.0432,
-      "notional_delta": -1888.98,
-      "reason": "trimming on mixed news flow \u2014 \"Vertex Pharmaceuticals Executive Chairman Jeffrey M. Leiden Extends Employment Agreement\" \u00b7 overweight by 1.95% vs target \u2014 trim",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"5 High-Yield Dividend Stocks Retirees Should Buy Before the Year Ends\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=-2.11%",
         "theme=Biotech & Pharma",
-        "theme 'Biotech & Pharma' score 46.2 (starter), contribution 52.6",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "theme 'Biotech & Pharma' score 63.2 (buy), contribution 69.6",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "biotech"
     },
     {
       "symbol": "WFC",
       "action": "REDUCE",
-      "target_weight": 0.0384,
+      "target_weight": 0.0317,
       "current_weight": 0.0437,
-      "notional_delta": -512.46,
-      "reason": "overweight by 0.53% vs target \u2014 trim",
+      "notional_delta": -1159.87,
+      "reason": "overweight by 1.20% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=-1.12%",
         "theme=Financials & Rates",
-        "theme 'Financials & Rates' score 63.7 (buy), contribution 75.9"
+        "theme 'Financials & Rates' score 57.7 (buy), contribution 69.9"
       ],
       "theme_key": "financials"
     },
     {
       "symbol": "XOM",
-      "action": "REDUCE",
-      "target_weight": 0.0274,
+      "action": "HOLD",
+      "target_weight": 0.0402,
       "current_weight": 0.0417,
-      "notional_delta": -1385.57,
-      "reason": "overweight by 1.43% vs target \u2014 trim",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"Chevron Is Up 28.7% in 2026. Texas Just Cleared Its 2.67-Gigawatt Microsoft Power Plant\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=1.92%",
         "theme=Oil & Gas",
-        "theme 'Oil & Gas' score 54.9 (starter), contribution 57.3"
+        "theme 'Oil & Gas' score 61.1 (buy), contribution 63.5",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "oil_gas"
     },
@@ -1484,15 +1484,15 @@
     },
     {
       "symbol": "AMZN",
-      "action": "BUY",
-      "target_weight": 0.034,
+      "action": "HOLD",
+      "target_weight": 0.0301,
       "current_weight": 0.028,
-      "notional_delta": 580.96,
-      "reason": "underweight by 0.60% vs target \u2014 add",
+      "notional_delta": 0.0,
+      "reason": "within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=3.46%",
         "theme=Consumer Discretionary",
-        "theme 'Consumer Discretionary' score 57.2 (buy), contribution 73.4"
+        "theme 'Consumer Discretionary' score 54.2 (starter), contribution 70.4"
       ],
       "theme_key": "consumer_discretionary",
       "executed": false,
@@ -1540,13 +1540,10 @@
       "target_weight": 0.0,
       "current_weight": 0.037,
       "notional_delta": -3574.48,
-      "reason": "exiting on contract win (positive) \u2014 \"Boeing Receives $255 Million U.S. Army Contract Modification for Apache Helicopters\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=0.60%",
-        "theme=Defense & Aerospace",
-        "news_source=fiscal.ai",
-        "event=contract win",
-        "news_sentiment=+0.20"
+        "theme=Defense & Aerospace"
       ],
       "theme_key": "defense",
       "executed": false,
@@ -1556,16 +1553,14 @@
     {
       "symbol": "BAC",
       "action": "REDUCE",
-      "target_weight": 0.0357,
+      "target_weight": 0.0292,
       "current_weight": 0.041,
-      "notional_delta": -516.93,
-      "reason": "trimming on positive news flow \u2014 \"BofA Global Research Initiates Coverage on Cloudflare\" \u00b7 overweight by 0.53% vs target \u2014 trim",
+      "notional_delta": -1145.02,
+      "reason": "overweight by 1.18% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=0.73%",
         "theme=Financials & Rates",
-        "theme 'Financials & Rates' score 63.7 (buy), contribution 70.4",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.20"
+        "theme 'Financials & Rates' score 57.7 (buy), contribution 64.4"
       ],
       "theme_key": "financials",
       "executed": false,
@@ -1574,15 +1569,17 @@
     },
     {
       "symbol": "COP",
-      "action": "REDUCE",
-      "target_weight": 0.0272,
+      "action": "HOLD",
+      "target_weight": 0.04,
       "current_weight": 0.0359,
-      "notional_delta": -844.62,
-      "reason": "overweight by 0.87% vs target \u2014 trim",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"Chevron Is Up 28.7% in 2026. Texas Just Cleared Its 2.67-Gigawatt Microsoft Power Plant\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=-0.88%",
         "theme=Oil & Gas",
-        "theme 'Oil & Gas' score 54.9 (starter), contribution 56.9"
+        "theme 'Oil & Gas' score 61.1 (buy), contribution 63.2",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "oil_gas",
       "executed": false,
@@ -1592,14 +1589,14 @@
     {
       "symbol": "CRWD",
       "action": "REDUCE",
-      "target_weight": 0.0321,
+      "target_weight": 0.0284,
       "current_weight": 0.0381,
-      "notional_delta": -575.75,
-      "reason": "trimming on positive news flow \u2014 \"CrowdStrike Reports 91x Increase in AI-Assisted Cyberattacks\" \u00b7 overweight by 0.60% vs target \u2014 trim",
+      "notional_delta": -933.28,
+      "reason": "trimming on positive news flow \u2014 \"CrowdStrike Reports 91x Increase in AI-Assisted Cyberattacks\" \u00b7 overweight by 0.97% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=-2.10%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 58.4 (buy), contribution 61.4",
+        "theme 'Cybersecurity' score 55.4 (buy), contribution 58.4",
         "news_source=fiscal.ai",
         "news_sentiment=+0.20"
       ],
@@ -1610,15 +1607,17 @@
     },
     {
       "symbol": "CVX",
-      "action": "REDUCE",
-      "target_weight": 0.0275,
+      "action": "HOLD",
+      "target_weight": 0.0403,
       "current_weight": 0.0421,
-      "notional_delta": -1408.38,
-      "reason": "overweight by 1.46% vs target \u2014 trim",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"Chevron Is Up 28.7% in 2026. Texas Just Cleared Its 2.67-Gigawatt Microsoft Power Plant\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=-0.60%",
         "theme=Oil & Gas",
-        "theme 'Oil & Gas' score 54.9 (starter), contribution 57.4"
+        "theme 'Oil & Gas' score 61.1 (buy), contribution 63.7",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "oil_gas",
       "executed": false,
@@ -1649,13 +1648,10 @@
       "target_weight": 0.0,
       "current_weight": 0.0418,
       "notional_delta": -4041.42,
-      "reason": "exiting on recall (mixed) \u2014 \"Ford Issues Recalls for Over 344,000 Mustang Vehicles\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-1.11%",
-        "theme=EV & Clean Transport",
-        "news_source=fiscal.ai",
-        "event=recall",
-        "news_sentiment=+0.00"
+        "theme=EV & Clean Transport"
       ],
       "theme_key": "ev_clean_transport",
       "executed": false,
@@ -1684,14 +1680,14 @@
     {
       "symbol": "FTNT",
       "action": "REDUCE",
-      "target_weight": 0.0319,
+      "target_weight": 0.0282,
       "current_weight": 0.0374,
-      "notional_delta": -533.9,
-      "reason": "overweight by 0.55% vs target \u2014 trim",
+      "notional_delta": -891.42,
+      "reason": "overweight by 0.92% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=0.32%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 58.4 (buy), contribution 60.9"
+        "theme 'Cybersecurity' score 55.4 (buy), contribution 57.9"
       ],
       "theme_key": "cybersecurity",
       "executed": false,
@@ -1700,15 +1696,15 @@
     },
     {
       "symbol": "GD",
-      "action": "HOLD",
-      "target_weight": 0.0374,
+      "action": "REDUCE",
+      "target_weight": 0.0307,
       "current_weight": 0.0384,
-      "notional_delta": 0.0,
-      "reason": "within 50bps of target \u2014 no trade",
+      "notional_delta": -745.51,
+      "reason": "overweight by 0.77% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=4.38%",
         "theme=Defense & Aerospace",
-        "theme 'Defense & Aerospace' score 62.0 (buy), contribution 55.2"
+        "theme 'Defense & Aerospace' score 56.0 (buy), contribution 49.2"
       ],
       "theme_key": "defense",
       "executed": false,
@@ -1717,15 +1713,15 @@
     },
     {
       "symbol": "GM",
-      "action": "HOLD",
-      "target_weight": 0.0396,
+      "action": "REDUCE",
+      "target_weight": 0.0317,
       "current_weight": 0.0433,
-      "notional_delta": 0.0,
-      "reason": "within 50bps of target \u2014 no trade",
+      "notional_delta": -1117.44,
+      "reason": "overweight by 1.16% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=1.11%",
         "theme=EV & Clean Transport",
-        "theme 'EV & Clean Transport' score 64.3 (buy), contribution 69.9"
+        "theme 'EV & Clean Transport' score 58.3 (buy), contribution 63.9"
       ],
       "theme_key": "ev_clean_transport",
       "executed": false,
@@ -1735,14 +1731,14 @@
     {
       "symbol": "GOOGL",
       "action": "BUY",
-      "target_weight": 0.0282,
+      "target_weight": 0.0264,
       "current_weight": 0.0184,
-      "notional_delta": 950.45,
-      "reason": "underweight by 0.98% vs target \u2014 add",
+      "notional_delta": 776.52,
+      "reason": "underweight by 0.80% vs target \u2014 add",
       "factors": [
         "unrealized_pl=0.60%",
         "theme=AI & Compute",
-        "theme 'AI & Compute' score 52.4 (starter), contribution 66.6"
+        "theme 'AI & Compute' score 51.4 (starter), contribution 65.6"
       ],
       "theme_key": "ai_compute",
       "executed": false,
@@ -1821,10 +1817,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0268,
       "notional_delta": -2587.2,
-      "reason": "no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"5 High-Yield Dividend Stocks Retirees Should Buy Before the Year Ends\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-6.98%",
-        "theme=Biotech & Pharma"
+        "theme=Biotech & Pharma",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "biotech",
       "executed": false,
@@ -1834,14 +1832,14 @@
     {
       "symbol": "LMT",
       "action": "HOLD",
-      "target_weight": 0.0331,
+      "target_weight": 0.0267,
       "current_weight": 0.0304,
       "notional_delta": 0.0,
       "reason": "holding on mixed news flow \u2014 \"Singapore Air Force Rolls Out First F-35B Stealth Fighter at Lockheed Martin Facility\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=2.65%",
         "theme=Defense & Aerospace",
-        "theme 'Defense & Aerospace' score 62.0 (buy), contribution 48.8",
+        "theme 'Defense & Aerospace' score 56.0 (buy), contribution 42.8",
         "news_source=fiscal.ai",
         "news_sentiment=+0.00"
       ],
@@ -1870,15 +1868,15 @@
     },
     {
       "symbol": "MCD",
-      "action": "BUY",
-      "target_weight": 0.0261,
+      "action": "HOLD",
+      "target_weight": 0.0228,
       "current_weight": 0.0205,
-      "notional_delta": 542.84,
-      "reason": "buying on positive news flow \u2014 \"McDonald's Launches Limited-Time 'Home Alone' Themed Adult Meal\" \u00b7 underweight by 0.56% vs target \u2014 add",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"McDonald's Launches Limited-Time 'Home Alone' Themed Adult Meal\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=-0.03%",
         "theme=Consumer Discretionary",
-        "theme 'Consumer Discretionary' score 57.2 (buy), contribution 56.5",
+        "theme 'Consumer Discretionary' score 54.2 (starter), contribution 53.5",
         "news_source=fiscal.ai",
         "news_sentiment=+0.20"
       ],
@@ -1890,14 +1888,14 @@
     {
       "symbol": "META",
       "action": "BUY",
-      "target_weight": 0.0263,
+      "target_weight": 0.0247,
       "current_weight": 0.0145,
-      "notional_delta": 1139.4,
-      "reason": "buying on legal risk (negative) \u2014 \"California Court Denies Meta's Motion to Dismiss Scam Ad Lawsuit\" \u00b7 underweight by 1.18% vs target \u2014 add",
+      "notional_delta": 984.79,
+      "reason": "buying on legal risk (negative) \u2014 \"California Court Denies Meta's Motion to Dismiss Scam Ad Lawsuit\" \u00b7 underweight by 1.02% vs target \u2014 add",
       "factors": [
         "unrealized_pl=1.55%",
         "theme=AI & Compute",
-        "theme 'AI & Compute' score 52.4 (starter), contribution 62.3",
+        "theme 'AI & Compute' score 51.4 (starter), contribution 61.3",
         "news_source=fiscal.ai",
         "event=legal risk",
         "news_sentiment=-0.20"
@@ -1909,15 +1907,17 @@
     },
     {
       "symbol": "MRNA",
-      "action": "REDUCE",
-      "target_weight": 0.0196,
+      "action": "HOLD",
+      "target_weight": 0.0418,
       "current_weight": 0.04,
-      "notional_delta": -1972.58,
-      "reason": "overweight by 2.04% vs target \u2014 trim",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"5 High-Yield Dividend Stocks Retirees Should Buy Before the Year Ends\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=-3.82%",
         "theme=Biotech & Pharma",
-        "theme 'Biotech & Pharma' score 46.2 (starter), contribution 43.4"
+        "theme 'Biotech & Pharma' score 63.2 (buy), contribution 60.4",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "biotech",
       "executed": false,
@@ -1926,15 +1926,15 @@
     },
     {
       "symbol": "MS",
-      "action": "HOLD",
-      "target_weight": 0.0354,
+      "action": "REDUCE",
+      "target_weight": 0.029,
       "current_weight": 0.0362,
-      "notional_delta": 0.0,
-      "reason": "within 50bps of target \u2014 no trade",
+      "notional_delta": -694.34,
+      "reason": "overweight by 0.72% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=-0.30%",
         "theme=Financials & Rates",
-        "theme 'Financials & Rates' score 63.7 (buy), contribution 70.0"
+        "theme 'Financials & Rates' score 57.7 (buy), contribution 64.0"
       ],
       "theme_key": "financials",
       "executed": false,
@@ -1944,14 +1944,14 @@
     {
       "symbol": "MSFT",
       "action": "BUY",
-      "target_weight": 0.0275,
+      "target_weight": 0.0258,
       "current_weight": 0.018,
-      "notional_delta": 920.84,
-      "reason": "buying on positive news flow \u2014 \"Microsoft Accelerates Post-Quantum Cryptography Transition to 2027\" \u00b7 underweight by 0.95% vs target \u2014 add",
+      "notional_delta": 756.57,
+      "reason": "buying on positive news flow \u2014 \"Microsoft Accelerates Post-Quantum Cryptography Transition to 2027\" \u00b7 underweight by 0.78% vs target \u2014 add",
       "factors": [
         "unrealized_pl=-0.13%",
         "theme=AI & Compute",
-        "theme 'AI & Compute' score 52.4 (starter), contribution 65.1",
+        "theme 'AI & Compute' score 51.4 (starter), contribution 64.1",
         "news_source=fiscal.ai",
         "news_sentiment=+0.20"
       ],
@@ -2035,12 +2035,10 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.12,
-      "reason": "exiting on mixed news flow \u2014 \"NVIDIA Discloses Details Regarding Jensen Huang's CEO Reinstatement\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-6.75%",
-        "theme=AI & Compute",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "theme=AI & Compute"
       ],
       "theme_key": "ai_compute",
       "executed": false,
@@ -2053,12 +2051,10 @@
       "target_weight": 0.0,
       "current_weight": 0.0122,
       "notional_delta": -1181.3,
-      "reason": "exiting on mixed news flow \u2014 \"Okta Appoints Padmanabhan Srinivasan to Board of Directors\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-4.95%",
-        "theme=Cybersecurity",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "theme=Cybersecurity"
       ],
       "theme_key": "cybersecurity",
       "executed": false,
@@ -2071,10 +2067,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.2,
-      "reason": "no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Chevron Is Up 28.7% in 2026. Texas Just Cleared Its 2.67-Gigawatt Microsoft Power Plant\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-0.32%",
-        "theme=Oil & Gas"
+        "theme=Oil & Gas",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "oil_gas",
       "executed": false,
@@ -2084,14 +2082,14 @@
     {
       "symbol": "PANW",
       "action": "REDUCE",
-      "target_weight": 0.0334,
+      "target_weight": 0.0295,
       "current_weight": 0.04,
-      "notional_delta": -635.55,
-      "reason": "trimming on M&A (mixed) \u2014 \"Palo Alto Networks Expands AI Cybersecurity Capabilities with Multiple Acquisitions\" \u00b7 overweight by 0.66% vs target \u2014 trim",
+      "notional_delta": -1012.4,
+      "reason": "trimming on M&A (mixed) \u2014 \"Palo Alto Networks Expands AI Cybersecurity Capabilities with Multiple Acquisitions\" \u00b7 overweight by 1.05% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=0.45%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 58.4 (buy), contribution 63.8",
+        "theme 'Cybersecurity' score 55.4 (buy), contribution 60.8",
         "news_source=fiscal.ai",
         "event=M&A",
         "news_sentiment=+0.00"
@@ -2103,17 +2101,17 @@
     },
     {
       "symbol": "PFE",
-      "action": "REDUCE",
-      "target_weight": 0.0167,
+      "action": "BUY",
+      "target_weight": 0.0373,
       "current_weight": 0.0322,
-      "notional_delta": -1501.65,
-      "reason": "trimming on mixed news flow \u2014 \"Artois Pharma, Backed by Pfizer and Merck, Files for US IPO\" \u00b7 overweight by 1.55% vs target \u2014 trim",
+      "notional_delta": 488.9,
+      "reason": "buying on positive news flow \u2014 \"5 High-Yield Dividend Stocks Retirees Should Buy Before the Year Ends\" \u00b7 underweight by 0.51% vs target \u2014 add",
       "factors": [
         "unrealized_pl=-8.72%",
         "theme=Biotech & Pharma",
-        "theme 'Biotech & Pharma' score 46.2 (starter), contribution 37.0",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "theme 'Biotech & Pharma' score 63.2 (buy), contribution 54.0",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "biotech",
       "executed": false,
@@ -2126,10 +2124,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.0,
-      "reason": "no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"5 High-Yield Dividend Stocks Retirees Should Buy Before the Year Ends\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=5.30%",
-        "theme=Biotech & Pharma"
+        "theme=Biotech & Pharma",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "biotech",
       "executed": false,
@@ -2138,15 +2138,15 @@
     },
     {
       "symbol": "RIVN",
-      "action": "HOLD",
-      "target_weight": 0.0376,
+      "action": "REDUCE",
+      "target_weight": 0.03,
       "current_weight": 0.0396,
-      "notional_delta": 0.0,
-      "reason": "within 50bps of target \u2014 no trade",
+      "notional_delta": -927.48,
+      "reason": "overweight by 0.96% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=5.04%",
         "theme=EV & Clean Transport",
-        "theme 'EV & Clean Transport' score 64.3 (buy), contribution 66.4"
+        "theme 'EV & Clean Transport' score 58.3 (buy), contribution 60.4"
       ],
       "theme_key": "ev_clean_transport",
       "executed": false,
@@ -2155,15 +2155,15 @@
     },
     {
       "symbol": "RTX",
-      "action": "HOLD",
-      "target_weight": 0.0342,
+      "action": "REDUCE",
+      "target_weight": 0.0278,
       "current_weight": 0.0353,
-      "notional_delta": 0.0,
-      "reason": "within 50bps of target \u2014 no trade",
+      "notional_delta": -723.75,
+      "reason": "overweight by 0.75% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=2.78%",
         "theme=Defense & Aerospace",
-        "theme 'Defense & Aerospace' score 62.0 (buy), contribution 50.5"
+        "theme 'Defense & Aerospace' score 56.0 (buy), contribution 44.5"
       ],
       "theme_key": "defense",
       "executed": false,
@@ -2191,17 +2191,15 @@
     },
     {
       "symbol": "SBUX",
-      "action": "BUY",
-      "target_weight": 0.0311,
+      "action": "HOLD",
+      "target_weight": 0.0274,
       "current_weight": 0.0254,
-      "notional_delta": 547.57,
-      "reason": "buying on positive news flow \u2014 \"Analyst Maintains Buy Rating on Starbucks\" \u00b7 underweight by 0.57% vs target \u2014 add",
+      "notional_delta": 0.0,
+      "reason": "within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=-2.94%",
         "theme=Consumer Discretionary",
-        "theme 'Consumer Discretionary' score 57.2 (buy), contribution 67.2",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.20"
+        "theme 'Consumer Discretionary' score 54.2 (starter), contribution 64.2"
       ],
       "theme_key": "consumer_discretionary",
       "executed": false,
@@ -2232,12 +2230,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0419,
       "notional_delta": -4051.35,
-      "reason": "exiting on mixed news flow \u2014 \"SLB Q4 Margin Expected at Lower End of Guidance Range Due to North American Market Softness\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Chevron Is Up 28.7% in 2026. Texas Just Cleared Its 2.67-Gigawatt Microsoft Power Plant\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=0.34%",
         "theme=Oil & Gas",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "oil_gas",
       "executed": false,
@@ -2263,14 +2261,14 @@
     {
       "symbol": "TSLA",
       "action": "REDUCE",
-      "target_weight": 0.0375,
+      "target_weight": 0.0299,
       "current_weight": 0.0441,
-      "notional_delta": -641.83,
-      "reason": "trimming on positive news flow \u2014 \"Tesla Receives Approval for Driverless Robotaxi Testing in Arizona\" \u00b7 overweight by 0.66% vs target \u2014 trim",
+      "notional_delta": -1376.21,
+      "reason": "trimming on positive news flow \u2014 \"Tesla Receives Approval for Driverless Robotaxi Testing in Arizona\" \u00b7 overweight by 1.42% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=0.81%",
         "theme=EV & Clean Transport",
-        "theme 'EV & Clean Transport' score 64.3 (buy), contribution 66.2",
+        "theme 'EV & Clean Transport' score 58.3 (buy), contribution 60.2",
         "news_source=fiscal.ai",
         "news_sentiment=+0.20"
       ],
@@ -2300,17 +2298,17 @@
     },
     {
       "symbol": "VRTX",
-      "action": "REDUCE",
-      "target_weight": 0.0237,
+      "action": "HOLD",
+      "target_weight": 0.0481,
       "current_weight": 0.0432,
-      "notional_delta": -1888.98,
-      "reason": "trimming on mixed news flow \u2014 \"Vertex Pharmaceuticals Executive Chairman Jeffrey M. Leiden Extends Employment Agreement\" \u00b7 overweight by 1.95% vs target \u2014 trim",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"5 High-Yield Dividend Stocks Retirees Should Buy Before the Year Ends\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=-2.11%",
         "theme=Biotech & Pharma",
-        "theme 'Biotech & Pharma' score 46.2 (starter), contribution 52.6",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "theme 'Biotech & Pharma' score 63.2 (buy), contribution 69.6",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "biotech",
       "executed": false,
@@ -2320,14 +2318,14 @@
     {
       "symbol": "WFC",
       "action": "REDUCE",
-      "target_weight": 0.0384,
+      "target_weight": 0.0317,
       "current_weight": 0.0437,
-      "notional_delta": -512.46,
-      "reason": "overweight by 0.53% vs target \u2014 trim",
+      "notional_delta": -1159.87,
+      "reason": "overweight by 1.20% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=-1.12%",
         "theme=Financials & Rates",
-        "theme 'Financials & Rates' score 63.7 (buy), contribution 75.9"
+        "theme 'Financials & Rates' score 57.7 (buy), contribution 69.9"
       ],
       "theme_key": "financials",
       "executed": false,
@@ -2336,15 +2334,17 @@
     },
     {
       "symbol": "XOM",
-      "action": "REDUCE",
-      "target_weight": 0.0274,
+      "action": "HOLD",
+      "target_weight": 0.0402,
       "current_weight": 0.0417,
-      "notional_delta": -1385.57,
-      "reason": "overweight by 1.43% vs target \u2014 trim",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"Chevron Is Up 28.7% in 2026. Texas Just Cleared Its 2.67-Gigawatt Microsoft Power Plant\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=1.92%",
         "theme=Oil & Gas",
-        "theme 'Oil & Gas' score 54.9 (starter), contribution 57.3"
+        "theme 'Oil & Gas' score 61.1 (buy), contribution 63.5",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "oil_gas",
       "executed": false,
@@ -2369,10 +2369,6 @@
     }
   ],
   "equity_history": [
-    {
-      "t": "2026-08-04T07:20:01+00:00",
-      "v": 100483.65
-    },
     {
       "t": "2026-08-04T10:06:24+00:00",
       "v": 100420.9
@@ -4368,6 +4364,10 @@
     {
       "t": "2026-12-19T21:49:04+00:00",
       "v": 96628.61
+    },
+    {
+      "t": "2026-12-20T00:15:53+00:00",
+      "v": 96628.61
     }
   ],
   "breaking_news": [
@@ -4376,7 +4376,7 @@
       "summary": "Commerce Secretary Howard Lutnick faces scrutiny for his role in a secretive, multi-billion-dollar deal to mine rare earth minerals.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/16/nx-s1-6081054/whos-behind-a-firm-profiting-from-u-s-rare-earth-investments-not-even-congress-knows",
-      "published_utc": "2026-12-19T21:49:06+00:00",
+      "published_utc": "2026-12-20T00:15:56+00:00",
       "sentiment_score": 0.0,
       "is_policy": true
     },
@@ -4385,7 +4385,7 @@
       "summary": "Lutnick was questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
-      "published_utc": "2026-12-19T21:49:06+00:00",
+      "published_utc": "2026-12-20T00:15:56+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4394,7 +4394,7 @@
       "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
-      "published_utc": "2026-12-19T21:49:06+00:00",
+      "published_utc": "2026-12-20T00:15:56+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4403,7 +4403,7 @@
       "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-      "published_utc": "2026-12-19T21:49:06+00:00",
+      "published_utc": "2026-12-20T00:15:56+00:00",
       "sentiment_score": 0.2,
       "is_policy": false
     },
@@ -4412,7 +4412,7 @@
       "summary": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
       "source": "NPR Business",
       "url": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
-      "published_utc": "2026-12-19T21:49:06+00:00",
+      "published_utc": "2026-12-20T00:15:56+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4421,7 +4421,7 @@
       "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-      "published_utc": "2026-12-19T21:49:06+00:00",
+      "published_utc": "2026-12-20T00:15:56+00:00",
       "sentiment_score": 0.2,
       "is_policy": true
     },
@@ -4430,7 +4430,7 @@
       "summary": "NPR's Alina Selyukh talks with Katie Thomas of the Kearney Consumer Institute about what spending during this holiday shopping season can tell us about the state of the economy.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/19/nx-s1-6081459/consumer-expert-katie-thomas-on-what-holiday-spending-says-about-the-economy",
-      "published_utc": "2026-12-19T21:49:06+00:00",
+      "published_utc": "2026-12-20T00:15:56+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4439,7 +4439,7 @@
       "summary": "Nike once soared but has now lost its footing. NPR's Alina Selyukh talks to retail analyst Matt Powell of Spurwink River about where the sneaker company has gone wrong.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/19/nx-s1-6083869/where-did-nike-go-wrong-retail-analyst-matt-powell-on-how-it-lost-its-footing",
-      "published_utc": "2026-12-19T21:49:06+00:00",
+      "published_utc": "2026-12-20T00:15:56+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4448,7 +4448,7 @@
       "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-19T21:49:06+00:00",
+      "published_utc": "2026-12-20T00:15:56+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4457,7 +4457,7 @@
       "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-19T21:49:06+00:00",
+      "published_utc": "2026-12-20T00:15:56+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4466,7 +4466,7 @@
       "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-19T21:49:06+00:00",
+      "published_utc": "2026-12-20T00:15:56+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4475,7 +4475,7 @@
       "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-19T21:49:06+00:00",
+      "published_utc": "2026-12-20T00:15:56+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4484,7 +4484,7 @@
       "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-19T21:49:06+00:00",
+      "published_utc": "2026-12-20T00:15:56+00:00",
       "sentiment_score": -0.2,
       "is_policy": false
     },
@@ -4493,7 +4493,7 @@
       "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-19T21:49:06+00:00",
+      "published_utc": "2026-12-20T00:15:56+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4502,7 +4502,7 @@
       "summary": "The US Department of State says it will sell $7.8bn (\u00a36.1bn) in weapons to four allies.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-19T21:49:06+00:00",
+      "published_utc": "2026-12-20T00:15:56+00:00",
       "sentiment_score": -0.2,
       "is_policy": false
     },
@@ -4511,7 +4511,7 @@
       "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-19T21:49:06+00:00",
+      "published_utc": "2026-12-20T00:15:56+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4520,7 +4520,7 @@
       "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-19T21:49:06+00:00",
+      "published_utc": "2026-12-20T00:15:56+00:00",
       "sentiment_score": -0.2,
       "is_policy": false
     },
@@ -4529,7 +4529,7 @@
       "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-19T21:49:06+00:00",
+      "published_utc": "2026-12-20T00:15:56+00:00",
       "sentiment_score": 0.2,
       "is_policy": false
     },
@@ -4538,7 +4538,7 @@
       "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-19T21:49:06+00:00",
+      "published_utc": "2026-12-20T00:15:56+00:00",
       "sentiment_score": 0.2,
       "is_policy": false
     },
@@ -4547,7 +4547,7 @@
       "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-19T21:49:06+00:00",
+      "published_utc": "2026-12-20T00:15:56+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     }
