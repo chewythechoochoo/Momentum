@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-26T13:51:16+00:00",
+  "generated_at_utc": "2026-12-26T18:36:02+00:00",
   "mode": "PAPER",
   "endpoint": "alpaca-paper",
-  "cycle_count": 1326,
-  "last_success_utc": "2026-12-26T06:48:54+00:00",
+  "cycle_count": 1327,
+  "last_success_utc": "2026-12-26T13:51:16+00:00",
   "market_open": false,
   "config": {
     "weights": {
@@ -567,14 +567,14 @@
     {
       "key": "oil_gas",
       "name": "Oil & Gas",
-      "score": 73.1,
-      "raw_score": 73.91,
+      "score": 73.21,
+      "raw_score": 74.02,
       "band": "strong_buy",
-      "weight": 0.1552,
+      "weight": 0.1553,
       "confidence": 1.0,
       "components": {
         "momentum": 75.75,
-        "sentiment": 93.75,
+        "sentiment": 94.12,
         "volume": 52.44,
         "policy": 50.0,
         "volatility_penalty": 0.81
@@ -583,14 +583,14 @@
     {
       "key": "consumer_discretionary",
       "name": "Consumer Discretionary",
-      "score": 64.78,
-      "raw_score": 66.09,
+      "score": 69.07,
+      "raw_score": 70.38,
       "band": "buy",
-      "weight": 0.1326,
+      "weight": 0.1469,
       "confidence": 1.0,
       "components": {
         "momentum": 61.01,
-        "sentiment": 85.72,
+        "sentiment": 100.0,
         "volume": 52.37,
         "policy": 55.0,
         "volatility_penalty": 1.31
@@ -613,34 +613,18 @@
       }
     },
     {
-      "key": "ev_clean_transport",
-      "name": "EV & Clean Transport",
-      "score": 59.15,
-      "raw_score": 71.41,
-      "band": "buy",
-      "weight": 0.1138,
-      "confidence": 1.0,
-      "components": {
-        "momentum": 78.48,
-        "sentiment": 78.57,
-        "volume": 57.25,
-        "policy": 50.0,
-        "volatility_penalty": 12.26
-      }
-    },
-    {
       "key": "cybersecurity",
       "name": "Cybersecurity",
-      "score": 58.53,
-      "raw_score": 75.39,
+      "score": 59.2,
+      "raw_score": 76.06,
       "band": "buy",
-      "weight": 0.1118,
+      "weight": 0.114,
       "confidence": 1.0,
       "components": {
         "momentum": 93.74,
-        "sentiment": 81.82,
+        "sentiment": 85.72,
         "volume": 39.22,
-        "policy": 55.0,
+        "policy": 50.0,
         "volatility_penalty": 16.85
       }
     },
@@ -677,13 +661,29 @@
       }
     },
     {
+      "key": "ev_clean_transport",
+      "name": "EV & Clean Transport",
+      "score": 50.58,
+      "raw_score": 62.84,
+      "band": "starter",
+      "weight": 0.0703,
+      "confidence": 0.65,
+      "components": {
+        "momentum": 78.48,
+        "sentiment": 50.0,
+        "volume": 57.25,
+        "policy": 50.0,
+        "volatility_penalty": 12.26
+      }
+    },
+    {
       "key": "ai_compute",
       "name": "AI & Compute",
       "score": 43.33,
       "raw_score": 58.64,
       "band": "starter",
-      "weight": 0.0504,
-      "confidence": 0.65,
+      "weight": 0.0519,
+      "confidence": 0.7,
       "components": {
         "momentum": 74.71,
         "sentiment": 50.0,
@@ -695,16 +695,16 @@
     {
       "key": "semiconductors_ex_ai",
       "name": "Semiconductors (Broad)",
-      "score": 19.92,
-      "raw_score": 39.92,
+      "score": 33.2,
+      "raw_score": 53.19,
       "band": "exit_or_avoid",
       "weight": 0.0,
-      "confidence": 0.65,
+      "confidence": 1.0,
       "components": {
         "momentum": 27.46,
-        "sentiment": 50.0,
+        "sentiment": 90.91,
         "volume": 44.69,
-        "policy": 50.0,
+        "policy": 60.0,
         "volatility_penalty": 20.0
       }
     }
@@ -712,28 +712,30 @@
   "decisions": [
     {
       "symbol": "AMAT",
-      "action": "SELL",
-      "target_weight": 0.0,
+      "action": "REDUCE",
+      "target_weight": 0.0043,
       "current_weight": 0.0085,
-      "notional_delta": -844.79,
-      "reason": "theme score 19.9 < exit threshold 25 \u2014 fully exit",
+      "notional_delta": -422.4,
+      "reason": "trimming on positive news flow \u2014 \"Should You Forget Micron and Buy This Other AI Memory Stock Instead?\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-1.06%",
-        "theme=Semiconductors (Broad)"
+        "theme=Semiconductors (Broad)",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "semiconductors_ex_ai"
     },
     {
       "symbol": "AMZN",
       "action": "BUY",
-      "target_weight": 0.0461,
+      "target_weight": 0.051,
       "current_weight": 0.0343,
-      "notional_delta": 1167.55,
-      "reason": "buying on positive news flow \u2014 \"Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027.\" \u00b7 underweight by 1.18% vs target \u2014 add",
+      "notional_delta": 1654.21,
+      "reason": "buying on positive news flow \u2014 \"Home Depot vs. Uber Technologies: Which Stock Is a Better Buy for 2027?\" \u00b7 underweight by 1.67% vs target \u2014 add",
       "factors": [
         "unrealized_pl=2.24%",
         "theme=Consumer Discretionary",
-        "theme 'Consumer Discretionary' score 64.8 (buy), contribution 78.8",
+        "theme 'Consumer Discretionary' score 69.1 (buy), contribution 83.1",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -741,16 +743,16 @@
     },
     {
       "symbol": "ASML",
-      "action": "SELL",
-      "target_weight": 0.0,
+      "action": "REDUCE",
+      "target_weight": 0.0068,
       "current_weight": 0.0137,
-      "notional_delta": -1355.72,
-      "reason": "exiting on mixed news flow \u2014 \"U.S. Representative Kevin Hern Discloses Sale of ASML Holding N.V. Shares\" \u00b7 theme score 19.9 < exit threshold 25 \u2014 fully exit",
+      "notional_delta": -677.86,
+      "reason": "trimming on positive news flow \u2014 \"Should You Forget Micron and Buy This Other AI Memory Stock Instead?\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-3.22%",
         "theme=Semiconductors (Broad)",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "semiconductors_ex_ai"
     },
@@ -803,14 +805,14 @@
     {
       "symbol": "COP",
       "action": "BUY",
-      "target_weight": 0.0515,
+      "target_weight": 0.0516,
       "current_weight": 0.0293,
-      "notional_delta": 2200.82,
-      "reason": "buying on positive news flow \u2014 \"Oil Majors Face Growing Investor Interest in New Projects as Combined Cash Holdings Reach $138.6 Billion\" \u00b7 underweight by 2.22% vs target \u2014 add",
+      "notional_delta": 2210.75,
+      "reason": "buying on positive news flow \u2014 \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.23% vs target \u2014 add",
       "factors": [
         "unrealized_pl=3.57%",
         "theme=Oil & Gas",
-        "theme 'Oil & Gas' score 73.1 (strong_buy), contribution 83.4",
+        "theme 'Oil & Gas' score 73.2 (strong_buy), contribution 83.5",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -818,31 +820,31 @@
     },
     {
       "symbol": "CRWD",
-      "action": "HOLD",
-      "target_weight": 0.0377,
+      "action": "BUY",
+      "target_weight": 0.0384,
       "current_weight": 0.0331,
-      "notional_delta": 0.0,
-      "reason": "holding on negative news flow \u2014 \"Warning for Palo Alto: Cyber\u2019s 74% Margins Mean a Fight \u201cInto the Stone Age,\u201d per Josh Brown\" \u00b7 within 50bps of target \u2014 no trade",
+      "notional_delta": 525.7,
+      "reason": "buying on positive news flow \u2014 \"Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for 2027?\" \u00b7 underweight by 0.53% vs target \u2014 add",
       "factors": [
         "unrealized_pl=0.49%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 58.5 (buy), contribution 64.1",
+        "theme 'Cybersecurity' score 59.2 (buy), contribution 64.8",
         "news_source=yahoo_rss",
-        "news_sentiment=-0.20"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "cybersecurity"
     },
     {
       "symbol": "CVX",
       "action": "BUY",
-      "target_weight": 0.0516,
+      "target_weight": 0.0517,
       "current_weight": 0.0295,
-      "notional_delta": 2198.28,
-      "reason": "buying on positive news flow \u2014 \"Oil Majors Face Growing Investor Interest in New Projects as Combined Cash Holdings Reach $138.6 Billion\" \u00b7 underweight by 2.21% vs target \u2014 add",
+      "notional_delta": 2208.21,
+      "reason": "buying on positive news flow \u2014 \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.22% vs target \u2014 add",
       "factors": [
         "unrealized_pl=3.12%",
         "theme=Oil & Gas",
-        "theme 'Oil & Gas' score 73.1 (strong_buy), contribution 83.5",
+        "theme 'Oil & Gas' score 73.2 (strong_buy), contribution 83.6",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -865,17 +867,15 @@
     },
     {
       "symbol": "F",
-      "action": "BUY",
-      "target_weight": 0.0379,
+      "action": "REDUCE",
+      "target_weight": 0.0234,
       "current_weight": 0.0298,
-      "notional_delta": 808.55,
-      "reason": "buying on positive news flow \u2014 \"Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger\" \u00b7 underweight by 0.81% vs target \u2014 add",
+      "notional_delta": -631.54,
+      "reason": "overweight by 0.64% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=7.13%",
         "theme=EV & Clean Transport",
-        "theme 'EV & Clean Transport' score 59.1 (buy), contribution 73.5",
-        "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "theme 'EV & Clean Transport' score 50.6 (starter), contribution 64.9"
       ],
       "theme_key": "ev_clean_transport"
     },
@@ -896,17 +896,17 @@
     },
     {
       "symbol": "FTNT",
-      "action": "HOLD",
-      "target_weight": 0.0359,
+      "action": "BUY",
+      "target_weight": 0.0367,
       "current_weight": 0.0314,
-      "notional_delta": 0.0,
-      "reason": "holding on negative news flow \u2014 \"Warning for Palo Alto: Cyber\u2019s 74% Margins Mean a Fight \u201cInto the Stone Age,\u201d per Josh Brown\" \u00b7 within 50bps of target \u2014 no trade",
+      "notional_delta": 528.88,
+      "reason": "buying on positive news flow \u2014 \"Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for 2027?\" \u00b7 underweight by 0.53% vs target \u2014 add",
       "factors": [
         "unrealized_pl=1.56%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 58.5 (buy), contribution 61.1",
+        "theme 'Cybersecurity' score 59.2 (buy), contribution 61.8",
         "news_source=yahoo_rss",
-        "news_sentiment=-0.20"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "cybersecurity"
     },
@@ -928,30 +928,29 @@
     },
     {
       "symbol": "GM",
-      "action": "BUY",
-      "target_weight": 0.0429,
+      "action": "REDUCE",
+      "target_weight": 0.0269,
       "current_weight": 0.0339,
-      "notional_delta": 894.22,
-      "reason": "buying on positive news flow \u2014 \"Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger\" \u00b7 underweight by 0.90% vs target \u2014 add",
+      "notional_delta": -694.86,
+      "reason": "overweight by 0.70% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=7.99%",
         "theme=EV & Clean Transport",
-        "theme 'EV & Clean Transport' score 59.1 (buy), contribution 83.1",
-        "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "theme 'EV & Clean Transport' score 50.6 (starter), contribution 74.5"
       ],
       "theme_key": "ev_clean_transport"
     },
     {
       "symbol": "GOOGL",
-      "action": "SELL",
-      "target_weight": 0.0,
+      "action": "HOLD",
+      "target_weight": 0.0063,
       "current_weight": 0.0108,
-      "notional_delta": -1075.49,
-      "reason": "no longer in target set \u2014 exit",
+      "notional_delta": 0.0,
+      "reason": "within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=1.49%",
-        "theme=AI & Compute"
+        "theme=AI & Compute",
+        "theme 'AI & Compute' score 43.3 (starter), contribution 59.5"
       ],
       "theme_key": "ai_compute"
     },
@@ -976,7 +975,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0253,
       "notional_delta": -2515.54,
-      "reason": "exiting on positive news flow \u2014 \"Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027.\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Home Depot vs. Uber Technologies: Which Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-6.85%",
         "theme=Consumer Discretionary",
@@ -1005,22 +1004,22 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.01,
-      "reason": "exiting on positive news flow \u2014 \"Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on mixed news flow \u2014 \"Uber Takes Delivery of First Lucid Robotaxis\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-63.94%",
         "theme=EV & Clean Transport",
-        "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "news_source=fiscal.ai",
+        "news_sentiment=+0.00"
       ],
       "theme_key": "ev_clean_transport"
     },
     {
       "symbol": "LLY",
       "action": "REDUCE",
-      "target_weight": 0.0219,
+      "target_weight": 0.0242,
       "current_weight": 0.0418,
-      "notional_delta": -1974.63,
-      "reason": "overweight by 1.99% vs target \u2014 trim",
+      "notional_delta": -1746.2,
+      "reason": "overweight by 1.76% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=0.48%",
         "theme=Biotech & Pharma",
@@ -1045,28 +1044,30 @@
     },
     {
       "symbol": "LRCX",
-      "action": "SELL",
+      "action": "REDUCE",
       "target_weight": 0.0,
       "current_weight": 0.0,
-      "notional_delta": -0.66,
-      "reason": "theme score 19.9 < exit threshold 25 \u2014 fully exit",
+      "notional_delta": -0.33,
+      "reason": "trimming on positive news flow \u2014 \"Should You Forget Micron and Buy This Other AI Memory Stock Instead?\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-5.56%",
-        "theme=Semiconductors (Broad)"
+        "theme=Semiconductors (Broad)",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "semiconductors_ex_ai"
     },
     {
       "symbol": "MCD",
       "action": "BUY",
-      "target_weight": 0.0422,
+      "target_weight": 0.0469,
       "current_weight": 0.026,
-      "notional_delta": 1612.66,
-      "reason": "buying on positive news flow \u2014 \"Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027.\" \u00b7 underweight by 1.62% vs target \u2014 add",
+      "notional_delta": 2079.45,
+      "reason": "buying on positive news flow \u2014 \"Home Depot vs. Uber Technologies: Which Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.09% vs target \u2014 add",
       "factors": [
         "unrealized_pl=1.16%",
         "theme=Consumer Discretionary",
-        "theme 'Consumer Discretionary' score 64.8 (buy), contribution 72.0",
+        "theme 'Consumer Discretionary' score 69.1 (buy), contribution 76.3",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -1074,24 +1075,25 @@
     },
     {
       "symbol": "META",
-      "action": "SELL",
-      "target_weight": 0.0,
+      "action": "REDUCE",
+      "target_weight": 0.0065,
       "current_weight": 0.0118,
-      "notional_delta": -1167.19,
-      "reason": "no longer in target set \u2014 exit",
+      "notional_delta": -521.63,
+      "reason": "overweight by 0.53% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=1.02%",
-        "theme=AI & Compute"
+        "theme=AI & Compute",
+        "theme 'AI & Compute' score 43.3 (starter), contribution 62.0"
       ],
       "theme_key": "ai_compute"
     },
     {
       "symbol": "MRNA",
       "action": "BUY",
-      "target_weight": 0.0188,
+      "target_weight": 0.0208,
       "current_weight": 0.0,
-      "notional_delta": 1867.16,
-      "reason": "buying on mixed news flow \u2014 \"BofA Securities Maintains Hold Rating on Moderna\" \u00b7 underweight by 1.88% vs target \u2014 add",
+      "notional_delta": 2065.79,
+      "reason": "buying on mixed news flow \u2014 \"BofA Securities Maintains Hold Rating on Moderna\" \u00b7 underweight by 2.08% vs target \u2014 add",
       "factors": [
         "unrealized_pl=-1.18%",
         "theme=Biotech & Pharma",
@@ -1118,27 +1120,32 @@
     },
     {
       "symbol": "MSFT",
-      "action": "SELL",
-      "target_weight": 0.0,
+      "action": "REDUCE",
+      "target_weight": 0.007,
       "current_weight": 0.0127,
-      "notional_delta": -1258.81,
-      "reason": "no longer in target set \u2014 exit",
+      "notional_delta": -563.59,
+      "reason": "trimming on mixed news flow \u2014 \"Microsoft Unveils 2027 Foundational Outlook for Enterprise AI\" \u00b7 overweight by 0.57% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=2.12%",
-        "theme=AI & Compute"
+        "theme=AI & Compute",
+        "theme 'AI & Compute' score 43.3 (starter), contribution 66.7",
+        "news_source=fiscal.ai",
+        "news_sentiment=+0.00"
       ],
       "theme_key": "ai_compute"
     },
     {
       "symbol": "MU",
-      "action": "SELL",
+      "action": "REDUCE",
       "target_weight": 0.0,
       "current_weight": 0.0,
-      "notional_delta": -0.6,
-      "reason": "theme score 19.9 < exit threshold 25 \u2014 fully exit",
+      "notional_delta": -0.3,
+      "reason": "trimming on positive news flow \u2014 \"Should You Forget Micron and Buy This Other AI Memory Stock Instead?\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-5.15%",
-        "theme=Semiconductors (Broad)"
+        "theme=Semiconductors (Broad)",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "semiconductors_ex_ai"
     },
@@ -1164,7 +1171,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.22,
-      "reason": "exiting on positive news flow \u2014 \"Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027.\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Home Depot vs. Uber Technologies: Which Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-2.80%",
         "theme=Consumer Discretionary",
@@ -1207,12 +1214,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0122,
       "notional_delta": -1216.08,
-      "reason": "exiting on negative news flow \u2014 \"Warning for Palo Alto: Cyber\u2019s 74% Margins Mean a Fight \u201cInto the Stone Age,\u201d per Josh Brown\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-2.15%",
         "theme=Cybersecurity",
         "news_source=yahoo_rss",
-        "news_sentiment=-0.20"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "cybersecurity"
     },
@@ -1222,7 +1229,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.21,
-      "reason": "exiting on positive news flow \u2014 \"Occidental Petroleum Stock is Up - How to Play OXY's Rebound\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=4.45%",
         "theme=Oil & Gas",
@@ -1233,27 +1240,27 @@
     },
     {
       "symbol": "PANW",
-      "action": "HOLD",
-      "target_weight": 0.0381,
+      "action": "BUY",
+      "target_weight": 0.0389,
       "current_weight": 0.0334,
-      "notional_delta": 0.0,
-      "reason": "holding on negative news flow \u2014 \"Warning for Palo Alto: Cyber\u2019s 74% Margins Mean a Fight \u201cInto the Stone Age,\u201d per Josh Brown\" \u00b7 within 50bps of target \u2014 no trade",
+      "notional_delta": 550.41,
+      "reason": "buying on positive news flow \u2014 \"Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for 2027?\" \u00b7 underweight by 0.55% vs target \u2014 add",
       "factors": [
         "unrealized_pl=0.31%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 58.5 (buy), contribution 64.9",
+        "theme 'Cybersecurity' score 59.2 (buy), contribution 65.5",
         "news_source=yahoo_rss",
-        "news_sentiment=-0.20"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "cybersecurity"
     },
     {
       "symbol": "PFE",
       "action": "REDUCE",
-      "target_weight": 0.0241,
+      "target_weight": 0.0267,
       "current_weight": 0.0452,
-      "notional_delta": -2095.62,
-      "reason": "overweight by 2.11% vs target \u2014 trim",
+      "notional_delta": -1837.39,
+      "reason": "overweight by 1.85% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=-2.08%",
         "theme=Biotech & Pharma",
@@ -1276,17 +1283,15 @@
     },
     {
       "symbol": "RIVN",
-      "action": "BUY",
-      "target_weight": 0.0331,
+      "action": "HOLD",
+      "target_weight": 0.02,
       "current_weight": 0.0249,
-      "notional_delta": 812.08,
-      "reason": "buying on positive news flow \u2014 \"Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger\" \u00b7 underweight by 0.82% vs target \u2014 add",
+      "notional_delta": 0.0,
+      "reason": "within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=10.53%",
         "theme=EV & Clean Transport",
-        "theme 'EV & Clean Transport' score 59.1 (buy), contribution 64.2",
-        "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "theme 'EV & Clean Transport' score 50.6 (starter), contribution 55.6"
       ],
       "theme_key": "ev_clean_transport"
     },
@@ -1325,14 +1330,14 @@
     {
       "symbol": "SBUX",
       "action": "BUY",
-      "target_weight": 0.0443,
+      "target_weight": 0.049,
       "current_weight": 0.0274,
-      "notional_delta": 1678.78,
-      "reason": "buying on positive news flow \u2014 \"Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027.\" \u00b7 underweight by 1.69% vs target \u2014 add",
+      "notional_delta": 2145.57,
+      "reason": "buying on positive news flow \u2014 \"Home Depot vs. Uber Technologies: Which Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.16% vs target \u2014 add",
       "factors": [
         "unrealized_pl=3.60%",
         "theme=Consumer Discretionary",
-        "theme 'Consumer Discretionary' score 64.8 (buy), contribution 75.6",
+        "theme 'Consumer Discretionary' score 69.1 (buy), contribution 79.9",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -1360,7 +1365,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.0,
-      "reason": "exiting on positive news flow \u2014 \"Is SLB (SLB) a Buy as Wall Street Analysts Look Optimistic?\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=5.33%",
         "theme=Oil & Gas",
@@ -1388,25 +1393,25 @@
       "target_weight": 0.0,
       "current_weight": 0.043,
       "notional_delta": -4267.46,
-      "reason": "exiting on positive news flow \u2014 \"Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=0.85%",
-        "theme=EV & Clean Transport",
-        "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "theme=EV & Clean Transport"
       ],
       "theme_key": "ev_clean_transport"
     },
     {
       "symbol": "TSM",
-      "action": "SELL",
-      "target_weight": 0.0,
+      "action": "REDUCE",
+      "target_weight": 0.0067,
       "current_weight": 0.0133,
-      "notional_delta": -1323.26,
-      "reason": "theme score 19.9 < exit threshold 25 \u2014 fully exit",
+      "notional_delta": -661.63,
+      "reason": "trimming on positive news flow \u2014 \"Should You Forget Micron and Buy This Other AI Memory Stock Instead?\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-0.88%",
-        "theme=Semiconductors (Broad)"
+        "theme=Semiconductors (Broad)",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "semiconductors_ex_ai"
     },
@@ -1440,14 +1445,14 @@
     {
       "symbol": "XOM",
       "action": "BUY",
-      "target_weight": 0.052,
+      "target_weight": 0.0521,
       "current_weight": 0.0295,
-      "notional_delta": 2236.27,
-      "reason": "buying on positive news flow \u2014 \"Oil Majors Face Growing Investor Interest in New Projects as Combined Cash Holdings Reach $138.6 Billion\" \u00b7 underweight by 2.25% vs target \u2014 add",
+      "notional_delta": 2246.21,
+      "reason": "buying on positive news flow \u2014 \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.26% vs target \u2014 add",
       "factors": [
         "unrealized_pl=4.06%",
         "theme=Oil & Gas",
-        "theme 'Oil & Gas' score 73.1 (strong_buy), contribution 84.2",
+        "theme 'Oil & Gas' score 73.2 (strong_buy), contribution 84.3",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -1459,12 +1464,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0058,
       "notional_delta": -574.43,
-      "reason": "exiting on negative news flow \u2014 \"Warning for Palo Alto: Cyber\u2019s 74% Margins Mean a Fight \u201cInto the Stone Age,\u201d per Josh Brown\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=27.75%",
         "theme=Cybersecurity",
         "news_source=yahoo_rss",
-        "news_sentiment=-0.20"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "cybersecurity"
     }
@@ -1472,14 +1477,16 @@
   "executions": [
     {
       "symbol": "AMAT",
-      "action": "SELL",
-      "target_weight": 0.0,
+      "action": "REDUCE",
+      "target_weight": 0.0043,
       "current_weight": 0.0085,
-      "notional_delta": -844.79,
-      "reason": "theme score 19.9 < exit threshold 25 \u2014 fully exit",
+      "notional_delta": -422.4,
+      "reason": "trimming on positive news flow \u2014 \"Should You Forget Micron and Buy This Other AI Memory Stock Instead?\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-1.06%",
-        "theme=Semiconductors (Broad)"
+        "theme=Semiconductors (Broad)",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "semiconductors_ex_ai",
       "executed": false,
@@ -1489,14 +1496,14 @@
     {
       "symbol": "AMZN",
       "action": "BUY",
-      "target_weight": 0.0461,
+      "target_weight": 0.051,
       "current_weight": 0.0343,
-      "notional_delta": 1167.55,
-      "reason": "buying on positive news flow \u2014 \"Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027.\" \u00b7 underweight by 1.18% vs target \u2014 add",
+      "notional_delta": 1654.21,
+      "reason": "buying on positive news flow \u2014 \"Home Depot vs. Uber Technologies: Which Stock Is a Better Buy for 2027?\" \u00b7 underweight by 1.67% vs target \u2014 add",
       "factors": [
         "unrealized_pl=2.24%",
         "theme=Consumer Discretionary",
-        "theme 'Consumer Discretionary' score 64.8 (buy), contribution 78.8",
+        "theme 'Consumer Discretionary' score 69.1 (buy), contribution 83.1",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -1507,16 +1514,16 @@
     },
     {
       "symbol": "ASML",
-      "action": "SELL",
-      "target_weight": 0.0,
+      "action": "REDUCE",
+      "target_weight": 0.0068,
       "current_weight": 0.0137,
-      "notional_delta": -1355.72,
-      "reason": "exiting on mixed news flow \u2014 \"U.S. Representative Kevin Hern Discloses Sale of ASML Holding N.V. Shares\" \u00b7 theme score 19.9 < exit threshold 25 \u2014 fully exit",
+      "notional_delta": -677.86,
+      "reason": "trimming on positive news flow \u2014 \"Should You Forget Micron and Buy This Other AI Memory Stock Instead?\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-3.22%",
         "theme=Semiconductors (Broad)",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "semiconductors_ex_ai",
       "executed": false,
@@ -1581,14 +1588,14 @@
     {
       "symbol": "COP",
       "action": "BUY",
-      "target_weight": 0.0515,
+      "target_weight": 0.0516,
       "current_weight": 0.0293,
-      "notional_delta": 2200.82,
-      "reason": "buying on positive news flow \u2014 \"Oil Majors Face Growing Investor Interest in New Projects as Combined Cash Holdings Reach $138.6 Billion\" \u00b7 underweight by 2.22% vs target \u2014 add",
+      "notional_delta": 2210.75,
+      "reason": "buying on positive news flow \u2014 \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.23% vs target \u2014 add",
       "factors": [
         "unrealized_pl=3.57%",
         "theme=Oil & Gas",
-        "theme 'Oil & Gas' score 73.1 (strong_buy), contribution 83.4",
+        "theme 'Oil & Gas' score 73.2 (strong_buy), contribution 83.5",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -1599,17 +1606,17 @@
     },
     {
       "symbol": "CRWD",
-      "action": "HOLD",
-      "target_weight": 0.0377,
+      "action": "BUY",
+      "target_weight": 0.0384,
       "current_weight": 0.0331,
-      "notional_delta": 0.0,
-      "reason": "holding on negative news flow \u2014 \"Warning for Palo Alto: Cyber\u2019s 74% Margins Mean a Fight \u201cInto the Stone Age,\u201d per Josh Brown\" \u00b7 within 50bps of target \u2014 no trade",
+      "notional_delta": 525.7,
+      "reason": "buying on positive news flow \u2014 \"Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for 2027?\" \u00b7 underweight by 0.53% vs target \u2014 add",
       "factors": [
         "unrealized_pl=0.49%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 58.5 (buy), contribution 64.1",
+        "theme 'Cybersecurity' score 59.2 (buy), contribution 64.8",
         "news_source=yahoo_rss",
-        "news_sentiment=-0.20"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "cybersecurity",
       "executed": false,
@@ -1619,14 +1626,14 @@
     {
       "symbol": "CVX",
       "action": "BUY",
-      "target_weight": 0.0516,
+      "target_weight": 0.0517,
       "current_weight": 0.0295,
-      "notional_delta": 2198.28,
-      "reason": "buying on positive news flow \u2014 \"Oil Majors Face Growing Investor Interest in New Projects as Combined Cash Holdings Reach $138.6 Billion\" \u00b7 underweight by 2.21% vs target \u2014 add",
+      "notional_delta": 2208.21,
+      "reason": "buying on positive news flow \u2014 \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.22% vs target \u2014 add",
       "factors": [
         "unrealized_pl=3.12%",
         "theme=Oil & Gas",
-        "theme 'Oil & Gas' score 73.1 (strong_buy), contribution 83.5",
+        "theme 'Oil & Gas' score 73.2 (strong_buy), contribution 83.6",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -1655,17 +1662,15 @@
     },
     {
       "symbol": "F",
-      "action": "BUY",
-      "target_weight": 0.0379,
+      "action": "REDUCE",
+      "target_weight": 0.0234,
       "current_weight": 0.0298,
-      "notional_delta": 808.55,
-      "reason": "buying on positive news flow \u2014 \"Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger\" \u00b7 underweight by 0.81% vs target \u2014 add",
+      "notional_delta": -631.54,
+      "reason": "overweight by 0.64% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=7.13%",
         "theme=EV & Clean Transport",
-        "theme 'EV & Clean Transport' score 59.1 (buy), contribution 73.5",
-        "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "theme 'EV & Clean Transport' score 50.6 (starter), contribution 64.9"
       ],
       "theme_key": "ev_clean_transport",
       "executed": false,
@@ -1692,17 +1697,17 @@
     },
     {
       "symbol": "FTNT",
-      "action": "HOLD",
-      "target_weight": 0.0359,
+      "action": "BUY",
+      "target_weight": 0.0367,
       "current_weight": 0.0314,
-      "notional_delta": 0.0,
-      "reason": "holding on negative news flow \u2014 \"Warning for Palo Alto: Cyber\u2019s 74% Margins Mean a Fight \u201cInto the Stone Age,\u201d per Josh Brown\" \u00b7 within 50bps of target \u2014 no trade",
+      "notional_delta": 528.88,
+      "reason": "buying on positive news flow \u2014 \"Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for 2027?\" \u00b7 underweight by 0.53% vs target \u2014 add",
       "factors": [
         "unrealized_pl=1.56%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 58.5 (buy), contribution 61.1",
+        "theme 'Cybersecurity' score 59.2 (buy), contribution 61.8",
         "news_source=yahoo_rss",
-        "news_sentiment=-0.20"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "cybersecurity",
       "executed": false,
@@ -1730,17 +1735,15 @@
     },
     {
       "symbol": "GM",
-      "action": "BUY",
-      "target_weight": 0.0429,
+      "action": "REDUCE",
+      "target_weight": 0.0269,
       "current_weight": 0.0339,
-      "notional_delta": 894.22,
-      "reason": "buying on positive news flow \u2014 \"Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger\" \u00b7 underweight by 0.90% vs target \u2014 add",
+      "notional_delta": -694.86,
+      "reason": "overweight by 0.70% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=7.99%",
         "theme=EV & Clean Transport",
-        "theme 'EV & Clean Transport' score 59.1 (buy), contribution 83.1",
-        "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "theme 'EV & Clean Transport' score 50.6 (starter), contribution 74.5"
       ],
       "theme_key": "ev_clean_transport",
       "executed": false,
@@ -1749,14 +1752,15 @@
     },
     {
       "symbol": "GOOGL",
-      "action": "SELL",
-      "target_weight": 0.0,
+      "action": "HOLD",
+      "target_weight": 0.0063,
       "current_weight": 0.0108,
-      "notional_delta": -1075.49,
-      "reason": "no longer in target set \u2014 exit",
+      "notional_delta": 0.0,
+      "reason": "within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=1.49%",
-        "theme=AI & Compute"
+        "theme=AI & Compute",
+        "theme 'AI & Compute' score 43.3 (starter), contribution 59.5"
       ],
       "theme_key": "ai_compute",
       "executed": false,
@@ -1787,7 +1791,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0253,
       "notional_delta": -2515.54,
-      "reason": "exiting on positive news flow \u2014 \"Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027.\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Home Depot vs. Uber Technologies: Which Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-6.85%",
         "theme=Consumer Discretionary",
@@ -1822,12 +1826,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.01,
-      "reason": "exiting on positive news flow \u2014 \"Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on mixed news flow \u2014 \"Uber Takes Delivery of First Lucid Robotaxis\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-63.94%",
         "theme=EV & Clean Transport",
-        "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "news_source=fiscal.ai",
+        "news_sentiment=+0.00"
       ],
       "theme_key": "ev_clean_transport",
       "executed": false,
@@ -1837,10 +1841,10 @@
     {
       "symbol": "LLY",
       "action": "REDUCE",
-      "target_weight": 0.0219,
+      "target_weight": 0.0242,
       "current_weight": 0.0418,
-      "notional_delta": -1974.63,
-      "reason": "overweight by 1.99% vs target \u2014 trim",
+      "notional_delta": -1746.2,
+      "reason": "overweight by 1.76% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=0.48%",
         "theme=Biotech & Pharma",
@@ -1871,14 +1875,16 @@
     },
     {
       "symbol": "LRCX",
-      "action": "SELL",
+      "action": "REDUCE",
       "target_weight": 0.0,
       "current_weight": 0.0,
-      "notional_delta": -0.66,
-      "reason": "theme score 19.9 < exit threshold 25 \u2014 fully exit",
+      "notional_delta": -0.33,
+      "reason": "trimming on positive news flow \u2014 \"Should You Forget Micron and Buy This Other AI Memory Stock Instead?\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-5.56%",
-        "theme=Semiconductors (Broad)"
+        "theme=Semiconductors (Broad)",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "semiconductors_ex_ai",
       "executed": false,
@@ -1888,14 +1894,14 @@
     {
       "symbol": "MCD",
       "action": "BUY",
-      "target_weight": 0.0422,
+      "target_weight": 0.0469,
       "current_weight": 0.026,
-      "notional_delta": 1612.66,
-      "reason": "buying on positive news flow \u2014 \"Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027.\" \u00b7 underweight by 1.62% vs target \u2014 add",
+      "notional_delta": 2079.45,
+      "reason": "buying on positive news flow \u2014 \"Home Depot vs. Uber Technologies: Which Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.09% vs target \u2014 add",
       "factors": [
         "unrealized_pl=1.16%",
         "theme=Consumer Discretionary",
-        "theme 'Consumer Discretionary' score 64.8 (buy), contribution 72.0",
+        "theme 'Consumer Discretionary' score 69.1 (buy), contribution 76.3",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -1906,14 +1912,15 @@
     },
     {
       "symbol": "META",
-      "action": "SELL",
-      "target_weight": 0.0,
+      "action": "REDUCE",
+      "target_weight": 0.0065,
       "current_weight": 0.0118,
-      "notional_delta": -1167.19,
-      "reason": "no longer in target set \u2014 exit",
+      "notional_delta": -521.63,
+      "reason": "overweight by 0.53% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=1.02%",
-        "theme=AI & Compute"
+        "theme=AI & Compute",
+        "theme 'AI & Compute' score 43.3 (starter), contribution 62.0"
       ],
       "theme_key": "ai_compute",
       "executed": false,
@@ -1923,10 +1930,10 @@
     {
       "symbol": "MRNA",
       "action": "BUY",
-      "target_weight": 0.0188,
+      "target_weight": 0.0208,
       "current_weight": 0.0,
-      "notional_delta": 1867.16,
-      "reason": "buying on mixed news flow \u2014 \"BofA Securities Maintains Hold Rating on Moderna\" \u00b7 underweight by 1.88% vs target \u2014 add",
+      "notional_delta": 2065.79,
+      "reason": "buying on mixed news flow \u2014 \"BofA Securities Maintains Hold Rating on Moderna\" \u00b7 underweight by 2.08% vs target \u2014 add",
       "factors": [
         "unrealized_pl=-1.18%",
         "theme=Biotech & Pharma",
@@ -1959,14 +1966,17 @@
     },
     {
       "symbol": "MSFT",
-      "action": "SELL",
-      "target_weight": 0.0,
+      "action": "REDUCE",
+      "target_weight": 0.007,
       "current_weight": 0.0127,
-      "notional_delta": -1258.81,
-      "reason": "no longer in target set \u2014 exit",
+      "notional_delta": -563.59,
+      "reason": "trimming on mixed news flow \u2014 \"Microsoft Unveils 2027 Foundational Outlook for Enterprise AI\" \u00b7 overweight by 0.57% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=2.12%",
-        "theme=AI & Compute"
+        "theme=AI & Compute",
+        "theme 'AI & Compute' score 43.3 (starter), contribution 66.7",
+        "news_source=fiscal.ai",
+        "news_sentiment=+0.00"
       ],
       "theme_key": "ai_compute",
       "executed": false,
@@ -1975,14 +1985,16 @@
     },
     {
       "symbol": "MU",
-      "action": "SELL",
+      "action": "REDUCE",
       "target_weight": 0.0,
       "current_weight": 0.0,
-      "notional_delta": -0.6,
-      "reason": "theme score 19.9 < exit threshold 25 \u2014 fully exit",
+      "notional_delta": -0.3,
+      "reason": "trimming on positive news flow \u2014 \"Should You Forget Micron and Buy This Other AI Memory Stock Instead?\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-5.15%",
-        "theme=Semiconductors (Broad)"
+        "theme=Semiconductors (Broad)",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "semiconductors_ex_ai",
       "executed": false,
@@ -2014,7 +2026,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.22,
-      "reason": "exiting on positive news flow \u2014 \"Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027.\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Home Depot vs. Uber Technologies: Which Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-2.80%",
         "theme=Consumer Discretionary",
@@ -2066,12 +2078,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0122,
       "notional_delta": -1216.08,
-      "reason": "exiting on negative news flow \u2014 \"Warning for Palo Alto: Cyber\u2019s 74% Margins Mean a Fight \u201cInto the Stone Age,\u201d per Josh Brown\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-2.15%",
         "theme=Cybersecurity",
         "news_source=yahoo_rss",
-        "news_sentiment=-0.20"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "cybersecurity",
       "executed": false,
@@ -2084,7 +2096,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.21,
-      "reason": "exiting on positive news flow \u2014 \"Occidental Petroleum Stock is Up - How to Play OXY's Rebound\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=4.45%",
         "theme=Oil & Gas",
@@ -2098,17 +2110,17 @@
     },
     {
       "symbol": "PANW",
-      "action": "HOLD",
-      "target_weight": 0.0381,
+      "action": "BUY",
+      "target_weight": 0.0389,
       "current_weight": 0.0334,
-      "notional_delta": 0.0,
-      "reason": "holding on negative news flow \u2014 \"Warning for Palo Alto: Cyber\u2019s 74% Margins Mean a Fight \u201cInto the Stone Age,\u201d per Josh Brown\" \u00b7 within 50bps of target \u2014 no trade",
+      "notional_delta": 550.41,
+      "reason": "buying on positive news flow \u2014 \"Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for 2027?\" \u00b7 underweight by 0.55% vs target \u2014 add",
       "factors": [
         "unrealized_pl=0.31%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 58.5 (buy), contribution 64.9",
+        "theme 'Cybersecurity' score 59.2 (buy), contribution 65.5",
         "news_source=yahoo_rss",
-        "news_sentiment=-0.20"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "cybersecurity",
       "executed": false,
@@ -2118,10 +2130,10 @@
     {
       "symbol": "PFE",
       "action": "REDUCE",
-      "target_weight": 0.0241,
+      "target_weight": 0.0267,
       "current_weight": 0.0452,
-      "notional_delta": -2095.62,
-      "reason": "overweight by 2.11% vs target \u2014 trim",
+      "notional_delta": -1837.39,
+      "reason": "overweight by 1.85% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=-2.08%",
         "theme=Biotech & Pharma",
@@ -2150,17 +2162,15 @@
     },
     {
       "symbol": "RIVN",
-      "action": "BUY",
-      "target_weight": 0.0331,
+      "action": "HOLD",
+      "target_weight": 0.02,
       "current_weight": 0.0249,
-      "notional_delta": 812.08,
-      "reason": "buying on positive news flow \u2014 \"Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger\" \u00b7 underweight by 0.82% vs target \u2014 add",
+      "notional_delta": 0.0,
+      "reason": "within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=10.53%",
         "theme=EV & Clean Transport",
-        "theme 'EV & Clean Transport' score 59.1 (buy), contribution 64.2",
-        "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "theme 'EV & Clean Transport' score 50.6 (starter), contribution 55.6"
       ],
       "theme_key": "ev_clean_transport",
       "executed": false,
@@ -2208,14 +2218,14 @@
     {
       "symbol": "SBUX",
       "action": "BUY",
-      "target_weight": 0.0443,
+      "target_weight": 0.049,
       "current_weight": 0.0274,
-      "notional_delta": 1678.78,
-      "reason": "buying on positive news flow \u2014 \"Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027.\" \u00b7 underweight by 1.69% vs target \u2014 add",
+      "notional_delta": 2145.57,
+      "reason": "buying on positive news flow \u2014 \"Home Depot vs. Uber Technologies: Which Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.16% vs target \u2014 add",
       "factors": [
         "unrealized_pl=3.60%",
         "theme=Consumer Discretionary",
-        "theme 'Consumer Discretionary' score 64.8 (buy), contribution 75.6",
+        "theme 'Consumer Discretionary' score 69.1 (buy), contribution 79.9",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -2249,7 +2259,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.0,
-      "reason": "exiting on positive news flow \u2014 \"Is SLB (SLB) a Buy as Wall Street Analysts Look Optimistic?\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=5.33%",
         "theme=Oil & Gas",
@@ -2283,12 +2293,10 @@
       "target_weight": 0.0,
       "current_weight": 0.043,
       "notional_delta": -4267.46,
-      "reason": "exiting on positive news flow \u2014 \"Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=0.85%",
-        "theme=EV & Clean Transport",
-        "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "theme=EV & Clean Transport"
       ],
       "theme_key": "ev_clean_transport",
       "executed": false,
@@ -2297,14 +2305,16 @@
     },
     {
       "symbol": "TSM",
-      "action": "SELL",
-      "target_weight": 0.0,
+      "action": "REDUCE",
+      "target_weight": 0.0067,
       "current_weight": 0.0133,
-      "notional_delta": -1323.26,
-      "reason": "theme score 19.9 < exit threshold 25 \u2014 fully exit",
+      "notional_delta": -661.63,
+      "reason": "trimming on positive news flow \u2014 \"Should You Forget Micron and Buy This Other AI Memory Stock Instead?\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-0.88%",
-        "theme=Semiconductors (Broad)"
+        "theme=Semiconductors (Broad)",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "semiconductors_ex_ai",
       "executed": false,
@@ -2347,14 +2357,14 @@
     {
       "symbol": "XOM",
       "action": "BUY",
-      "target_weight": 0.052,
+      "target_weight": 0.0521,
       "current_weight": 0.0295,
-      "notional_delta": 2236.27,
-      "reason": "buying on positive news flow \u2014 \"Oil Majors Face Growing Investor Interest in New Projects as Combined Cash Holdings Reach $138.6 Billion\" \u00b7 underweight by 2.25% vs target \u2014 add",
+      "notional_delta": 2246.21,
+      "reason": "buying on positive news flow \u2014 \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.26% vs target \u2014 add",
       "factors": [
         "unrealized_pl=4.06%",
         "theme=Oil & Gas",
-        "theme 'Oil & Gas' score 73.1 (strong_buy), contribution 84.2",
+        "theme 'Oil & Gas' score 73.2 (strong_buy), contribution 84.3",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -2369,12 +2379,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0058,
       "notional_delta": -574.43,
-      "reason": "exiting on negative news flow \u2014 \"Warning for Palo Alto: Cyber\u2019s 74% Margins Mean a Fight \u201cInto the Stone Age,\u201d per Josh Brown\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=27.75%",
         "theme=Cybersecurity",
         "news_source=yahoo_rss",
-        "news_sentiment=-0.20"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "cybersecurity",
       "executed": false,
@@ -2383,10 +2393,6 @@
     }
   ],
   "equity_history": [
-    {
-      "t": "2026-09-05T17:13:22+00:00",
-      "v": 107017.06
-    },
     {
       "t": "2026-09-05T18:12:48+00:00",
       "v": 107017.06
@@ -4382,6 +4388,10 @@
     {
       "t": "2026-12-26T13:51:11+00:00",
       "v": 99316.94
+    },
+    {
+      "t": "2026-12-26T18:35:57+00:00",
+      "v": 99316.94
     }
   ],
   "breaking_news": [
@@ -4390,7 +4400,7 @@
       "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.",
       "source": "NPR Business",
       "url": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
-      "published_utc": "2026-12-26T13:51:16+00:00",
+      "published_utc": "2026-12-26T18:36:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4399,7 +4409,7 @@
       "summary": "Nvidia says it's hiring its first-ever compliance officer. Will the new hire help prevent the kinds of problems that called Jensen Huang's {hwahngz} leadership into question?",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/22/nx-s1-6078543-e1/nvidia-to-hire-first-ever-compliance-officer-after-scandal",
-      "published_utc": "2026-12-26T13:51:16+00:00",
+      "published_utc": "2026-12-26T18:36:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4408,7 +4418,7 @@
       "summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
-      "published_utc": "2026-12-26T13:51:16+00:00",
+      "published_utc": "2026-12-26T18:36:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4417,7 +4427,7 @@
       "summary": "If gift guides seem to be proliferating and getting more expensive, we'd like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/23/nx-s1-6085763/what-to-know-about-the-affiliate-link-economy-behind-gift-guide-revenue-and-shop-slop",
-      "published_utc": "2026-12-26T13:51:16+00:00",
+      "published_utc": "2026-12-26T18:36:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4426,7 +4436,7 @@
       "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and mi",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-      "published_utc": "2026-12-26T13:51:16+00:00",
+      "published_utc": "2026-12-26T18:36:02+00:00",
       "sentiment_score": -0.2,
       "is_policy": true
     },
@@ -4435,7 +4445,7 @@
       "summary": "The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What's bringing the price down now?",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
-      "published_utc": "2026-12-26T13:51:16+00:00",
+      "published_utc": "2026-12-26T18:36:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4444,7 +4454,7 @@
       "summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
       "source": "NPR Business",
       "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
-      "published_utc": "2026-12-26T13:51:16+00:00",
+      "published_utc": "2026-12-26T18:36:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4453,53 +4463,8 @@
       "summary": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
-      "published_utc": "2026-12-26T13:51:16+00:00",
+      "published_utc": "2026-12-26T18:36:02+00:00",
       "sentiment_score": 0.2,
-      "is_policy": false
-    },
-    {
-      "headline": "Al Jazeera network banned from operating in Pakistan",
-      "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T13:51:15+00:00",
-      "sentiment_score": -0.2,
-      "is_policy": false
-    },
-    {
-      "headline": "Harry Potter fans and critics give their verdicts on new TV show",
-      "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T13:51:15+00:00",
-      "sentiment_score": 0.0,
-      "is_policy": false
-    },
-    {
-      "headline": "Bruce Willis' wife calls for US dementia registry",
-      "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T13:51:15+00:00",
-      "sentiment_score": 0.0,
-      "is_policy": false
-    },
-    {
-      "headline": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T13:51:15+00:00",
-      "sentiment_score": 0.0,
-      "is_policy": false
-    },
-    {
-      "headline": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T13:51:15+00:00",
-      "sentiment_score": 0.0,
       "is_policy": false
     },
     {
@@ -4507,7 +4472,16 @@
       "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T13:51:15+00:00",
+      "published_utc": "2026-12-26T18:36:02+00:00",
+      "sentiment_score": 0.0,
+      "is_policy": false
+    },
+    {
+      "headline": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-26T18:36:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4516,25 +4490,61 @@
       "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T13:51:15+00:00",
+      "published_utc": "2026-12-26T18:36:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
     {
-      "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "headline": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-26T18:36:02+00:00",
+      "sentiment_score": 0.2,
+      "is_policy": false
+    },
+    {
+      "headline": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-26T18:36:02+00:00",
+      "sentiment_score": 0.0,
+      "is_policy": false
+    },
+    {
+      "headline": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-26T18:36:02+00:00",
+      "sentiment_score": 0.0,
+      "is_policy": false
+    },
+    {
+      "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-26T18:36:02+00:00",
+      "sentiment_score": -0.2,
+      "is_policy": false
+    },
+    {
+      "headline": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T13:51:15+00:00",
-      "sentiment_score": 0.0,
+      "published_utc": "2026-12-26T18:36:02+00:00",
+      "sentiment_score": -0.2,
       "is_policy": false
     },
     {
-      "headline": "Giant airship company goes into administration",
-      "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
+      "headline": "US and China agree to extend trade truce by six months",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T13:51:15+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-26T18:36:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4543,16 +4553,7 @@
       "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T13:51:15+00:00",
-      "sentiment_score": 0.0,
-      "is_policy": false
-    },
-    {
-      "headline": "Pet owners given more information on vet costs as reforms kick in",
-      "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T13:51:15+00:00",
+      "published_utc": "2026-12-26T18:36:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4561,8 +4562,17 @@
       "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T13:51:15+00:00",
+      "published_utc": "2026-12-26T18:36:02+00:00",
       "sentiment_score": 0.0,
+      "is_policy": false
+    },
+    {
+      "headline": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-26T18:36:02+00:00",
+      "sentiment_score": -0.2,
       "is_policy": false
     }
   ],
