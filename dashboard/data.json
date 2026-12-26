@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-26T18:36:02+00:00",
+  "generated_at_utc": "2026-12-26T22:26:02+00:00",
   "mode": "PAPER",
   "endpoint": "alpaca-paper",
-  "cycle_count": 1327,
-  "last_success_utc": "2026-12-26T13:51:16+00:00",
+  "cycle_count": 1328,
+  "last_success_utc": "2026-12-26T18:36:02+00:00",
   "market_open": false,
   "config": {
     "weights": {
@@ -567,14 +567,14 @@
     {
       "key": "oil_gas",
       "name": "Oil & Gas",
-      "score": 73.21,
-      "raw_score": 74.02,
+      "score": 73.1,
+      "raw_score": 73.91,
       "band": "strong_buy",
-      "weight": 0.1553,
+      "weight": 0.1552,
       "confidence": 1.0,
       "components": {
         "momentum": 75.75,
-        "sentiment": 94.12,
+        "sentiment": 93.75,
         "volume": 52.44,
         "policy": 50.0,
         "volatility_penalty": 0.81
@@ -613,6 +613,22 @@
       }
     },
     {
+      "key": "biotech",
+      "name": "Biotech & Pharma",
+      "score": 61.07,
+      "raw_score": 65.22,
+      "band": "buy",
+      "weight": 0.1202,
+      "confidence": 1.0,
+      "components": {
+        "momentum": 63.19,
+        "sentiment": 83.34,
+        "volume": 49.73,
+        "policy": 50.0,
+        "volatility_penalty": 4.16
+      }
+    },
+    {
       "key": "cybersecurity",
       "name": "Cybersecurity",
       "score": 59.2,
@@ -631,33 +647,17 @@
     {
       "key": "financials",
       "name": "Financials & Rates",
-      "score": 54.03,
-      "raw_score": 54.29,
-      "band": "starter",
-      "weight": 0.0823,
-      "confidence": 0.7,
+      "score": 58.67,
+      "raw_score": 58.93,
+      "band": "buy",
+      "weight": 0.1122,
+      "confidence": 1.0,
       "components": {
         "momentum": 63.01,
-        "sentiment": 50.0,
+        "sentiment": 57.14,
         "volume": 45.43,
-        "policy": 50.0,
+        "policy": 75.0,
         "volatility_penalty": 0.26
-      }
-    },
-    {
-      "key": "biotech",
-      "name": "Biotech & Pharma",
-      "score": 51.07,
-      "raw_score": 55.22,
-      "band": "starter",
-      "weight": 0.0717,
-      "confidence": 0.65,
-      "components": {
-        "momentum": 63.19,
-        "sentiment": 50.0,
-        "volume": 49.73,
-        "policy": 50.0,
-        "volatility_penalty": 4.16
       }
     },
     {
@@ -682,8 +682,8 @@
       "score": 43.33,
       "raw_score": 58.64,
       "band": "starter",
-      "weight": 0.0519,
-      "confidence": 0.7,
+      "weight": 0.0504,
+      "confidence": 0.65,
       "components": {
         "momentum": 74.71,
         "sentiment": 50.0,
@@ -695,14 +695,14 @@
     {
       "key": "semiconductors_ex_ai",
       "name": "Semiconductors (Broad)",
-      "score": 33.2,
-      "raw_score": 53.19,
+      "score": 30.92,
+      "raw_score": 50.92,
       "band": "exit_or_avoid",
       "weight": 0.0,
       "confidence": 1.0,
       "components": {
         "momentum": 27.46,
-        "sentiment": 90.91,
+        "sentiment": 83.34,
         "volume": 44.69,
         "policy": 60.0,
         "volatility_penalty": 20.0
@@ -716,12 +716,12 @@
       "target_weight": 0.0043,
       "current_weight": 0.0085,
       "notional_delta": -422.4,
-      "reason": "trimming on positive news flow \u2014 \"Should You Forget Micron and Buy This Other AI Memory Stock Instead?\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on negative news flow \u2014 \"Micron Stock Is Up More Than 160% in 2026. Should You Wait Until January to Sell?\" \u00b7 theme score 30.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-1.06%",
         "theme=Semiconductors (Broad)",
         "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "news_sentiment=-0.20"
       ],
       "theme_key": "semiconductors_ex_ai"
     },
@@ -747,12 +747,12 @@
       "target_weight": 0.0068,
       "current_weight": 0.0137,
       "notional_delta": -677.86,
-      "reason": "trimming on positive news flow \u2014 \"Should You Forget Micron and Buy This Other AI Memory Stock Instead?\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on negative news flow \u2014 \"Micron Stock Is Up More Than 160% in 2026. Should You Wait Until January to Sell?\" \u00b7 theme score 30.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-3.22%",
         "theme=Semiconductors (Broad)",
         "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "news_sentiment=-0.20"
       ],
       "theme_key": "semiconductors_ex_ai"
     },
@@ -762,13 +762,10 @@
       "target_weight": 0.0,
       "current_weight": 0.0134,
       "notional_delta": -1335.6,
-      "reason": "exiting on export news (mixed) \u2014 \"Broadcom Stock Declines Amidst New U.S. Export Control Legislation\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=6.95%",
-        "theme=AI & Compute",
-        "news_source=fiscal.ai",
-        "event=export news",
-        "news_sentiment=+0.00"
+        "theme=AI & Compute"
       ],
       "theme_key": "ai_compute"
     },
@@ -791,28 +788,30 @@
     {
       "symbol": "BAC",
       "action": "BUY",
-      "target_weight": 0.0259,
+      "target_weight": 0.0355,
       "current_weight": 0.0106,
-      "notional_delta": 1524.43,
-      "reason": "underweight by 1.53% vs target \u2014 add",
+      "notional_delta": 2477.87,
+      "reason": "buying on negative news flow \u2014 \"The Stock Market Is Flashing 4 Warning Signs At Once. Here's How I'd Invest $1,000 Right Now.\" \u00b7 underweight by 2.49% vs target \u2014 add",
       "factors": [
         "unrealized_pl=1.19%",
         "theme=Financials & Rates",
-        "theme 'Financials & Rates' score 54.0 (starter), contribution 59.6"
+        "theme 'Financials & Rates' score 58.7 (buy), contribution 64.2",
+        "news_source=yahoo_rss",
+        "news_sentiment=-0.20"
       ],
       "theme_key": "financials"
     },
     {
       "symbol": "COP",
       "action": "BUY",
-      "target_weight": 0.0516,
+      "target_weight": 0.0515,
       "current_weight": 0.0293,
-      "notional_delta": 2210.75,
-      "reason": "buying on positive news flow \u2014 \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.23% vs target \u2014 add",
+      "notional_delta": 2200.82,
+      "reason": "buying on positive news flow \u2014 \"Chevron vs. Enbridge: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.22% vs target \u2014 add",
       "factors": [
         "unrealized_pl=3.57%",
         "theme=Oil & Gas",
-        "theme 'Oil & Gas' score 73.2 (strong_buy), contribution 83.5",
+        "theme 'Oil & Gas' score 73.1 (strong_buy), contribution 83.4",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -837,14 +836,14 @@
     {
       "symbol": "CVX",
       "action": "BUY",
-      "target_weight": 0.0517,
+      "target_weight": 0.0516,
       "current_weight": 0.0295,
-      "notional_delta": 2208.21,
-      "reason": "buying on positive news flow \u2014 \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.22% vs target \u2014 add",
+      "notional_delta": 2198.28,
+      "reason": "buying on positive news flow \u2014 \"Chevron vs. Enbridge: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.21% vs target \u2014 add",
       "factors": [
         "unrealized_pl=3.12%",
         "theme=Oil & Gas",
-        "theme 'Oil & Gas' score 73.2 (strong_buy), contribution 83.6",
+        "theme 'Oil & Gas' score 73.1 (strong_buy), contribution 83.5",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -867,15 +866,14 @@
     },
     {
       "symbol": "F",
-      "action": "REDUCE",
-      "target_weight": 0.0234,
+      "action": "SELL",
+      "target_weight": 0.0,
       "current_weight": 0.0298,
-      "notional_delta": -631.54,
-      "reason": "overweight by 0.64% vs target \u2014 trim",
+      "notional_delta": -2955.56,
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=7.13%",
-        "theme=EV & Clean Transport",
-        "theme 'EV & Clean Transport' score 50.6 (starter), contribution 64.9"
+        "theme=EV & Clean Transport"
       ],
       "theme_key": "ev_clean_transport"
     },
@@ -928,29 +926,27 @@
     },
     {
       "symbol": "GM",
-      "action": "REDUCE",
-      "target_weight": 0.0269,
+      "action": "SELL",
+      "target_weight": 0.0,
       "current_weight": 0.0339,
-      "notional_delta": -694.86,
-      "reason": "overweight by 0.70% vs target \u2014 trim",
+      "notional_delta": -3366.48,
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=7.99%",
-        "theme=EV & Clean Transport",
-        "theme 'EV & Clean Transport' score 50.6 (starter), contribution 74.5"
+        "theme=EV & Clean Transport"
       ],
       "theme_key": "ev_clean_transport"
     },
     {
       "symbol": "GOOGL",
-      "action": "HOLD",
-      "target_weight": 0.0063,
+      "action": "SELL",
+      "target_weight": 0.0,
       "current_weight": 0.0108,
-      "notional_delta": 0.0,
-      "reason": "within 50bps of target \u2014 no trade",
+      "notional_delta": -1075.49,
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=1.49%",
-        "theme=AI & Compute",
-        "theme 'AI & Compute' score 43.3 (starter), contribution 59.5"
+        "theme=AI & Compute"
       ],
       "theme_key": "ai_compute"
     },
@@ -960,12 +956,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0337,
       "notional_delta": -3348.72,
-      "reason": "exiting on mixed news flow \u2014 \"The Goldman Sachs Group, Inc. Discloses Voting Rights in AIXTRON SE\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Oppenheimer Upgraded Goldman Sachs (GS), but Flagged One Risk\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=0.28%",
         "theme=Financials & Rates",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "financials"
     },
@@ -987,14 +983,16 @@
     {
       "symbol": "JPM",
       "action": "BUY",
-      "target_weight": 0.0281,
+      "target_weight": 0.0383,
       "current_weight": 0.0124,
-      "notional_delta": 1558.74,
-      "reason": "underweight by 1.57% vs target \u2014 add",
+      "notional_delta": 2571.78,
+      "reason": "buying on negative news flow \u2014 \"AI Can \u201cTransfer Your Account to the Cheapest Safe Provider,\u201d per Naval Ravikant. That\u2019s a Warning for JPMorgan\" \u00b7 underweight by 2.59% vs target \u2014 add",
       "factors": [
         "unrealized_pl=1.06%",
         "theme=Financials & Rates",
-        "theme 'Financials & Rates' score 54.0 (starter), contribution 64.6"
+        "theme 'Financials & Rates' score 58.7 (buy), contribution 69.3",
+        "news_source=yahoo_rss",
+        "news_sentiment=-0.20"
       ],
       "theme_key": "financials"
     },
@@ -1015,15 +1013,17 @@
     },
     {
       "symbol": "LLY",
-      "action": "REDUCE",
-      "target_weight": 0.0242,
+      "action": "HOLD",
+      "target_weight": 0.0406,
       "current_weight": 0.0418,
-      "notional_delta": -1746.2,
-      "reason": "overweight by 1.76% vs target \u2014 trim",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"Moderna Is Up 712.9% in 2026 With a June 28 FDA Date Ahead: Take Profits, or Buy More?\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=0.48%",
         "theme=Biotech & Pharma",
-        "theme 'Biotech & Pharma' score 51.1 (starter), contribution 56.6"
+        "theme 'Biotech & Pharma' score 61.1 (buy), contribution 66.6",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "biotech"
     },
@@ -1048,12 +1048,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.33,
-      "reason": "trimming on positive news flow \u2014 \"Should You Forget Micron and Buy This Other AI Memory Stock Instead?\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on negative news flow \u2014 \"Micron Stock Is Up More Than 160% in 2026. Should You Wait Until January to Sell?\" \u00b7 theme score 30.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-5.56%",
         "theme=Semiconductors (Broad)",
         "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "news_sentiment=-0.20"
       ],
       "theme_key": "semiconductors_ex_ai"
     },
@@ -1075,31 +1075,30 @@
     },
     {
       "symbol": "META",
-      "action": "REDUCE",
-      "target_weight": 0.0065,
+      "action": "SELL",
+      "target_weight": 0.0,
       "current_weight": 0.0118,
-      "notional_delta": -521.63,
-      "reason": "overweight by 0.53% vs target \u2014 trim",
+      "notional_delta": -1167.19,
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=1.02%",
-        "theme=AI & Compute",
-        "theme 'AI & Compute' score 43.3 (starter), contribution 62.0"
+        "theme=AI & Compute"
       ],
       "theme_key": "ai_compute"
     },
     {
       "symbol": "MRNA",
       "action": "BUY",
-      "target_weight": 0.0208,
+      "target_weight": 0.0357,
       "current_weight": 0.0,
-      "notional_delta": 2065.79,
-      "reason": "buying on mixed news flow \u2014 \"BofA Securities Maintains Hold Rating on Moderna\" \u00b7 underweight by 2.08% vs target \u2014 add",
+      "notional_delta": 3545.61,
+      "reason": "buying on positive news flow \u2014 \"Moderna Is Up 712.9% in 2026 With a June 28 FDA Date Ahead: Take Profits, or Buy More?\" \u00b7 underweight by 3.57% vs target \u2014 add",
       "factors": [
         "unrealized_pl=-1.18%",
         "theme=Biotech & Pharma",
-        "theme 'Biotech & Pharma' score 51.1 (starter), contribution 48.6",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "theme 'Biotech & Pharma' score 61.1 (buy), contribution 58.6",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "biotech"
     },
@@ -1109,26 +1108,25 @@
       "target_weight": 0.0,
       "current_weight": 0.0353,
       "notional_delta": -3505.92,
-      "reason": "exiting on mixed news flow \u2014 \"Morgan Stanley Discloses 7.66% Stake in Bilfinger SE\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on negative news flow \u2014 \"The Stock Market Is Flashing 4 Warning Signs At Once. Here's How I'd Invest $1,000 Right Now.\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-0.03%",
         "theme=Financials & Rates",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "news_source=yahoo_rss",
+        "news_sentiment=-0.20"
       ],
       "theme_key": "financials"
     },
     {
       "symbol": "MSFT",
-      "action": "REDUCE",
-      "target_weight": 0.007,
+      "action": "SELL",
+      "target_weight": 0.0,
       "current_weight": 0.0127,
-      "notional_delta": -563.59,
-      "reason": "trimming on mixed news flow \u2014 \"Microsoft Unveils 2027 Foundational Outlook for Enterprise AI\" \u00b7 overweight by 0.57% vs target \u2014 trim",
+      "notional_delta": -1258.81,
+      "reason": "exiting on mixed news flow \u2014 \"Microsoft Unveils 2027 Foundational Outlook for Enterprise AI\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=2.12%",
         "theme=AI & Compute",
-        "theme 'AI & Compute' score 43.3 (starter), contribution 66.7",
         "news_source=fiscal.ai",
         "news_sentiment=+0.00"
       ],
@@ -1140,12 +1138,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.3,
-      "reason": "trimming on positive news flow \u2014 \"Should You Forget Micron and Buy This Other AI Memory Stock Instead?\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on negative news flow \u2014 \"Micron Stock Is Up More Than 160% in 2026. Should You Wait Until January to Sell?\" \u00b7 theme score 30.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-5.15%",
         "theme=Semiconductors (Broad)",
         "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "news_sentiment=-0.20"
       ],
       "theme_key": "semiconductors_ex_ai"
     },
@@ -1229,7 +1227,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.21,
-      "reason": "exiting on positive news flow \u2014 \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Chevron vs. Enbridge: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=4.45%",
         "theme=Oil & Gas",
@@ -1256,15 +1254,17 @@
     },
     {
       "symbol": "PFE",
-      "action": "REDUCE",
-      "target_weight": 0.0267,
+      "action": "HOLD",
+      "target_weight": 0.044,
       "current_weight": 0.0452,
-      "notional_delta": -1837.39,
-      "reason": "overweight by 1.85% vs target \u2014 trim",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"Moderna Is Up 712.9% in 2026 With a June 28 FDA Date Ahead: Take Profits, or Buy More?\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=-2.08%",
         "theme=Biotech & Pharma",
-        "theme 'Biotech & Pharma' score 51.1 (starter), contribution 62.3"
+        "theme 'Biotech & Pharma' score 61.1 (buy), contribution 72.3",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "biotech"
     },
@@ -1274,24 +1274,25 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.0,
-      "reason": "no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Moderna Is Up 712.9% in 2026 With a June 28 FDA Date Ahead: Take Profits, or Buy More?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=7.31%",
-        "theme=Biotech & Pharma"
+        "theme=Biotech & Pharma",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "biotech"
     },
     {
       "symbol": "RIVN",
-      "action": "HOLD",
-      "target_weight": 0.02,
+      "action": "SELL",
+      "target_weight": 0.0,
       "current_weight": 0.0249,
-      "notional_delta": 0.0,
-      "reason": "within 50bps of target \u2014 no trade",
+      "notional_delta": -2475.31,
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=10.53%",
-        "theme=EV & Clean Transport",
-        "theme 'EV & Clean Transport' score 50.6 (starter), contribution 55.6"
+        "theme=EV & Clean Transport"
       ],
       "theme_key": "ev_clean_transport"
     },
@@ -1365,7 +1366,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.0,
-      "reason": "exiting on positive news flow \u2014 \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Chevron vs. Enbridge: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=5.33%",
         "theme=Oil & Gas",
@@ -1406,12 +1407,12 @@
       "target_weight": 0.0067,
       "current_weight": 0.0133,
       "notional_delta": -661.63,
-      "reason": "trimming on positive news flow \u2014 \"Should You Forget Micron and Buy This Other AI Memory Stock Instead?\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on negative news flow \u2014 \"Micron Stock Is Up More Than 160% in 2026. Should You Wait Until January to Sell?\" \u00b7 theme score 30.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-0.88%",
         "theme=Semiconductors (Broad)",
         "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "news_sentiment=-0.20"
       ],
       "theme_key": "semiconductors_ex_ai"
     },
@@ -1421,38 +1422,42 @@
       "target_weight": 0.0,
       "current_weight": 0.0372,
       "notional_delta": -3689.8,
-      "reason": "no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Moderna Is Up 712.9% in 2026 With a June 28 FDA Date Ahead: Take Profits, or Buy More?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-0.03%",
-        "theme=Biotech & Pharma"
+        "theme=Biotech & Pharma",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "biotech"
     },
     {
       "symbol": "WFC",
       "action": "BUY",
-      "target_weight": 0.0282,
+      "target_weight": 0.0384,
       "current_weight": 0.0122,
-      "notional_delta": 1586.15,
-      "reason": "underweight by 1.60% vs target \u2014 add",
+      "notional_delta": 2599.18,
+      "reason": "buying on negative news flow \u2014 \"The Stock Market Is Flashing 4 Warning Signs At Once. Here's How I'd Invest $1,000 Right Now.\" \u00b7 underweight by 2.62% vs target \u2014 add",
       "factors": [
         "unrealized_pl=0.77%",
         "theme=Financials & Rates",
-        "theme 'Financials & Rates' score 54.0 (starter), contribution 64.9"
+        "theme 'Financials & Rates' score 58.7 (buy), contribution 69.5",
+        "news_source=yahoo_rss",
+        "news_sentiment=-0.20"
       ],
       "theme_key": "financials"
     },
     {
       "symbol": "XOM",
       "action": "BUY",
-      "target_weight": 0.0521,
+      "target_weight": 0.052,
       "current_weight": 0.0295,
-      "notional_delta": 2246.21,
-      "reason": "buying on positive news flow \u2014 \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.26% vs target \u2014 add",
+      "notional_delta": 2236.27,
+      "reason": "buying on positive news flow \u2014 \"Chevron vs. Enbridge: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.25% vs target \u2014 add",
       "factors": [
         "unrealized_pl=4.06%",
         "theme=Oil & Gas",
-        "theme 'Oil & Gas' score 73.2 (strong_buy), contribution 84.3",
+        "theme 'Oil & Gas' score 73.1 (strong_buy), contribution 84.2",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -1481,12 +1486,12 @@
       "target_weight": 0.0043,
       "current_weight": 0.0085,
       "notional_delta": -422.4,
-      "reason": "trimming on positive news flow \u2014 \"Should You Forget Micron and Buy This Other AI Memory Stock Instead?\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on negative news flow \u2014 \"Micron Stock Is Up More Than 160% in 2026. Should You Wait Until January to Sell?\" \u00b7 theme score 30.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-1.06%",
         "theme=Semiconductors (Broad)",
         "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "news_sentiment=-0.20"
       ],
       "theme_key": "semiconductors_ex_ai",
       "executed": false,
@@ -1518,12 +1523,12 @@
       "target_weight": 0.0068,
       "current_weight": 0.0137,
       "notional_delta": -677.86,
-      "reason": "trimming on positive news flow \u2014 \"Should You Forget Micron and Buy This Other AI Memory Stock Instead?\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on negative news flow \u2014 \"Micron Stock Is Up More Than 160% in 2026. Should You Wait Until January to Sell?\" \u00b7 theme score 30.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-3.22%",
         "theme=Semiconductors (Broad)",
         "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "news_sentiment=-0.20"
       ],
       "theme_key": "semiconductors_ex_ai",
       "executed": false,
@@ -1536,13 +1541,10 @@
       "target_weight": 0.0,
       "current_weight": 0.0134,
       "notional_delta": -1335.6,
-      "reason": "exiting on export news (mixed) \u2014 \"Broadcom Stock Declines Amidst New U.S. Export Control Legislation\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=6.95%",
-        "theme=AI & Compute",
-        "news_source=fiscal.ai",
-        "event=export news",
-        "news_sentiment=+0.00"
+        "theme=AI & Compute"
       ],
       "theme_key": "ai_compute",
       "executed": false,
@@ -1571,14 +1573,16 @@
     {
       "symbol": "BAC",
       "action": "BUY",
-      "target_weight": 0.0259,
+      "target_weight": 0.0355,
       "current_weight": 0.0106,
-      "notional_delta": 1524.43,
-      "reason": "underweight by 1.53% vs target \u2014 add",
+      "notional_delta": 2477.87,
+      "reason": "buying on negative news flow \u2014 \"The Stock Market Is Flashing 4 Warning Signs At Once. Here's How I'd Invest $1,000 Right Now.\" \u00b7 underweight by 2.49% vs target \u2014 add",
       "factors": [
         "unrealized_pl=1.19%",
         "theme=Financials & Rates",
-        "theme 'Financials & Rates' score 54.0 (starter), contribution 59.6"
+        "theme 'Financials & Rates' score 58.7 (buy), contribution 64.2",
+        "news_source=yahoo_rss",
+        "news_sentiment=-0.20"
       ],
       "theme_key": "financials",
       "executed": false,
@@ -1588,14 +1592,14 @@
     {
       "symbol": "COP",
       "action": "BUY",
-      "target_weight": 0.0516,
+      "target_weight": 0.0515,
       "current_weight": 0.0293,
-      "notional_delta": 2210.75,
-      "reason": "buying on positive news flow \u2014 \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.23% vs target \u2014 add",
+      "notional_delta": 2200.82,
+      "reason": "buying on positive news flow \u2014 \"Chevron vs. Enbridge: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.22% vs target \u2014 add",
       "factors": [
         "unrealized_pl=3.57%",
         "theme=Oil & Gas",
-        "theme 'Oil & Gas' score 73.2 (strong_buy), contribution 83.5",
+        "theme 'Oil & Gas' score 73.1 (strong_buy), contribution 83.4",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -1626,14 +1630,14 @@
     {
       "symbol": "CVX",
       "action": "BUY",
-      "target_weight": 0.0517,
+      "target_weight": 0.0516,
       "current_weight": 0.0295,
-      "notional_delta": 2208.21,
-      "reason": "buying on positive news flow \u2014 \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.22% vs target \u2014 add",
+      "notional_delta": 2198.28,
+      "reason": "buying on positive news flow \u2014 \"Chevron vs. Enbridge: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.21% vs target \u2014 add",
       "factors": [
         "unrealized_pl=3.12%",
         "theme=Oil & Gas",
-        "theme 'Oil & Gas' score 73.2 (strong_buy), contribution 83.6",
+        "theme 'Oil & Gas' score 73.1 (strong_buy), contribution 83.5",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -1662,15 +1666,14 @@
     },
     {
       "symbol": "F",
-      "action": "REDUCE",
-      "target_weight": 0.0234,
+      "action": "SELL",
+      "target_weight": 0.0,
       "current_weight": 0.0298,
-      "notional_delta": -631.54,
-      "reason": "overweight by 0.64% vs target \u2014 trim",
+      "notional_delta": -2955.56,
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=7.13%",
-        "theme=EV & Clean Transport",
-        "theme 'EV & Clean Transport' score 50.6 (starter), contribution 64.9"
+        "theme=EV & Clean Transport"
       ],
       "theme_key": "ev_clean_transport",
       "executed": false,
@@ -1735,15 +1738,14 @@
     },
     {
       "symbol": "GM",
-      "action": "REDUCE",
-      "target_weight": 0.0269,
+      "action": "SELL",
+      "target_weight": 0.0,
       "current_weight": 0.0339,
-      "notional_delta": -694.86,
-      "reason": "overweight by 0.70% vs target \u2014 trim",
+      "notional_delta": -3366.48,
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=7.99%",
-        "theme=EV & Clean Transport",
-        "theme 'EV & Clean Transport' score 50.6 (starter), contribution 74.5"
+        "theme=EV & Clean Transport"
       ],
       "theme_key": "ev_clean_transport",
       "executed": false,
@@ -1752,15 +1754,14 @@
     },
     {
       "symbol": "GOOGL",
-      "action": "HOLD",
-      "target_weight": 0.0063,
+      "action": "SELL",
+      "target_weight": 0.0,
       "current_weight": 0.0108,
-      "notional_delta": 0.0,
-      "reason": "within 50bps of target \u2014 no trade",
+      "notional_delta": -1075.49,
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=1.49%",
-        "theme=AI & Compute",
-        "theme 'AI & Compute' score 43.3 (starter), contribution 59.5"
+        "theme=AI & Compute"
       ],
       "theme_key": "ai_compute",
       "executed": false,
@@ -1773,12 +1774,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0337,
       "notional_delta": -3348.72,
-      "reason": "exiting on mixed news flow \u2014 \"The Goldman Sachs Group, Inc. Discloses Voting Rights in AIXTRON SE\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Oppenheimer Upgraded Goldman Sachs (GS), but Flagged One Risk\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=0.28%",
         "theme=Financials & Rates",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "financials",
       "executed": false,
@@ -1806,14 +1807,16 @@
     {
       "symbol": "JPM",
       "action": "BUY",
-      "target_weight": 0.0281,
+      "target_weight": 0.0383,
       "current_weight": 0.0124,
-      "notional_delta": 1558.74,
-      "reason": "underweight by 1.57% vs target \u2014 add",
+      "notional_delta": 2571.78,
+      "reason": "buying on negative news flow \u2014 \"AI Can \u201cTransfer Your Account to the Cheapest Safe Provider,\u201d per Naval Ravikant. That\u2019s a Warning for JPMorgan\" \u00b7 underweight by 2.59% vs target \u2014 add",
       "factors": [
         "unrealized_pl=1.06%",
         "theme=Financials & Rates",
-        "theme 'Financials & Rates' score 54.0 (starter), contribution 64.6"
+        "theme 'Financials & Rates' score 58.7 (buy), contribution 69.3",
+        "news_source=yahoo_rss",
+        "news_sentiment=-0.20"
       ],
       "theme_key": "financials",
       "executed": false,
@@ -1840,15 +1843,17 @@
     },
     {
       "symbol": "LLY",
-      "action": "REDUCE",
-      "target_weight": 0.0242,
+      "action": "HOLD",
+      "target_weight": 0.0406,
       "current_weight": 0.0418,
-      "notional_delta": -1746.2,
-      "reason": "overweight by 1.76% vs target \u2014 trim",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"Moderna Is Up 712.9% in 2026 With a June 28 FDA Date Ahead: Take Profits, or Buy More?\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=0.48%",
         "theme=Biotech & Pharma",
-        "theme 'Biotech & Pharma' score 51.1 (starter), contribution 56.6"
+        "theme 'Biotech & Pharma' score 61.1 (buy), contribution 66.6",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "biotech",
       "executed": false,
@@ -1879,12 +1884,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.33,
-      "reason": "trimming on positive news flow \u2014 \"Should You Forget Micron and Buy This Other AI Memory Stock Instead?\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on negative news flow \u2014 \"Micron Stock Is Up More Than 160% in 2026. Should You Wait Until January to Sell?\" \u00b7 theme score 30.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-5.56%",
         "theme=Semiconductors (Broad)",
         "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "news_sentiment=-0.20"
       ],
       "theme_key": "semiconductors_ex_ai",
       "executed": false,
@@ -1912,15 +1917,14 @@
     },
     {
       "symbol": "META",
-      "action": "REDUCE",
-      "target_weight": 0.0065,
+      "action": "SELL",
+      "target_weight": 0.0,
       "current_weight": 0.0118,
-      "notional_delta": -521.63,
-      "reason": "overweight by 0.53% vs target \u2014 trim",
+      "notional_delta": -1167.19,
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=1.02%",
-        "theme=AI & Compute",
-        "theme 'AI & Compute' score 43.3 (starter), contribution 62.0"
+        "theme=AI & Compute"
       ],
       "theme_key": "ai_compute",
       "executed": false,
@@ -1930,16 +1934,16 @@
     {
       "symbol": "MRNA",
       "action": "BUY",
-      "target_weight": 0.0208,
+      "target_weight": 0.0357,
       "current_weight": 0.0,
-      "notional_delta": 2065.79,
-      "reason": "buying on mixed news flow \u2014 \"BofA Securities Maintains Hold Rating on Moderna\" \u00b7 underweight by 2.08% vs target \u2014 add",
+      "notional_delta": 3545.61,
+      "reason": "buying on positive news flow \u2014 \"Moderna Is Up 712.9% in 2026 With a June 28 FDA Date Ahead: Take Profits, or Buy More?\" \u00b7 underweight by 3.57% vs target \u2014 add",
       "factors": [
         "unrealized_pl=-1.18%",
         "theme=Biotech & Pharma",
-        "theme 'Biotech & Pharma' score 51.1 (starter), contribution 48.6",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "theme 'Biotech & Pharma' score 61.1 (buy), contribution 58.6",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "biotech",
       "executed": false,
@@ -1952,12 +1956,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0353,
       "notional_delta": -3505.92,
-      "reason": "exiting on mixed news flow \u2014 \"Morgan Stanley Discloses 7.66% Stake in Bilfinger SE\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on negative news flow \u2014 \"The Stock Market Is Flashing 4 Warning Signs At Once. Here's How I'd Invest $1,000 Right Now.\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-0.03%",
         "theme=Financials & Rates",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "news_source=yahoo_rss",
+        "news_sentiment=-0.20"
       ],
       "theme_key": "financials",
       "executed": false,
@@ -1966,15 +1970,14 @@
     },
     {
       "symbol": "MSFT",
-      "action": "REDUCE",
-      "target_weight": 0.007,
+      "action": "SELL",
+      "target_weight": 0.0,
       "current_weight": 0.0127,
-      "notional_delta": -563.59,
-      "reason": "trimming on mixed news flow \u2014 \"Microsoft Unveils 2027 Foundational Outlook for Enterprise AI\" \u00b7 overweight by 0.57% vs target \u2014 trim",
+      "notional_delta": -1258.81,
+      "reason": "exiting on mixed news flow \u2014 \"Microsoft Unveils 2027 Foundational Outlook for Enterprise AI\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=2.12%",
         "theme=AI & Compute",
-        "theme 'AI & Compute' score 43.3 (starter), contribution 66.7",
         "news_source=fiscal.ai",
         "news_sentiment=+0.00"
       ],
@@ -1989,12 +1992,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.3,
-      "reason": "trimming on positive news flow \u2014 \"Should You Forget Micron and Buy This Other AI Memory Stock Instead?\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on negative news flow \u2014 \"Micron Stock Is Up More Than 160% in 2026. Should You Wait Until January to Sell?\" \u00b7 theme score 30.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-5.15%",
         "theme=Semiconductors (Broad)",
         "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "news_sentiment=-0.20"
       ],
       "theme_key": "semiconductors_ex_ai",
       "executed": false,
@@ -2096,7 +2099,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.21,
-      "reason": "exiting on positive news flow \u2014 \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Chevron vs. Enbridge: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=4.45%",
         "theme=Oil & Gas",
@@ -2129,15 +2132,17 @@
     },
     {
       "symbol": "PFE",
-      "action": "REDUCE",
-      "target_weight": 0.0267,
+      "action": "HOLD",
+      "target_weight": 0.044,
       "current_weight": 0.0452,
-      "notional_delta": -1837.39,
-      "reason": "overweight by 1.85% vs target \u2014 trim",
+      "notional_delta": 0.0,
+      "reason": "holding on positive news flow \u2014 \"Moderna Is Up 712.9% in 2026 With a June 28 FDA Date Ahead: Take Profits, or Buy More?\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=-2.08%",
         "theme=Biotech & Pharma",
-        "theme 'Biotech & Pharma' score 51.1 (starter), contribution 62.3"
+        "theme 'Biotech & Pharma' score 61.1 (buy), contribution 72.3",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "biotech",
       "executed": false,
@@ -2150,10 +2155,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.0,
-      "reason": "no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Moderna Is Up 712.9% in 2026 With a June 28 FDA Date Ahead: Take Profits, or Buy More?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=7.31%",
-        "theme=Biotech & Pharma"
+        "theme=Biotech & Pharma",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "biotech",
       "executed": false,
@@ -2162,15 +2169,14 @@
     },
     {
       "symbol": "RIVN",
-      "action": "HOLD",
-      "target_weight": 0.02,
+      "action": "SELL",
+      "target_weight": 0.0,
       "current_weight": 0.0249,
-      "notional_delta": 0.0,
-      "reason": "within 50bps of target \u2014 no trade",
+      "notional_delta": -2475.31,
+      "reason": "no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=10.53%",
-        "theme=EV & Clean Transport",
-        "theme 'EV & Clean Transport' score 50.6 (starter), contribution 55.6"
+        "theme=EV & Clean Transport"
       ],
       "theme_key": "ev_clean_transport",
       "executed": false,
@@ -2259,7 +2265,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.0,
-      "reason": "exiting on positive news flow \u2014 \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Chevron vs. Enbridge: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=5.33%",
         "theme=Oil & Gas",
@@ -2309,12 +2315,12 @@
       "target_weight": 0.0067,
       "current_weight": 0.0133,
       "notional_delta": -661.63,
-      "reason": "trimming on positive news flow \u2014 \"Should You Forget Micron and Buy This Other AI Memory Stock Instead?\" \u00b7 theme score 33.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on negative news flow \u2014 \"Micron Stock Is Up More Than 160% in 2026. Should You Wait Until January to Sell?\" \u00b7 theme score 30.9 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-0.88%",
         "theme=Semiconductors (Broad)",
         "news_source=yahoo_rss",
-        "news_sentiment=+0.20"
+        "news_sentiment=-0.20"
       ],
       "theme_key": "semiconductors_ex_ai",
       "executed": false,
@@ -2327,10 +2333,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0372,
       "notional_delta": -3689.8,
-      "reason": "no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Moderna Is Up 712.9% in 2026 With a June 28 FDA Date Ahead: Take Profits, or Buy More?\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=-0.03%",
-        "theme=Biotech & Pharma"
+        "theme=Biotech & Pharma",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "biotech",
       "executed": false,
@@ -2340,14 +2348,16 @@
     {
       "symbol": "WFC",
       "action": "BUY",
-      "target_weight": 0.0282,
+      "target_weight": 0.0384,
       "current_weight": 0.0122,
-      "notional_delta": 1586.15,
-      "reason": "underweight by 1.60% vs target \u2014 add",
+      "notional_delta": 2599.18,
+      "reason": "buying on negative news flow \u2014 \"The Stock Market Is Flashing 4 Warning Signs At Once. Here's How I'd Invest $1,000 Right Now.\" \u00b7 underweight by 2.62% vs target \u2014 add",
       "factors": [
         "unrealized_pl=0.77%",
         "theme=Financials & Rates",
-        "theme 'Financials & Rates' score 54.0 (starter), contribution 64.9"
+        "theme 'Financials & Rates' score 58.7 (buy), contribution 69.5",
+        "news_source=yahoo_rss",
+        "news_sentiment=-0.20"
       ],
       "theme_key": "financials",
       "executed": false,
@@ -2357,14 +2367,14 @@
     {
       "symbol": "XOM",
       "action": "BUY",
-      "target_weight": 0.0521,
+      "target_weight": 0.052,
       "current_weight": 0.0295,
-      "notional_delta": 2246.21,
-      "reason": "buying on positive news flow \u2014 \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.26% vs target \u2014 add",
+      "notional_delta": 2236.27,
+      "reason": "buying on positive news flow \u2014 \"Chevron vs. Enbridge: Which Energy Stock Is a Better Buy for 2027?\" \u00b7 underweight by 2.25% vs target \u2014 add",
       "factors": [
         "unrealized_pl=4.06%",
         "theme=Oil & Gas",
-        "theme 'Oil & Gas' score 73.2 (strong_buy), contribution 84.3",
+        "theme 'Oil & Gas' score 73.1 (strong_buy), contribution 84.2",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -2393,10 +2403,6 @@
     }
   ],
   "equity_history": [
-    {
-      "t": "2026-09-05T18:12:48+00:00",
-      "v": 107017.06
-    },
     {
       "t": "2026-09-05T20:30:01+00:00",
       "v": 107017.06
@@ -4392,6 +4398,10 @@
     {
       "t": "2026-12-26T18:35:57+00:00",
       "v": 99316.94
+    },
+    {
+      "t": "2026-12-26T22:25:58+00:00",
+      "v": 99316.94
     }
   ],
   "breaking_news": [
@@ -4400,7 +4410,7 @@
       "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.",
       "source": "NPR Business",
       "url": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
-      "published_utc": "2026-12-26T18:36:02+00:00",
+      "published_utc": "2026-12-26T22:26:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4409,7 +4419,7 @@
       "summary": "Nvidia says it's hiring its first-ever compliance officer. Will the new hire help prevent the kinds of problems that called Jensen Huang's {hwahngz} leadership into question?",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/22/nx-s1-6078543-e1/nvidia-to-hire-first-ever-compliance-officer-after-scandal",
-      "published_utc": "2026-12-26T18:36:02+00:00",
+      "published_utc": "2026-12-26T22:26:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4418,7 +4428,7 @@
       "summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
-      "published_utc": "2026-12-26T18:36:02+00:00",
+      "published_utc": "2026-12-26T22:26:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4427,7 +4437,7 @@
       "summary": "If gift guides seem to be proliferating and getting more expensive, we'd like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/23/nx-s1-6085763/what-to-know-about-the-affiliate-link-economy-behind-gift-guide-revenue-and-shop-slop",
-      "published_utc": "2026-12-26T18:36:02+00:00",
+      "published_utc": "2026-12-26T22:26:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4436,7 +4446,7 @@
       "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and mi",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-      "published_utc": "2026-12-26T18:36:02+00:00",
+      "published_utc": "2026-12-26T22:26:02+00:00",
       "sentiment_score": -0.2,
       "is_policy": true
     },
@@ -4445,7 +4455,7 @@
       "summary": "The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What's bringing the price down now?",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
-      "published_utc": "2026-12-26T18:36:02+00:00",
+      "published_utc": "2026-12-26T22:26:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4454,7 +4464,7 @@
       "summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
       "source": "NPR Business",
       "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
-      "published_utc": "2026-12-26T18:36:02+00:00",
+      "published_utc": "2026-12-26T22:26:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4463,26 +4473,8 @@
       "summary": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
-      "published_utc": "2026-12-26T18:36:02+00:00",
+      "published_utc": "2026-12-26T22:26:02+00:00",
       "sentiment_score": 0.2,
-      "is_policy": false
-    },
-    {
-      "headline": "Japan's defence minister admits failures over soldier's death",
-      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T18:36:02+00:00",
-      "sentiment_score": 0.0,
-      "is_policy": false
-    },
-    {
-      "headline": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T18:36:02+00:00",
-      "sentiment_score": 0.0,
       "is_policy": false
     },
     {
@@ -4490,7 +4482,7 @@
       "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T18:36:02+00:00",
+      "published_utc": "2026-12-26T22:26:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4499,16 +4491,16 @@
       "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T18:36:02+00:00",
+      "published_utc": "2026-12-26T22:26:02+00:00",
       "sentiment_score": 0.2,
       "is_policy": false
     },
     {
       "headline": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T18:36:02+00:00",
+      "published_utc": "2026-12-26T22:26:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4517,7 +4509,25 @@
       "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T18:36:02+00:00",
+      "published_utc": "2026-12-26T22:26:02+00:00",
+      "sentiment_score": 0.0,
+      "is_policy": false
+    },
+    {
+      "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-26T22:26:02+00:00",
+      "sentiment_score": 0.0,
+      "is_policy": false
+    },
+    {
+      "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-26T22:26:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4526,7 +4536,7 @@
       "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T18:36:02+00:00",
+      "published_utc": "2026-12-26T22:26:02+00:00",
       "sentiment_score": -0.2,
       "is_policy": false
     },
@@ -4535,7 +4545,7 @@
       "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T18:36:02+00:00",
+      "published_utc": "2026-12-26T22:26:02+00:00",
       "sentiment_score": -0.2,
       "is_policy": false
     },
@@ -4544,7 +4554,7 @@
       "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T18:36:02+00:00",
+      "published_utc": "2026-12-26T22:26:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4553,7 +4563,7 @@
       "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T18:36:02+00:00",
+      "published_utc": "2026-12-26T22:26:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4562,7 +4572,7 @@
       "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T18:36:02+00:00",
+      "published_utc": "2026-12-26T22:26:02+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4571,7 +4581,7 @@
       "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-26T18:36:02+00:00",
+      "published_utc": "2026-12-26T22:26:02+00:00",
       "sentiment_score": -0.2,
       "is_policy": false
     }
