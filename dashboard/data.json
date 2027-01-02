@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2027-01-01T22:29:46+00:00",
+  "generated_at_utc": "2027-01-02T02:54:47+00:00",
   "mode": "PAPER",
   "endpoint": "alpaca-paper",
-  "cycle_count": 1350,
-  "last_success_utc": "2027-01-01T16:49:35+00:00",
+  "cycle_count": 1351,
+  "last_success_utc": "2027-01-01T22:29:46+00:00",
   "market_open": false,
   "config": {
     "weights": {
@@ -551,17 +551,33 @@
     {
       "key": "defense",
       "name": "Defense & Aerospace",
-      "score": 57.27,
-      "raw_score": 57.27,
+      "score": 57.44,
+      "raw_score": 57.44,
       "band": "buy",
-      "weight": 0.1076,
+      "weight": 0.1081,
       "confidence": 1.0,
       "components": {
         "momentum": 48.43,
-        "sentiment": 92.31,
+        "sentiment": 92.85,
         "volume": 26.04,
         "policy": 50.0,
         "volatility_penalty": 0.0
+      }
+    },
+    {
+      "key": "cybersecurity",
+      "name": "Cybersecurity",
+      "score": 53.85,
+      "raw_score": 67.92,
+      "band": "starter",
+      "weight": 0.0962,
+      "confidence": 1.0,
+      "components": {
+        "momentum": 82.2,
+        "sentiment": 83.34,
+        "volume": 25.22,
+        "policy": 50.0,
+        "volatility_penalty": 14.07
       }
     },
     {
@@ -578,22 +594,6 @@
         "volume": 32.56,
         "policy": 50.0,
         "volatility_penalty": 0.23
-      }
-    },
-    {
-      "key": "cybersecurity",
-      "name": "Cybersecurity",
-      "score": 46.85,
-      "raw_score": 60.92,
-      "band": "starter",
-      "weight": 0.0601,
-      "confidence": 0.65,
-      "components": {
-        "momentum": 82.2,
-        "sentiment": 60.0,
-        "volume": 25.22,
-        "policy": 50.0,
-        "volatility_penalty": 14.07
       }
     },
     {
@@ -634,8 +634,8 @@
       "score": 37.9,
       "raw_score": 38.62,
       "band": "hold_small",
-      "weight": 0.0309,
-      "confidence": 0.65,
+      "weight": 0.0318,
+      "confidence": 0.7,
       "components": {
         "momentum": 37.16,
         "sentiment": 50.0,
@@ -679,30 +679,30 @@
     {
       "key": "ai_compute",
       "name": "AI & Compute",
-      "score": 30.17,
-      "raw_score": 44.23,
+      "score": 29.67,
+      "raw_score": 43.73,
       "band": "exit_or_avoid",
       "weight": 0.0,
-      "confidence": 0.75,
+      "confidence": 1.0,
       "components": {
         "momentum": 29.97,
-        "sentiment": 80.0,
+        "sentiment": 75.0,
         "volume": 16.22,
-        "policy": 50.0,
+        "policy": 60.0,
         "volatility_penalty": 14.07
       }
     },
     {
       "key": "semiconductors_ex_ai",
       "name": "Semiconductors (Broad)",
-      "score": 19.97,
-      "raw_score": 39.44,
+      "score": 19.03,
+      "raw_score": 38.5,
       "band": "exit_or_avoid",
       "weight": 0.0,
       "confidence": 1.0,
       "components": {
         "momentum": 15.6,
-        "sentiment": 76.47,
+        "sentiment": 73.34,
         "volume": 23.77,
         "policy": 55.0,
         "volatility_penalty": 19.46
@@ -716,7 +716,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0041,
       "notional_delta": -406.29,
-      "reason": "exiting on positive news flow \u2014 \"The Best Growth Stocks to Buy in 2027 With $1,000\" \u00b7 theme score 20.0 < exit threshold 25 \u2014 fully exit",
+      "reason": "exiting on positive news flow \u2014 \"The Best Growth Stocks to Buy in 2027 With $1,000\" \u00b7 theme score 19.0 < exit threshold 25 \u2014 fully exit",
       "factors": [
         "unrealized_pl=-4.80%",
         "theme=Semiconductors (Broad)",
@@ -728,10 +728,10 @@
     {
       "symbol": "AMZN",
       "action": "HOLD",
-      "target_weight": 0.0089,
+      "target_weight": 0.0092,
       "current_weight": 0.0059,
       "notional_delta": 0.0,
-      "reason": "holding on mixed news flow \u2014 \"New E-commerce Consumer Protection Rules Take Effect in India\" \u00b7 within 50bps of target \u2014 no trade",
+      "reason": "holding on mixed news flow \u2014 \"ARK Invest Reduces Holdings in Amazon\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=-0.51%",
         "theme=Consumer Discretionary",
@@ -747,7 +747,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0069,
       "notional_delta": -682.6,
-      "reason": "exiting on positive news flow \u2014 \"The Best Growth Stocks to Buy in 2027 With $1,000\" \u00b7 theme score 20.0 < exit threshold 25 \u2014 fully exit",
+      "reason": "exiting on positive news flow \u2014 \"The Best Growth Stocks to Buy in 2027 With $1,000\" \u00b7 theme score 19.0 < exit threshold 25 \u2014 fully exit",
       "factors": [
         "unrealized_pl=-4.59%",
         "theme=Semiconductors (Broad)",
@@ -762,26 +762,29 @@
       "target_weight": 0.0074,
       "current_weight": 0.0148,
       "notional_delta": -729.08,
-      "reason": "theme score 30.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on earnings miss (positive) \u2014 \"Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027\" \u00b7 theme score 29.7 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-2.09%",
-        "theme=AI & Compute"
+        "theme=AI & Compute",
+        "news_source=yahoo_rss",
+        "event=earnings miss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "ai_compute"
     },
     {
       "symbol": "BA",
       "action": "BUY",
-      "target_weight": 0.0332,
+      "target_weight": 0.0333,
       "current_weight": 0.0231,
-      "notional_delta": 995.07,
-      "reason": "buying on mixed news flow \u2014 \"Lockheed Martin Stock: Should You Sell It Now?\" \u00b7 underweight by 1.01% vs target \u2014 add",
+      "notional_delta": 1004.92,
+      "reason": "buying on positive news flow \u2014 \"Boeing's Stock Fell 27% in 2026 While Its Backlog Hit a Record. 1 of Those Numbers Is Wrong.\" \u00b7 underweight by 1.02% vs target \u2014 add",
       "factors": [
         "unrealized_pl=-1.47%",
         "theme=Defense & Aerospace",
-        "theme 'Defense & Aerospace' score 57.3 (buy), contribution 52.0",
+        "theme 'Defense & Aerospace' score 57.4 (buy), contribution 52.2",
         "news_source=yahoo_rss",
-        "news_sentiment=+0.00"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "defense"
     },
@@ -818,15 +821,17 @@
     },
     {
       "symbol": "CRWD",
-      "action": "HOLD",
-      "target_weight": 0.0194,
+      "action": "BUY",
+      "target_weight": 0.0311,
       "current_weight": 0.0153,
-      "notional_delta": 0.0,
-      "reason": "within 50bps of target \u2014 no trade",
+      "notional_delta": 1553.91,
+      "reason": "buying on positive news flow \u2014 \"Fastly vs. Okta: Here's What Revenue Trends Tell Investors About These Growth Stocks\" \u00b7 underweight by 1.58% vs target \u2014 add",
       "factors": [
         "unrealized_pl=3.94%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 46.9 (starter), contribution 52.8"
+        "theme 'Cybersecurity' score 53.9 (starter), contribution 59.8",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "cybersecurity"
     },
@@ -891,31 +896,32 @@
     },
     {
       "symbol": "FTNT",
-      "action": "HOLD",
-      "target_weight": 0.0208,
+      "action": "BUY",
+      "target_weight": 0.0331,
       "current_weight": 0.0169,
-      "notional_delta": 0.0,
-      "reason": "within 50bps of target \u2014 no trade",
+      "notional_delta": 1593.44,
+      "reason": "buying on positive news flow \u2014 \"Fastly vs. Okta: Here's What Revenue Trends Tell Investors About These Growth Stocks\" \u00b7 underweight by 1.62% vs target \u2014 add",
       "factors": [
         "unrealized_pl=2.32%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 46.9 (starter), contribution 56.6"
+        "theme 'Cybersecurity' score 53.9 (starter), contribution 63.6",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "cybersecurity"
     },
     {
       "symbol": "GD",
       "action": "BUY",
-      "target_weight": 0.0385,
+      "target_weight": 0.0387,
       "current_weight": 0.0257,
-      "notional_delta": 1265.22,
-      "reason": "buying on earnings beat (positive) \u2014 \"Will General Dynamics (GD) Beat Estimates Again in Its Next Earnings Report?\" \u00b7 underweight by 1.28% vs target \u2014 add",
+      "notional_delta": 1284.92,
+      "reason": "buying on positive news flow \u2014 \"Boeing's Stock Fell 27% in 2026 While Its Backlog Hit a Record. 1 of Those Numbers Is Wrong.\" \u00b7 underweight by 1.30% vs target \u2014 add",
       "factors": [
         "unrealized_pl=5.49%",
         "theme=Defense & Aerospace",
-        "theme 'Defense & Aerospace' score 57.3 (buy), contribution 60.4",
+        "theme 'Defense & Aerospace' score 57.4 (buy), contribution 60.6",
         "news_source=yahoo_rss",
-        "event=earnings beat",
         "news_sentiment=+0.20"
       ],
       "theme_key": "defense"
@@ -926,13 +932,11 @@
       "target_weight": 0.0128,
       "current_weight": 0.0218,
       "notional_delta": -886.49,
-      "reason": "trimming on mixed news flow \u2014 \"General Motors Supports New Legislation Banning Vehicles Linked to Certain Foreign Nations\" \u00b7 overweight by 0.90% vs target \u2014 trim",
+      "reason": "overweight by 0.90% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=0.83%",
         "theme=EV & Clean Transport",
-        "theme 'EV & Clean Transport' score 38.7 (hold_small), contribution 41.2",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "theme 'EV & Clean Transport' score 38.7 (hold_small), contribution 41.2"
       ],
       "theme_key": "ev_clean_transport"
     },
@@ -942,10 +946,13 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.02,
-      "reason": "theme score 30.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on earnings miss (positive) \u2014 \"Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027\" \u00b7 theme score 29.7 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-0.02%",
-        "theme=AI & Compute"
+        "theme=AI & Compute",
+        "news_source=yahoo_rss",
+        "event=earnings miss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "ai_compute"
     },
@@ -1026,12 +1033,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0467,
       "notional_delta": -4599.88,
-      "reason": "exiting on mixed news flow \u2014 \"Lockheed Martin Stock: Should You Sell It Now?\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Boeing's Stock Fell 27% in 2026 While Its Backlog Hit a Record. 1 of Those Numbers Is Wrong.\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=5.32%",
         "theme=Defense & Aerospace",
         "news_source=yahoo_rss",
-        "news_sentiment=+0.00"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "defense"
     },
@@ -1041,7 +1048,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.63,
-      "reason": "exiting on positive news flow \u2014 \"The Best Growth Stocks to Buy in 2027 With $1,000\" \u00b7 theme score 20.0 < exit threshold 25 \u2014 fully exit",
+      "reason": "exiting on positive news flow \u2014 \"The Best Growth Stocks to Buy in 2027 With $1,000\" \u00b7 theme score 19.0 < exit threshold 25 \u2014 fully exit",
       "factors": [
         "unrealized_pl=-9.13%",
         "theme=Semiconductors (Broad)",
@@ -1053,7 +1060,7 @@
     {
       "symbol": "MCD",
       "action": "HOLD",
-      "target_weight": 0.0113,
+      "target_weight": 0.0116,
       "current_weight": 0.0075,
       "notional_delta": 0.0,
       "reason": "within 50bps of target \u2014 no trade",
@@ -1070,10 +1077,13 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.07,
-      "reason": "theme score 30.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on earnings miss (positive) \u2014 \"Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027\" \u00b7 theme score 29.7 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-3.49%",
-        "theme=AI & Compute"
+        "theme=AI & Compute",
+        "news_source=yahoo_rss",
+        "event=earnings miss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "ai_compute"
     },
@@ -1109,12 +1119,13 @@
       "target_weight": 0.0087,
       "current_weight": 0.0173,
       "notional_delta": -852.83,
-      "reason": "trimming on mixed news flow \u2014 \"NexusTek Achieves Microsoft Secure AI Productivity Specialization\" \u00b7 theme score 30.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on earnings miss (positive) \u2014 \"Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027\" \u00b7 theme score 29.7 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-0.70%",
         "theme=AI & Compute",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "news_source=yahoo_rss",
+        "event=earnings miss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "ai_compute"
     },
@@ -1124,7 +1135,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.54,
-      "reason": "exiting on positive news flow \u2014 \"The Best Growth Stocks to Buy in 2027 With $1,000\" \u00b7 theme score 20.0 < exit threshold 25 \u2014 fully exit",
+      "reason": "exiting on positive news flow \u2014 \"The Best Growth Stocks to Buy in 2027 With $1,000\" \u00b7 theme score 19.0 < exit threshold 25 \u2014 fully exit",
       "factors": [
         "unrealized_pl=-15.15%",
         "theme=Semiconductors (Broad)",
@@ -1168,12 +1179,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0452,
       "notional_delta": -4457.27,
-      "reason": "exiting on mixed news flow \u2014 \"Lockheed Martin Stock: Should You Sell It Now?\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Boeing's Stock Fell 27% in 2026 While Its Backlog Hit a Record. 1 of Those Numbers Is Wrong.\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=9.44%",
         "theme=Defense & Aerospace",
         "news_source=yahoo_rss",
-        "news_sentiment=+0.00"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "defense"
     },
@@ -1183,28 +1194,28 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.06,
-      "reason": "trimming on positive news flow \u2014 \"Nvidia-Backed Starcloud Receives FCC Approval for Orbital Data Centers\" \u00b7 theme score 30.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on earnings miss (positive) \u2014 \"Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027\" \u00b7 theme score 29.7 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-10.96%",
         "theme=AI & Compute",
-        "news_source=fiscal.ai",
+        "news_source=yahoo_rss",
+        "event=earnings miss",
         "news_sentiment=+0.20"
       ],
       "theme_key": "ai_compute"
     },
     {
       "symbol": "OKTA",
-      "action": "HOLD",
-      "target_weight": 0.0199,
+      "action": "BUY",
+      "target_weight": 0.0319,
       "current_weight": 0.0165,
-      "notional_delta": 0.0,
-      "reason": "holding on data breach (positive) \u2014 \"Okta Stock Reaches 52-Week High Amid Cybersecurity Sector Rally\" \u00b7 within 50bps of target \u2014 no trade",
+      "notional_delta": 1517.22,
+      "reason": "buying on positive news flow \u2014 \"Fastly vs. Okta: Here's What Revenue Trends Tell Investors About These Growth Stocks\" \u00b7 underweight by 1.54% vs target \u2014 add",
       "factors": [
         "unrealized_pl=2.79%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 46.9 (starter), contribution 54.4",
-        "news_source=fiscal.ai",
-        "event=data breach",
+        "theme 'Cybersecurity' score 53.9 (starter), contribution 61.4",
+        "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
       "theme_key": "cybersecurity"
@@ -1228,10 +1239,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0234,
       "notional_delta": -2306.07,
-      "reason": "no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Fastly vs. Okta: Here's What Revenue Trends Tell Investors About These Growth Stocks\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=0.93%",
-        "theme=Cybersecurity"
+        "theme=Cybersecurity",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "cybersecurity"
     },
@@ -1280,14 +1293,14 @@
     {
       "symbol": "RTX",
       "action": "BUY",
-      "target_weight": 0.0359,
+      "target_weight": 0.0361,
       "current_weight": 0.0262,
-      "notional_delta": 956.37,
-      "reason": "buying on positive news flow \u2014 \"RTX Has Paid Dividends Since 1936 but L3Harris Offers Retirees a Higher Yield Today\" \u00b7 underweight by 0.97% vs target \u2014 add",
+      "notional_delta": 976.07,
+      "reason": "buying on positive news flow \u2014 \"Boeing's Stock Fell 27% in 2026 While Its Backlog Hit a Record. 1 of Those Numbers Is Wrong.\" \u00b7 underweight by 0.99% vs target \u2014 add",
       "factors": [
         "unrealized_pl=2.45%",
         "theme=Defense & Aerospace",
-        "theme 'Defense & Aerospace' score 57.3 (buy), contribution 56.3",
+        "theme 'Defense & Aerospace' score 57.4 (buy), contribution 56.5",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -1312,7 +1325,7 @@
     {
       "symbol": "SBUX",
       "action": "HOLD",
-      "target_weight": 0.0107,
+      "target_weight": 0.011,
       "current_weight": 0.0069,
       "notional_delta": 0.0,
       "reason": "within 50bps of target \u2014 no trade",
@@ -1357,10 +1370,13 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.1,
-      "reason": "theme score 30.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on earnings miss (positive) \u2014 \"Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027\" \u00b7 theme score 29.7 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=5.30%",
-        "theme=AI & Compute"
+        "theme=AI & Compute",
+        "news_source=yahoo_rss",
+        "event=earnings miss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "ai_compute"
     },
@@ -1386,7 +1402,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0065,
       "notional_delta": -644.44,
-      "reason": "exiting on positive news flow \u2014 \"The Best Growth Stocks to Buy in 2027 With $1,000\" \u00b7 theme score 20.0 < exit threshold 25 \u2014 fully exit",
+      "reason": "exiting on positive news flow \u2014 \"The Best Growth Stocks to Buy in 2027 With $1,000\" \u00b7 theme score 19.0 < exit threshold 25 \u2014 fully exit",
       "factors": [
         "unrealized_pl=-4.33%",
         "theme=Semiconductors (Broad)",
@@ -1445,10 +1461,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0061,
       "notional_delta": -597.65,
-      "reason": "no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Fastly vs. Okta: Here's What Revenue Trends Tell Investors About These Growth Stocks\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=32.91%",
-        "theme=Cybersecurity"
+        "theme=Cybersecurity",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "cybersecurity"
     }
@@ -1460,7 +1478,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0041,
       "notional_delta": -406.29,
-      "reason": "exiting on positive news flow \u2014 \"The Best Growth Stocks to Buy in 2027 With $1,000\" \u00b7 theme score 20.0 < exit threshold 25 \u2014 fully exit",
+      "reason": "exiting on positive news flow \u2014 \"The Best Growth Stocks to Buy in 2027 With $1,000\" \u00b7 theme score 19.0 < exit threshold 25 \u2014 fully exit",
       "factors": [
         "unrealized_pl=-4.80%",
         "theme=Semiconductors (Broad)",
@@ -1475,10 +1493,10 @@
     {
       "symbol": "AMZN",
       "action": "HOLD",
-      "target_weight": 0.0089,
+      "target_weight": 0.0092,
       "current_weight": 0.0059,
       "notional_delta": 0.0,
-      "reason": "holding on mixed news flow \u2014 \"New E-commerce Consumer Protection Rules Take Effect in India\" \u00b7 within 50bps of target \u2014 no trade",
+      "reason": "holding on mixed news flow \u2014 \"ARK Invest Reduces Holdings in Amazon\" \u00b7 within 50bps of target \u2014 no trade",
       "factors": [
         "unrealized_pl=-0.51%",
         "theme=Consumer Discretionary",
@@ -1497,7 +1515,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0069,
       "notional_delta": -682.6,
-      "reason": "exiting on positive news flow \u2014 \"The Best Growth Stocks to Buy in 2027 With $1,000\" \u00b7 theme score 20.0 < exit threshold 25 \u2014 fully exit",
+      "reason": "exiting on positive news flow \u2014 \"The Best Growth Stocks to Buy in 2027 With $1,000\" \u00b7 theme score 19.0 < exit threshold 25 \u2014 fully exit",
       "factors": [
         "unrealized_pl=-4.59%",
         "theme=Semiconductors (Broad)",
@@ -1515,10 +1533,13 @@
       "target_weight": 0.0074,
       "current_weight": 0.0148,
       "notional_delta": -729.08,
-      "reason": "theme score 30.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on earnings miss (positive) \u2014 \"Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027\" \u00b7 theme score 29.7 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-2.09%",
-        "theme=AI & Compute"
+        "theme=AI & Compute",
+        "news_source=yahoo_rss",
+        "event=earnings miss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "ai_compute",
       "executed": false,
@@ -1528,16 +1549,16 @@
     {
       "symbol": "BA",
       "action": "BUY",
-      "target_weight": 0.0332,
+      "target_weight": 0.0333,
       "current_weight": 0.0231,
-      "notional_delta": 995.07,
-      "reason": "buying on mixed news flow \u2014 \"Lockheed Martin Stock: Should You Sell It Now?\" \u00b7 underweight by 1.01% vs target \u2014 add",
+      "notional_delta": 1004.92,
+      "reason": "buying on positive news flow \u2014 \"Boeing's Stock Fell 27% in 2026 While Its Backlog Hit a Record. 1 of Those Numbers Is Wrong.\" \u00b7 underweight by 1.02% vs target \u2014 add",
       "factors": [
         "unrealized_pl=-1.47%",
         "theme=Defense & Aerospace",
-        "theme 'Defense & Aerospace' score 57.3 (buy), contribution 52.0",
+        "theme 'Defense & Aerospace' score 57.4 (buy), contribution 52.2",
         "news_source=yahoo_rss",
-        "news_sentiment=+0.00"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "defense",
       "executed": false,
@@ -1583,15 +1604,17 @@
     },
     {
       "symbol": "CRWD",
-      "action": "HOLD",
-      "target_weight": 0.0194,
+      "action": "BUY",
+      "target_weight": 0.0311,
       "current_weight": 0.0153,
-      "notional_delta": 0.0,
-      "reason": "within 50bps of target \u2014 no trade",
+      "notional_delta": 1553.91,
+      "reason": "buying on positive news flow \u2014 \"Fastly vs. Okta: Here's What Revenue Trends Tell Investors About These Growth Stocks\" \u00b7 underweight by 1.58% vs target \u2014 add",
       "factors": [
         "unrealized_pl=3.94%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 46.9 (starter), contribution 52.8"
+        "theme 'Cybersecurity' score 53.9 (starter), contribution 59.8",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "cybersecurity",
       "executed": false,
@@ -1671,15 +1694,17 @@
     },
     {
       "symbol": "FTNT",
-      "action": "HOLD",
-      "target_weight": 0.0208,
+      "action": "BUY",
+      "target_weight": 0.0331,
       "current_weight": 0.0169,
-      "notional_delta": 0.0,
-      "reason": "within 50bps of target \u2014 no trade",
+      "notional_delta": 1593.44,
+      "reason": "buying on positive news flow \u2014 \"Fastly vs. Okta: Here's What Revenue Trends Tell Investors About These Growth Stocks\" \u00b7 underweight by 1.62% vs target \u2014 add",
       "factors": [
         "unrealized_pl=2.32%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 46.9 (starter), contribution 56.6"
+        "theme 'Cybersecurity' score 53.9 (starter), contribution 63.6",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "cybersecurity",
       "executed": false,
@@ -1689,16 +1714,15 @@
     {
       "symbol": "GD",
       "action": "BUY",
-      "target_weight": 0.0385,
+      "target_weight": 0.0387,
       "current_weight": 0.0257,
-      "notional_delta": 1265.22,
-      "reason": "buying on earnings beat (positive) \u2014 \"Will General Dynamics (GD) Beat Estimates Again in Its Next Earnings Report?\" \u00b7 underweight by 1.28% vs target \u2014 add",
+      "notional_delta": 1284.92,
+      "reason": "buying on positive news flow \u2014 \"Boeing's Stock Fell 27% in 2026 While Its Backlog Hit a Record. 1 of Those Numbers Is Wrong.\" \u00b7 underweight by 1.30% vs target \u2014 add",
       "factors": [
         "unrealized_pl=5.49%",
         "theme=Defense & Aerospace",
-        "theme 'Defense & Aerospace' score 57.3 (buy), contribution 60.4",
+        "theme 'Defense & Aerospace' score 57.4 (buy), contribution 60.6",
         "news_source=yahoo_rss",
-        "event=earnings beat",
         "news_sentiment=+0.20"
       ],
       "theme_key": "defense",
@@ -1712,13 +1736,11 @@
       "target_weight": 0.0128,
       "current_weight": 0.0218,
       "notional_delta": -886.49,
-      "reason": "trimming on mixed news flow \u2014 \"General Motors Supports New Legislation Banning Vehicles Linked to Certain Foreign Nations\" \u00b7 overweight by 0.90% vs target \u2014 trim",
+      "reason": "overweight by 0.90% vs target \u2014 trim",
       "factors": [
         "unrealized_pl=0.83%",
         "theme=EV & Clean Transport",
-        "theme 'EV & Clean Transport' score 38.7 (hold_small), contribution 41.2",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "theme 'EV & Clean Transport' score 38.7 (hold_small), contribution 41.2"
       ],
       "theme_key": "ev_clean_transport",
       "executed": false,
@@ -1731,10 +1753,13 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.02,
-      "reason": "theme score 30.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on earnings miss (positive) \u2014 \"Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027\" \u00b7 theme score 29.7 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-0.02%",
-        "theme=AI & Compute"
+        "theme=AI & Compute",
+        "news_source=yahoo_rss",
+        "event=earnings miss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "ai_compute",
       "executed": false,
@@ -1833,12 +1858,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0467,
       "notional_delta": -4599.88,
-      "reason": "exiting on mixed news flow \u2014 \"Lockheed Martin Stock: Should You Sell It Now?\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Boeing's Stock Fell 27% in 2026 While Its Backlog Hit a Record. 1 of Those Numbers Is Wrong.\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=5.32%",
         "theme=Defense & Aerospace",
         "news_source=yahoo_rss",
-        "news_sentiment=+0.00"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "defense",
       "executed": false,
@@ -1851,7 +1876,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.63,
-      "reason": "exiting on positive news flow \u2014 \"The Best Growth Stocks to Buy in 2027 With $1,000\" \u00b7 theme score 20.0 < exit threshold 25 \u2014 fully exit",
+      "reason": "exiting on positive news flow \u2014 \"The Best Growth Stocks to Buy in 2027 With $1,000\" \u00b7 theme score 19.0 < exit threshold 25 \u2014 fully exit",
       "factors": [
         "unrealized_pl=-9.13%",
         "theme=Semiconductors (Broad)",
@@ -1866,7 +1891,7 @@
     {
       "symbol": "MCD",
       "action": "HOLD",
-      "target_weight": 0.0113,
+      "target_weight": 0.0116,
       "current_weight": 0.0075,
       "notional_delta": 0.0,
       "reason": "within 50bps of target \u2014 no trade",
@@ -1886,10 +1911,13 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.07,
-      "reason": "theme score 30.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on earnings miss (positive) \u2014 \"Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027\" \u00b7 theme score 29.7 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-3.49%",
-        "theme=AI & Compute"
+        "theme=AI & Compute",
+        "news_source=yahoo_rss",
+        "event=earnings miss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "ai_compute",
       "executed": false,
@@ -1934,12 +1962,13 @@
       "target_weight": 0.0087,
       "current_weight": 0.0173,
       "notional_delta": -852.83,
-      "reason": "trimming on mixed news flow \u2014 \"NexusTek Achieves Microsoft Secure AI Productivity Specialization\" \u00b7 theme score 30.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on earnings miss (positive) \u2014 \"Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027\" \u00b7 theme score 29.7 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-0.70%",
         "theme=AI & Compute",
-        "news_source=fiscal.ai",
-        "news_sentiment=+0.00"
+        "news_source=yahoo_rss",
+        "event=earnings miss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "ai_compute",
       "executed": false,
@@ -1952,7 +1981,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.54,
-      "reason": "exiting on positive news flow \u2014 \"The Best Growth Stocks to Buy in 2027 With $1,000\" \u00b7 theme score 20.0 < exit threshold 25 \u2014 fully exit",
+      "reason": "exiting on positive news flow \u2014 \"The Best Growth Stocks to Buy in 2027 With $1,000\" \u00b7 theme score 19.0 < exit threshold 25 \u2014 fully exit",
       "factors": [
         "unrealized_pl=-15.15%",
         "theme=Semiconductors (Broad)",
@@ -2005,12 +2034,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0452,
       "notional_delta": -4457.27,
-      "reason": "exiting on mixed news flow \u2014 \"Lockheed Martin Stock: Should You Sell It Now?\" \u00b7 no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Boeing's Stock Fell 27% in 2026 While Its Backlog Hit a Record. 1 of Those Numbers Is Wrong.\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=9.44%",
         "theme=Defense & Aerospace",
         "news_source=yahoo_rss",
-        "news_sentiment=+0.00"
+        "news_sentiment=+0.20"
       ],
       "theme_key": "defense",
       "executed": false,
@@ -2023,11 +2052,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.06,
-      "reason": "trimming on positive news flow \u2014 \"Nvidia-Backed Starcloud Receives FCC Approval for Orbital Data Centers\" \u00b7 theme score 30.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on earnings miss (positive) \u2014 \"Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027\" \u00b7 theme score 29.7 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=-10.96%",
         "theme=AI & Compute",
-        "news_source=fiscal.ai",
+        "news_source=yahoo_rss",
+        "event=earnings miss",
         "news_sentiment=+0.20"
       ],
       "theme_key": "ai_compute",
@@ -2037,17 +2067,16 @@
     },
     {
       "symbol": "OKTA",
-      "action": "HOLD",
-      "target_weight": 0.0199,
+      "action": "BUY",
+      "target_weight": 0.0319,
       "current_weight": 0.0165,
-      "notional_delta": 0.0,
-      "reason": "holding on data breach (positive) \u2014 \"Okta Stock Reaches 52-Week High Amid Cybersecurity Sector Rally\" \u00b7 within 50bps of target \u2014 no trade",
+      "notional_delta": 1517.22,
+      "reason": "buying on positive news flow \u2014 \"Fastly vs. Okta: Here's What Revenue Trends Tell Investors About These Growth Stocks\" \u00b7 underweight by 1.54% vs target \u2014 add",
       "factors": [
         "unrealized_pl=2.79%",
         "theme=Cybersecurity",
-        "theme 'Cybersecurity' score 46.9 (starter), contribution 54.4",
-        "news_source=fiscal.ai",
-        "event=data breach",
+        "theme 'Cybersecurity' score 53.9 (starter), contribution 61.4",
+        "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
       "theme_key": "cybersecurity",
@@ -2077,10 +2106,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0234,
       "notional_delta": -2306.07,
-      "reason": "no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Fastly vs. Okta: Here's What Revenue Trends Tell Investors About These Growth Stocks\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=0.93%",
-        "theme=Cybersecurity"
+        "theme=Cybersecurity",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "cybersecurity",
       "executed": false,
@@ -2141,14 +2172,14 @@
     {
       "symbol": "RTX",
       "action": "BUY",
-      "target_weight": 0.0359,
+      "target_weight": 0.0361,
       "current_weight": 0.0262,
-      "notional_delta": 956.37,
-      "reason": "buying on positive news flow \u2014 \"RTX Has Paid Dividends Since 1936 but L3Harris Offers Retirees a Higher Yield Today\" \u00b7 underweight by 0.97% vs target \u2014 add",
+      "notional_delta": 976.07,
+      "reason": "buying on positive news flow \u2014 \"Boeing's Stock Fell 27% in 2026 While Its Backlog Hit a Record. 1 of Those Numbers Is Wrong.\" \u00b7 underweight by 0.99% vs target \u2014 add",
       "factors": [
         "unrealized_pl=2.45%",
         "theme=Defense & Aerospace",
-        "theme 'Defense & Aerospace' score 57.3 (buy), contribution 56.3",
+        "theme 'Defense & Aerospace' score 57.4 (buy), contribution 56.5",
         "news_source=yahoo_rss",
         "news_sentiment=+0.20"
       ],
@@ -2179,7 +2210,7 @@
     {
       "symbol": "SBUX",
       "action": "HOLD",
-      "target_weight": 0.0107,
+      "target_weight": 0.011,
       "current_weight": 0.0069,
       "notional_delta": 0.0,
       "reason": "within 50bps of target \u2014 no trade",
@@ -2233,10 +2264,13 @@
       "target_weight": 0.0,
       "current_weight": 0.0,
       "notional_delta": -0.1,
-      "reason": "theme score 30.2 < reduce threshold 35 \u2014 halve position",
+      "reason": "trimming on earnings miss (positive) \u2014 \"Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027\" \u00b7 theme score 29.7 < reduce threshold 35 \u2014 halve position",
       "factors": [
         "unrealized_pl=5.30%",
-        "theme=AI & Compute"
+        "theme=AI & Compute",
+        "news_source=yahoo_rss",
+        "event=earnings miss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "ai_compute",
       "executed": false,
@@ -2268,7 +2302,7 @@
       "target_weight": 0.0,
       "current_weight": 0.0065,
       "notional_delta": -644.44,
-      "reason": "exiting on positive news flow \u2014 \"The Best Growth Stocks to Buy in 2027 With $1,000\" \u00b7 theme score 20.0 < exit threshold 25 \u2014 fully exit",
+      "reason": "exiting on positive news flow \u2014 \"The Best Growth Stocks to Buy in 2027 With $1,000\" \u00b7 theme score 19.0 < exit threshold 25 \u2014 fully exit",
       "factors": [
         "unrealized_pl=-4.33%",
         "theme=Semiconductors (Broad)",
@@ -2339,10 +2373,12 @@
       "target_weight": 0.0,
       "current_weight": 0.0061,
       "notional_delta": -597.65,
-      "reason": "no longer in target set \u2014 exit",
+      "reason": "exiting on positive news flow \u2014 \"Fastly vs. Okta: Here's What Revenue Trends Tell Investors About These Growth Stocks\" \u00b7 no longer in target set \u2014 exit",
       "factors": [
         "unrealized_pl=32.91%",
-        "theme=Cybersecurity"
+        "theme=Cybersecurity",
+        "news_source=yahoo_rss",
+        "news_sentiment=+0.20"
       ],
       "theme_key": "cybersecurity",
       "executed": false,
@@ -2351,10 +2387,6 @@
     }
   ],
   "equity_history": [
-    {
-      "t": "2026-09-08T23:22:12+00:00",
-      "v": 106851.2
-    },
     {
       "t": "2026-09-09T01:21:52+00:00",
       "v": 106898.87
@@ -4350,6 +4382,10 @@
     {
       "t": "2027-01-01T22:29:42+00:00",
       "v": 98506.0
+    },
+    {
+      "t": "2027-01-02T02:54:43+00:00",
+      "v": 98506.0
     }
   ],
   "breaking_news": [
@@ -4358,7 +4394,7 @@
       "summary": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-      "published_utc": "2027-01-01T22:29:46+00:00",
+      "published_utc": "2027-01-02T02:54:47+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4367,7 +4403,7 @@
       "summary": "Yemeni coffee shops are spreading fast around the country. Behind the trend is the story of how niche business knowledge transfers through generations and through diaspora connections.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/29/nx-s1-6078533/why-are-there-so-many-yemeni-coffeeshops-popping-up",
-      "published_utc": "2027-01-01T22:29:46+00:00",
+      "published_utc": "2027-01-02T02:54:47+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4376,7 +4412,7 @@
       "summary": "2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
-      "published_utc": "2027-01-01T22:29:46+00:00",
+      "published_utc": "2027-01-02T02:54:47+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4385,7 +4421,7 @@
       "summary": "NPR's A Mart\u00ednez gives a year-end shoutout to the people who bring <em>Morning Edition</em> to listeners every day.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/31/nx-s1-6030617/morning-edition-team-2026-behind-the-scenes",
-      "published_utc": "2027-01-01T22:29:46+00:00",
+      "published_utc": "2027-01-02T02:54:47+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4394,7 +4430,7 @@
       "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-      "published_utc": "2027-01-01T22:29:46+00:00",
+      "published_utc": "2027-01-02T02:54:47+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4403,7 +4439,7 @@
       "summary": "NPR makes a visit to Urbaniak Brothers Meats in Erie, Penn., to talk about the costs of feeding a family in 2026.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/31/nx-s1-6092694/a-pennsylvania-butcher-shop-gets-creative-to-deal-with-high-costs",
-      "published_utc": "2027-01-01T22:29:46+00:00",
+      "published_utc": "2027-01-02T02:54:47+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4412,7 +4448,7 @@
       "summary": "What the latest tariffs on Canadian imports will mean for the American car industry.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
-      "published_utc": "2027-01-01T22:29:46+00:00",
+      "published_utc": "2027-01-02T02:54:47+00:00",
       "sentiment_score": 0.2,
       "is_policy": false
     },
@@ -4421,7 +4457,7 @@
       "summary": "Adoption of AI hasn't led to a lot of job losses yet, only a slowdown in hiring for younger workers. Still, uncertainty about the future is driving a lot of anxiety.",
       "source": "NPR Business",
       "url": "https://www.npr.org/2027/01/01/nx-s1-6060149/how-is-ai-adoption-impacting-jobs",
-      "published_utc": "2027-01-01T22:29:46+00:00",
+      "published_utc": "2027-01-02T02:54:47+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4430,7 +4466,7 @@
       "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2027-01-01T22:29:46+00:00",
+      "published_utc": "2027-01-02T02:54:47+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4439,16 +4475,16 @@
       "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2027-01-01T22:29:46+00:00",
+      "published_utc": "2027-01-02T02:54:47+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
     {
-      "headline": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "headline": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2027-01-01T22:29:46+00:00",
+      "published_utc": "2027-01-02T02:54:47+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4457,7 +4493,7 @@
       "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2027-01-01T22:29:46+00:00",
+      "published_utc": "2027-01-02T02:54:47+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4466,7 +4502,7 @@
       "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2027-01-01T22:29:46+00:00",
+      "published_utc": "2027-01-02T02:54:47+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4475,7 +4511,7 @@
       "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2027-01-01T22:29:46+00:00",
+      "published_utc": "2027-01-02T02:54:47+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4484,7 +4520,7 @@
       "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2027-01-01T22:29:46+00:00",
+      "published_utc": "2027-01-02T02:54:47+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4493,7 +4529,7 @@
       "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2027-01-01T22:29:46+00:00",
+      "published_utc": "2027-01-02T02:54:47+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4502,7 +4538,7 @@
       "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2027-01-01T22:29:46+00:00",
+      "published_utc": "2027-01-02T02:54:47+00:00",
       "sentiment_score": 0.0,
       "is_policy": false
     },
@@ -4511,7 +4547,7 @@
       "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2027-01-01T22:29:46+00:00",
+      "published_utc": "2027-01-02T02:54:47+00:00",
       "sentiment_score": 0.2,
       "is_policy": false
     },
@@ -4520,7 +4556,7 @@
       "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2027-01-01T22:29:46+00:00",
+      "published_utc": "2027-01-02T02:54:47+00:00",
       "sentiment_score": -0.2,
       "is_policy": false
     },
@@ -4529,7 +4565,7 @@
       "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2027-01-01T22:29:46+00:00",
+      "published_utc": "2027-01-02T02:54:47+00:00",
       "sentiment_score": -0.2,
       "is_policy": false
     }
